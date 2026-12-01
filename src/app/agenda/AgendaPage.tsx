@@ -505,8 +505,8 @@ export function AgendaOverview() {
           <h2>Be in the room where <GradientText>2027 healthcare AI architecture and clinical adoption get finalised.</GradientText></h2>
           <p>Apply for a Business Pass, enquire about commercial sponsorship, or apply to join the Dubai healthcare speaking faculty.</p>
           <div className={styles.actions}>
-            <a className="bb-btn-primary group" href="/dubai/healthcare/attend/delegate/">Apply for a Business Pass <ArrowSVG /></a>
-            <a className="bb-btn-outline-dark group" href="/dubai/healthcare/sponsorship-enquiry/">Enquire about sponsorship <ArrowSVG /></a>
+            <a className="bb-btn-primary group" href="/dubai/healthcare/attend/delegate/">Book Tickets <ArrowSVG /></a>
+            <a className="bb-btn-outline-dark group" href="/dubai/healthcare/sponsorship-enquiry/">Enquire for Sponsorship <ArrowSVG /></a>
           </div>
           <dl>
             <div><dt>Date</dt><dd>25 March 2027 · 1-Day Forum</dd></div>
@@ -654,8 +654,8 @@ export function AgendaLiveTimeline() {
           <h2>Be in the room where <GradientText>2027 healthcare AI architecture and clinical adoption get finalised.</GradientText></h2>
           <p>Apply for a Business Pass, enquire about commercial sponsorship, or apply to join the Dubai healthcare speaking faculty.</p>
           <div className={styles.actions}>
-            <a className="bb-btn-primary group" href="/dubai/healthcare/sponsorship-enquiry/">Enquire about sponsorship <ArrowSVG /></a>
-            <a className="bb-btn-outline-dark group" href="/dubai/healthcare/speaker-enquiry/">Apply to speak <ArrowSVG /></a>
+            <a className="bb-btn-primary group" href="/dubai/healthcare/attend/delegate/">Book Tickets <ArrowSVG /></a>
+            <a className="bb-btn-outline-dark group" href="/dubai/healthcare/sponsorship-enquiry/">Enquire for Sponsorship <ArrowSVG /></a>
           </div>
           <dl>
             <div><dt>Date</dt><dd>25 March 2027 · 1-Day Forum</dd></div>
@@ -696,8 +696,8 @@ export function AgendaThemes() {
           <h2>Be in the room where <GradientText>2027 healthcare AI architecture and clinical adoption get finalised.</GradientText></h2>
           <p>Apply for a Business Pass, enquire about commercial sponsorship, or apply to join the Dubai healthcare speaking faculty.</p>
           <div className={styles.actions}>
-            <a className="bb-btn-primary group" href="/dubai/healthcare/sponsorship-enquiry/">Enquire about sponsorship <ArrowSVG /></a>
-            <a className="bb-btn-outline-dark group" href="/dubai/healthcare/speaker-enquiry/">Apply to speak <ArrowSVG /></a>
+            <a className="bb-btn-primary group" href="/dubai/healthcare/attend/delegate/">Book Tickets <ArrowSVG /></a>
+            <a className="bb-btn-outline-dark group" href="/dubai/healthcare/sponsorship-enquiry/">Enquire for Sponsorship <ArrowSVG /></a>
           </div>
           <dl>
             <div><dt>Date</dt><dd>25 March 2027 · 1-Day Forum</dd></div>

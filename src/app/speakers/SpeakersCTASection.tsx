@@ -55,7 +55,7 @@ export function SpeakersCTASection() {
                 href="/dubai/healthcare/attend/delegate/"
                 className="bb-btn-primary max-sm:w-full"
               >
-                Apply for a Business Pass
+                Book Tickets
                 <svg
                   className="bb-btn-arrow w-4 h-4 flex-shrink-0 text-white"
                   fill="none"
@@ -107,7 +107,7 @@ export function SpeakersCTASection() {
                 href="/dubai/healthcare/sponsorship-enquiry/"
                 className="bb-btn-outline-dark max-sm:w-full"
               >
-                Enquire About Sponsorship
+                Enquire for Sponsorship
                 <svg
                   className="bb-btn-arrow w-4 h-4 flex-shrink-0 text-white"
                   fill="none"

@@ -91,7 +91,7 @@ export function PartnerShowcase() {
                 href="/dubai/healthcare/sponsorship-enquiry/"
                 className="bb-btn-primary"
               >
-                Enquire About Sponsorship <span className="bb-btn-arrow font-mono">→</span>
+                Enquire for Sponsorship <span className="bb-btn-arrow font-mono">→</span>
               </a>
             </div>
           </div>

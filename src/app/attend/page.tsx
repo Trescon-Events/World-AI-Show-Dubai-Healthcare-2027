@@ -353,14 +353,14 @@ export function AttendCTASection() {
               href="/dubai/healthcare/attend/delegate/"
               className="bb-btn-primary max-sm:w-full"
             >
-              Apply for a Business Pass
+              Book Tickets
               <span className="bb-btn-arrow font-mono text-[16px] font-bold">→</span>
             </a>
             <a
               href="/dubai/healthcare/sponsorship-enquiry/"
               className="bb-btn-outline-dark max-sm:w-full"
             >
-              Enquire about sponsorship
+              Enquire for Sponsorship
             </a>
           </div>
 
@@ -419,10 +419,10 @@ export function AttendOverviewSection() {
           </h1>
           <div className="flex flex-wrap gap-3.5 mt-10 max-sm:flex-col max-sm:items-start max-sm:gap-4">
             <ArrowButton href="/dubai/healthcare/attend/delegate/" variant="solid">
-              Apply for a Business Pass
+              Book Tickets
             </ArrowButton>
             <ArrowButton href="/dubai/healthcare/sponsorship-enquiry/" variant="outline">
-              Enquire about sponsorship
+              Enquire for Sponsorship
             </ArrowButton>
           </div>
         </div>
@@ -490,7 +490,7 @@ export function AttendOverviewSection() {
               </div>
               <div>
                 <ArrowButton href="/dubai/healthcare/attend/delegate/" variant="solid">
-                  Apply for a Business Pass
+                  Book Tickets
                 </ArrowButton>
               </div>
             </div>
@@ -511,11 +511,11 @@ export function AttendOverviewSection() {
                 </ul>
               </div>
               <div className="flex flex-wrap gap-3">
-                <ArrowButton href="/dubai/healthcare/general-enquiry/" variant="outline">
-                  Purchase a Business Pass
+                <ArrowButton href="/dubai/healthcare/attend/delegate/" variant="outline">
+                  Book Tickets
                 </ArrowButton>
-                <ArrowButton href="/dubai/healthcare/attend/sponsor/" variant="solid">
-                  Explore Sponsorship Tiers
+                <ArrowButton href="/dubai/healthcare/sponsorship-enquiry/" variant="solid">
+                  Enquire for Sponsorship
                 </ArrowButton>
               </div>
             </div>
@@ -558,14 +558,14 @@ export function AttendDelegateSection() {
             Business Passes grant executive access for senior hospital, clinical, and life sciences leaders—including Hospital CEOs, CMOs, CIOs, Chief Digital Officers, Heads of Clinical Informatics, and Health Authorities—alongside capped commercial attendees holding an active clinical or IT deployment mandate.
           </p>
           <div className="flex gap-3.5 mt-9 max-sm:flex-col max-sm:items-start max-sm:gap-4">
-            <ArrowButton href="#delegate-qualification">Apply for a Business Pass</ArrowButton>
+            <ArrowButton href="#delegate-qualification">Book Tickets</ArrowButton>
           </div>
         </div>
       </section>
 
       <SplitSection
-        button="Submit Business Pass Application"
-        buttonHref="/dubai/healthcare/general-enquiry/"
+        button="Book Tickets"
+        buttonHref="/dubai/healthcare/attend/delegate/"
         id="delegate-qualification"
         eyebrow="Qualification & UAE PDPL Consent Governance"
         imageAlt="Invited Healthcare CXOs at World AI Show Dubai"
@@ -614,13 +614,13 @@ export function AttendSponsorSection() {
             Explore commercial partnerships structured around plenary keynotes, workshop clinics, concourse booths, and private buyer-led CXO closed-door boardrooms.
           </p>
           <div className="flex gap-3.5 mt-9 max-sm:flex-col max-sm:items-start max-sm:gap-4">
-            <ArrowButton href="/dubai/healthcare/sponsorship-enquiry/">Enquire About Sponsorship</ArrowButton>
+            <ArrowButton href="/dubai/healthcare/sponsorship-enquiry/">Enquire for Sponsorship</ArrowButton>
           </div>
         </div>
       </section>
 
       <SplitSection
-        button="Request Sponsorship Rate Card & Prospectus"
+        button="Enquire for Sponsorship"
         buttonHref="/dubai/healthcare/sponsorship-enquiry/"
         id="sponsor"
         eyebrow="Standardised Speaking & Concourse Booth Framework"

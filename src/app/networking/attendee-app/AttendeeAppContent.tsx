@@ -40,10 +40,16 @@ export function AttendeeAppContent() {
             </p>
             <div className="flex flex-wrap items-center gap-4 mt-8">
               <a
-                href="/dubai/healthcare/sponsorship-enquiry"
+                href="/dubai/healthcare/attend/delegate/"
                 className="bb-btn-primary"
               >
-                Enquire Now <span className="bb-btn-arrow">➔</span>
+                Book Tickets <span className="bb-btn-arrow">➔</span>
+              </a>
+              <a
+                href="/dubai/healthcare/sponsorship-enquiry/"
+                className="bb-btn-outline-dark"
+              >
+                Enquire for Sponsorship <span className="bb-btn-arrow">➔</span>
               </a>
             </div>
           </div>

@@ -119,13 +119,13 @@ export default function NetworkingPage() {
                 href="/dubai/healthcare/attend/delegate"
                 className="bb-btn-primary text-center"
               >
-                Apply for a Business Pass <span className="bb-btn-arrow">➔</span>
+                Book Tickets <span className="bb-btn-arrow">➔</span>
               </a>
               <a
                 href="/dubai/healthcare/sponsorship-enquiry"
                 className="bb-btn-outline-dark text-center"
               >
-                Enquire about sponsorship <span className="bb-btn-arrow">➔</span>
+                Enquire for Sponsorship <span className="bb-btn-arrow">➔</span>
               </a>
             </div>
           </div>
@@ -294,13 +294,13 @@ export default function NetworkingPage() {
               href="/dubai/healthcare/attend/delegate"
               className="bb-btn-primary"
             >
-              Apply for a Business Pass <span className="bb-btn-arrow">➔</span>
+              Book Tickets <span className="bb-btn-arrow">➔</span>
             </a>
             <a
               href="/dubai/healthcare/sponsorship-enquiry"
               className="bb-btn-outline-dark"
             >
-              Enquire about sponsorship <span className="bb-btn-arrow">➔</span>
+              Enquire for Sponsorship <span className="bb-btn-arrow">➔</span>
             </a>
           </div>
         </div>

@@ -72,10 +72,10 @@ export function SponsorsSection() {
 
         <div className="mt-8 flex justify-center">
           <a
-            href="/dubai/healthcare/attend/sponsor/"
+            href="/dubai/healthcare/sponsorship-enquiry/"
             className="bb-btn-primary"
           >
-            Explore Sponsorship Tiers <span className="bb-btn-arrow">→</span>
+            Enquire for Sponsorship <span className="bb-btn-arrow">→</span>
           </a>
         </div>
 

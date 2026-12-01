@@ -70,8 +70,8 @@ export function Logo() {
         src="/dubai/healthcare/logos/wais-27-healthcare_header.svg"
         alt="World AI Show | Healthcare and Life Sciences | Dubai 2027"
         width={176}
-        height={56}
-        className="w-full h-full object-contain"
+        height={78}
+        className="w-full h-full object-contain object-left"
       />
     </a>
   );

@@ -81,7 +81,7 @@ export function SponsorBenefitsList() {
             href="/dubai/healthcare/sponsorship-enquiry/"
             className="bb-btn-primary"
           >
-            Enquire about sponsorship
+            Enquire for Sponsorship
             <span className="bb-btn-arrow font-mono text-[15px] font-bold">→</span>
           </a>
         </div>

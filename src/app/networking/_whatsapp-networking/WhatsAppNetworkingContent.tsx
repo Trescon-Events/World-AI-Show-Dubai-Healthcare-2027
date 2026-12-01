@@ -202,7 +202,7 @@ export function WhatsAppNetworkingContent() {
               href="/dubai/healthcare/sponsorship-enquiry"
               className="bb-btn-primary"
             >
-              Enquire Now
+              Enquire for Sponsorship
               <svg
                 width="16"
                 height="16"

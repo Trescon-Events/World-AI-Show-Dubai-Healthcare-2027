@@ -17,7 +17,7 @@
 ## Conventions and gotchas
 
 - `basePath` is `/dubai/healthcare`: every internal link/asset must start with `/dubai/healthcare/`.
-- Official vector lockup SVGs (`viewBox="0 0 422.09 170.0"` with `DUBAI` pill and `HEALTHCARE AND LIFE SCIENCES` subtitle) live at `public/logos/wais-27-healthcare_header.svg` and `public/logos/wais-27-healthcare_footer.svg`.
+- Official vector lockup SVGs (`viewBox="0 0 967.36 426.73"` with `25TH GLOBAL EDITION · UAE` pill and `HEALTHCARE & LIFE SCIENCES` subtitle) live at `public/logos/wais-27-healthcare_header.svg` and `public/logos/wais-27-healthcare_footer.svg`.
 - HubSpot Portal ID: `2953901` (`region: "na1"`).
 - UK English is enforced throughout (`programme`, `personalised`, `organisation`, `maximise`, `analyse`, `standardised`, `modernisation`, `optimisation`, `centre`) with `"Organised by Trescon"`.
 - Never display sponsorship pricing on the public website.

@@ -18,7 +18,7 @@ export function CTASection() {
                 href="/dubai/healthcare/attend/delegate"
                 className="bb-btn-primary"
               >
-                Apply for a Business Pass
+                Book Tickets
                 <span className="bb-btn-arrow font-mono text-[16px] font-bold">→</span>
               </a>
             </div>
@@ -36,7 +36,7 @@ export function CTASection() {
                 href="/dubai/healthcare/sponsorship-enquiry"
                 className="bb-btn-outline-dark"
               >
-                Enquire about sponsorship
+                Enquire for Sponsorship
                 <span className="bb-btn-arrow font-mono text-[16px] font-bold">→</span>
               </a>
             </div>

@@ -209,7 +209,7 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
           <Logo />
 
           {/* Desktop Navigation Links */}
-          <div className="flex justify-end gap-[25px] text-[15px] font-bold tracking-[1.2px] uppercase text-[#334155] max-[1200px]:hidden h-full items-center pr-2">
+          <div className="flex justify-end gap-[18px] xl:gap-[25px] text-[14px] xl:text-[15px] font-bold tracking-[0.8px] xl:tracking-[1.2px] uppercase text-[#334155] max-[1200px]:hidden h-full items-center pr-2">
             {navItems.map((item) => {
               const isActive = item === currentActiveItem;
               return (
@@ -234,12 +234,18 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
           </div>
 
           {/* Action Buttons */}
-          <div className="flex items-center gap-[25px] whitespace-nowrap text-[14px] font-bold tracking-[1px] uppercase max-[1200px]:justify-end max-[1200px]:mr-2 ml-2">
+          <div className="flex items-center gap-[10px] whitespace-nowrap text-[13px] font-bold tracking-[0.5px] uppercase max-[1200px]:justify-end max-[1200px]:mr-2 ml-2">
             <a
-              className="bb-btn-primary !px-[22px] !py-[13px] !text-[13.5px] tracking-[1px] uppercase max-sm:!px-3.5 max-sm:!py-2.5 max-sm:!text-[12px]"
-              href="/dubai/healthcare/sponsorship-enquiry"
+              className="bb-btn-primary !px-[16px] !py-[10px] !text-[12.5px] tracking-[0.5px] uppercase max-sm:!px-2.5 max-sm:!py-2 max-sm:!text-[11px]"
+              href="/dubai/healthcare/attend/delegate/"
             >
-              Enquire Now
+              Book Tickets
+            </a>
+            <a
+              className="bb-btn-primary !px-[16px] !py-[10px] !text-[12.5px] tracking-[0.5px] uppercase max-sm:!px-2.5 max-sm:!py-2 max-sm:!text-[11px] max-[440px]:hidden"
+              href="/dubai/healthcare/sponsorship-enquiry/"
+            >
+              Enquire for Sponsorship
             </a>
           </div>
 
@@ -398,13 +404,20 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
             )}
 
             {/* Mobile Actions */}
-            <div className="flex flex-col gap-3 mt-2 sm:hidden">
+            <div className="flex flex-col gap-3 mt-2">
               <a
-                href="/dubai/healthcare/sponsorship-enquiry"
+                href="/dubai/healthcare/attend/delegate/"
                 onClick={() => setIsOpen(false)}
                 className="bb-btn-primary w-full text-center"
               >
-                Enquire Now
+                Book Tickets
+              </a>
+              <a
+                href="/dubai/healthcare/sponsorship-enquiry/"
+                onClick={() => setIsOpen(false)}
+                className="bb-btn-primary w-full text-center"
+              >
+                Enquire for Sponsorship
               </a>
             </div>
           </div>

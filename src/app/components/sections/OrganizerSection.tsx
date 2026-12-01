@@ -102,7 +102,7 @@ export function OrganizerSection() {
                 href="/dubai/healthcare/attend/delegate/"
                 className="bb-btn-primary"
               >
-                Apply for a Business Pass <span className="bb-btn-arrow">→</span>
+                Book Tickets <span className="bb-btn-arrow">→</span>
               </a>
             </div>
           </div>
@@ -123,7 +123,7 @@ export function OrganizerSection() {
                 href="/dubai/healthcare/sponsorship-enquiry/"
                 className="bb-btn-outline-dark"
               >
-                Enquire About Sponsorship <span className="bb-btn-arrow">→</span>
+                Enquire for Sponsorship <span className="bb-btn-arrow">→</span>
               </a>
             </div>
           </div>

@@ -14,7 +14,7 @@ export function FooterSection() {
               src="/dubai/healthcare/logos/wais-27-healthcare_footer.svg"
               alt="World AI Show | Healthcare and Life Sciences | Dubai 2027"
               width={250}
-              height={50}
+              height={110}
               className="w-[min(250px,100%)] h-auto object-contain mb-4 select-none"
             />
             <p className="max-w-[430px] m-0 mt-2 text-[#F7F9FC]/84 text-[17px] leading-[1.55]">
@@ -50,7 +50,7 @@ export function FooterSection() {
               Sponsorships
             </a>
             <a href="/dubai/healthcare/attend/delegate" className="text-white text-[15px] hover:text-[#009EAD] transition-colors duration-150 py-0.5">
-              Business Pass
+              Book Tickets
             </a>
             <a href="/dubai/healthcare/media-enquiry" className="text-white text-[15px] hover:text-[#009EAD] transition-colors duration-150 py-0.5">
               Media Partner
@@ -80,9 +80,6 @@ export function FooterSection() {
               className="text-white text-[15px] hover:text-[#009EAD] transition-colors duration-150 py-0.5"
             >
               About Us
-            </a>
-            <a href="/dubai/healthcare/general-enquiry" className="text-white text-[15px] hover:text-[#009EAD] transition-colors duration-150 py-0.5">
-              Contact Us
             </a>
           </div>
 

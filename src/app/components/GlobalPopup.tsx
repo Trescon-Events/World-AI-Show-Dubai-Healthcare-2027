@@ -382,8 +382,8 @@ export function GlobalPopup() {
                   <span className="wais-info-text">Register now before<br/>allocated passes are claimed.</span>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
-                  <a className="wais-cta-button" href="/dubai/healthcare/sponsorship-enquiry">
-                    <span className="wais-cta-btn-span">ENQUIRE NOW</span>
+                  <a className="wais-cta-button" href="/dubai/healthcare/attend/delegate/">
+                    <span className="wais-cta-btn-span">BOOK TICKETS</span>
                     <svg className="wais-cta-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
                       <path d="M1 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>

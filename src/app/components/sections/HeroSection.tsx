@@ -125,17 +125,11 @@ export function HeroSection() {
           className="flex justify-center flex-wrap gap-3.5 mt-9 max-sm:flex-col max-sm:items-center max-sm:gap-3.5 max-sm:w-full max-sm:max-w-[340px]"
         >
           <Button href="/dubai/healthcare/attend/delegate/" showArrow={true}>
-            Apply for a Business Pass
+            Book Tickets
           </Button>
-          <Button href="/dubai/healthcare/attend/sponsor/" variant="outline" showArrow={true}>
-            Explore Commercial Sponsorship
+          <Button href="/dubai/healthcare/sponsorship-enquiry/" variant="outline" showArrow={true}>
+            Enquire for Sponsorship
           </Button>
-          <a
-            href="/dubai/healthcare/agenda/agenda/"
-            className="bb-btn-outline-dark"
-          >
-            View Master Schedule <span className="bb-btn-arrow">→</span>
-          </a>
         </div>
       </div>
     </section>

@@ -254,7 +254,7 @@ export function NetworkingSection() {
                   href="/dubai/healthcare/attend/delegate/"
                   className="bb-btn-primary"
                 >
-                  Apply for a Business Pass
+                  Book Tickets
                   <span className="bb-btn-arrow">→</span>
                 </a>
               </div>
@@ -278,10 +278,10 @@ export function NetworkingSection() {
               </div>
               <div className="relative z-10">
                 <a
-                  href="/dubai/healthcare/attend/"
+                  href="/dubai/healthcare/sponsorship-enquiry/"
                   className="bb-btn-outline-light"
                 >
-                  Purchase a Business Pass
+                  Enquire for Sponsorship
                   <span className="bb-btn-arrow">→</span>
                 </a>
               </div>
