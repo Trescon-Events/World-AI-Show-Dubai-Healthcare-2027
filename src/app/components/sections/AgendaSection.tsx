@@ -6,252 +6,229 @@ import { GradientText } from "../Shared";
 export const themeItems = [
   {
     index: "01",
-    label: "Ambient Intelligence, Clinical Documentation & Workforce Relief",
-    heading: "Ambient Intelligence, Clinical Documentation & Workforce Relief",
-    shortDesc:
-      "Ambient clinical voice listening, automated medical coding and billing triage, physician burnout reduction, clinical decision support (CDS) copilots.",
-    expandedScope:
-      "Ambient clinical voice listening, automated medical coding and billing triage, physician burnout reduction, clinical decision support (CDS) copilots, nursing documentation workflows, and automated discharge summaries.",
-    clinicalFormat: "Interactive 75-minute Workshop Clinic A (Hosted by Engagement Partner) & Buyer Evidence Plenary",
-    image: "/dubai/healthcare/images/agenda/keynotes.webp",
+    name: "Detect",
+    label: "01 Detect",
+    day: "Day 1",
+    question: "Which imaging AI is validated on GCC data and worth buying?",
+    scope:
+      "Enterprise imaging IT, acute and neuro triage AI, radiology AI and teleradiology, AI orchestration and marketplaces, breast and lung screening AI, cardiac and quantitative imaging AI, MSK imaging AI, and point-of-care ultrasound.",
+    onTheAgenda: [
+      "Day 1 keynote: Diagnostics at population scale",
+      "Day 1 panel: enterprise imaging and pathology AI across hospital networks",
+      "Day 1 fireside: imaging AI validated on GCC data",
+      "Day 1 Roundtable 1 · Detect",
+    ],
+    solutionProviders:
+      "Imaging systems and enterprise imaging IT; acute and neuro triage AI; radiology AI, teleradiology and reporting; radiology AI orchestration and marketplaces; cancer screening AI (breast, lung); cardiac and quantitative imaging AI; MSK imaging AI and point-of-care ultrasound.",
   },
   {
     index: "02",
-    label: "Diagnostic Imaging Triage, Pathology & Time-Critical Care",
-    heading: "Diagnostic Imaging Triage, Pathology & Time-Critical Care",
-    shortDesc:
-      "Computer vision for radiology triage (stroke, trauma, oncology), automated pathology screening, early cancer detection pipelines.",
-    expandedScope:
-      "Computer vision for radiology triage (stroke, trauma, oncology), automated pathology screening, early cancer detection pipelines, time-critical clinical coordination, multi-modal diagnostic data fusion, and clinical regulatory validation.",
-    clinicalFormat: "Interactive 75-minute Workshop Clinic B (Hosted by Engagement Partner) & Applied Case Studies",
-    image: "/dubai/healthcare/images/agenda/panel-discussion.webp",
+    name: "Diagnose",
+    label: "02 Diagnose",
+    day: "Day 1",
+    question: "How do labs move to digital pathology and AI-assisted diagnostics at scale?",
+    scope:
+      "Whole-slide digital pathology and pathology AI, histopathology and cytopathology AI, automated IVD lab economics, core lab, haematology, microbiology, AMR tracking, and point-of-care diagnostics.",
+    onTheAgenda: [
+      "Day 1 panel: enterprise imaging and pathology AI across hospital networks",
+      "Day 1 case study: lab economics, digital pathology and IVD in production",
+      "Day 1 Roundtable 2 · Diagnose",
+    ],
+    solutionProviders:
+      "Digital pathology and pathology AI; core lab, haematology, microbiology and point-of-care diagnostics.",
   },
   {
     index: "03",
-    label: "Health System Operations, Capacity & Supply Chain Resilience",
-    heading: "Health System Operations, Capacity & Supply Chain Resilience",
-    shortDesc:
-      "Predictive bed management and patient length-of-stay forecasting, emergency department triage optimisation, surgical scheduling.",
-    expandedScope:
-      "Predictive bed management and patient length-of-stay forecasting, emergency department triage optimisation, surgical scheduling and operating theatre utilisation, clinical staffing allocation, and hospital cold-chain tracking.",
-    clinicalFormat: "Applied Case Studies Plenary & Outcome Roundtables",
-    image: "/dubai/healthcare/images/agenda/driving-malaysia-stage.webp",
+    name: "Personalise",
+    label: "03 Personalise",
+    day: "Day 1",
+    question: "How does genomic data become routine clinical decisions?",
+    scope:
+      "National genome programmes, clinical pharmacogenomics, precision oncology, liquid biopsy, companion diagnostics, and biobank data integration.",
+    onTheAgenda: [
+      "Day 1 panel: the business of precision oncology and companion diagnostics",
+      "Day 1 1:2 session: from a million genomes to clinical care",
+      "Day 1 Roundtable 3 · Personalise",
+    ],
+    solutionProviders: "Genomics and precision medicine.",
   },
   {
     index: "04",
-    label: "Health Data Interoperability, Sovereign Governance & Life Sciences",
-    heading: "Health Data Interoperability, Sovereign Governance & Life Sciences",
-    shortDesc:
-      "Compliance with UAE health data residency laws (Nabidh, Malaffi, Riayati), FHIR standards and multi-EMR integration, federated learning.",
-    expandedScope:
-      "Compliance with UAE health data residency laws (Nabidh, Malaffi, Riayati), FHIR standards and multi-EMR integration, patient privacy and de-identification, federated learning, synthetic clinical trials, and AI-accelerated drug discovery.",
-    clinicalFormat: "Risk and Trust Plenary Panel & Sovereign Health Data Governance Sessions",
-    image: "/dubai/healthcare/images/agenda/Fireside.webp",
+    name: "Reimburse",
+    label: "04 Reimburse",
+    day: "Day 1 and Day 2",
+    question: "What does it take to get healthcare AI approved and paid for?",
+    scope:
+      "Federal EDE SaMD and IVD pathways, DoH and DHA clinical AI risk governance, payer coverage, HTA, outcome-based payment and tariff codes, and claims and revenue-cycle AI.",
+    onTheAgenda: [
+      "Day 1 government keynote: a trusted UAE pathway for AI diagnostics",
+      "Day 1 fireside: clinical AI governance and value-based AI",
+      "Day 1 panel: making diagnostic AI bankable",
+      "Day 2 fireside: claims and revenue cycle AI",
+      "Day 1 Roundtable 4 · Reimburse and Buy",
+      "Day 2 Roundtable 2 · Population health and payer analytics",
+    ],
+    solutionProviders:
+      "Payer coverage, HTA and tariff systems; claims, revenue cycle and admin AI.",
+  },
+  {
+    index: "05",
+    name: "Deliver and Buy",
+    label: "05 Deliver and Buy",
+    day: "Day 2",
+    question: "How do hospitals run AI across the care pathway, and who funds it?",
+    scope:
+      "Ambient documentation and clinical copilots, population health and predictive care, virtual care and the digital front door, mental health and digital therapeutics, workforce and rostering AI, enterprise procurement and integration, and sovereign cloud and healthcare cybersecurity.",
+    onTheAgenda: [
+      "Day 2 keynotes: the AI-enabled hospital; running clinical AI safely",
+      "Day 2 1:2 sessions: ambient documentation at scale; nursing, workforce and rostering AI",
+      "Day 2 panels: the operations case for clinical AI; population health and predictive care; buying enterprise healthcare AI",
+      "Day 2 case studies: virtual care and remote monitoring; mental health and digital therapeutics",
+      "Day 2 Roundtables 1, 3 and 4",
+    ],
+    solutionProviders:
+      "Ambient documentation, decision support and GenAI agents; population health, predictive and monitoring; virtual care, digital front door and patient engagement; mental health and digital therapeutics; nursing, workforce and rostering AI; systems integration, EHR and interoperability; sovereign cloud, data centres and AI compute; healthcare cybersecurity.",
   },
 ];
 
-export const sixPartBlocks = [
-  {
-    num: "Block 1",
-    title: "Sector Priority Brief",
-    desc: "Opening framing by health authorities and hospital group CEOs establishing ranked clinical priorities, clinician shortage pressures, and immediate ROI benchmarks.",
-    accent: "cyan",
-  },
-  {
-    num: "Block 2",
-    title: "Buyer Evidence",
-    desc: "Frank, unvarnished clinical case studies examining real-world deployment hurdles, EMR integration friction, physician adoption challenges, and pilot post-mortems.",
-    accent: "green",
-  },
-  {
-    num: "Block 3",
-    title: "Risk and Trust Plenary",
-    desc: "Specialised regulatory panels detailing patient privacy assurance, clinical safety validation, bias mitigation across diverse demographic datasets, and regulatory compliance.",
-    accent: "cyan",
-  },
-  {
-    num: "Block 4",
-    title: "Parallel Breakout Clinics",
-    desc: "Two interactive 75-minute parallel workshop clinics: Clinic A: Ambient Clinical Voice, Copilots & Documentation (Hosted by Engagement Partner) | Clinic B: Diagnostic AI, Radiology Triage & Clinical Decision Support (Hosted by Engagement Partner).",
-    accent: "green",
-  },
-  {
-    num: "Block 5",
-    title: "Applied Case Studies",
-    desc: "Applied demonstrations detailing hospital capacity optimisation, operating theatre scheduling, and precision medicine breakthroughs across live hospital workflows.",
-    accent: "cyan",
-  },
-  {
-    num: "Block 6",
-    title: "Outcome Roundtables",
-    desc: "Curated peer discussions recording next actions, hospital procurement specifications, and verified vendor evaluation criteria for 2027 deployments.",
-    accent: "green",
-  },
+export const programmeAtAGlanceTiles = [
+  { num: "6", title: "buyer-led panels", desc: "three a day, 40 minutes each" },
+  { num: "10", title: "keynotes and fireside chats", desc: "including a government keynote each morning" },
+  { num: "8", title: "case studies and 1:2 buyer/seller sessions", desc: "each built around a named buyer" },
+  { num: "8", title: "closed-door roundtables", desc: "four a day, 15–25 buyers each" },
+  { num: "2", title: "closed-door VIP breakfasts", desc: "one each morning, by invitation" },
+  { num: "10", title: "showcase pitches", desc: "five 5-minute pitches each afternoon" },
 ];
-
-function ThemeIcon({ index }: { index: number }) {
-  const normalized = ((index % 4) + 4) % 4;
-  if (normalized === 0) {
-    return (
-      <svg className="w-[23px] h-[23px] fill-none stroke-current stroke-[1.8] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 3 4 7v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10V7l-8-4Z" />
-        <path d="m9 12 2 2 4-4" />
-      </svg>
-    );
-  }
-  if (normalized === 1) {
-    return (
-      <svg className="w-[23px] h-[23px] fill-none stroke-current stroke-[1.8] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 4 4 8l8 4 8-4-8-4Z" />
-        <path d="m4 12 8 4 8-4" />
-        <path d="m4 16 8 4 8-4" />
-      </svg>
-    );
-  }
-  if (normalized === 2) {
-    return (
-      <svg className="w-[23px] h-[23px] fill-none stroke-current stroke-[1.8] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M4 20h16" />
-        <path d="M6 20V9h5v11" />
-        <path d="M13 20V4h5v16" />
-        <path d="M8 12h1M8 15h1M15 8h1M15 11h1M15 14h1" />
-      </svg>
-    );
-  }
-  return (
-    <svg className="w-[23px] h-[23px] fill-none stroke-current stroke-[1.8] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M12 4v5" />
-      <path d="M6 14h12" />
-      <path d="M8 20h8" />
-      <path d="M12 9 6 14l6 5 6-5-6-5Z" />
-    </svg>
-  );
-}
-
 export function AgendaSection({
   title = (
     <>
-      Four operational mandates. <GradientText>One day.</GradientText>
+      Five pillars <GradientText>across two days.</GradientText>
     </>
   ),
-  subtitle = null,
-  description = null,
+  subtitle = "The programme",
+  description = "From imaging and pathology to genomics, payment and care delivery: each pillar answers one question buyers must settle before healthcare AI scales.",
   showSixBlocks = true,
+  showDetailedPillarMeta = false,
 }: {
   title?: ReactNode;
   subtitle?: ReactNode | null;
   description?: ReactNode | null;
   showSixBlocks?: boolean;
+  showDetailedPillarMeta?: boolean;
 }) {
   const [expandedPillar, setExpandedPillar] = useState<number | null>(null);
 
   return (
     <section
-      className="relative py-[104px] bg-[#F7F9FC] max-sm:py-[72px]"
+      className="relative py-[100px] bg-[#F7F9FC] border-t border-[#CCE1F1] max-sm:py-[72px]"
       id="agenda"
     >
-      <div className="w-[min(1172px,calc(100%-48px))] mx-auto max-sm:w-[min(100%-32px,1172px)]">
+      <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         {/* Headings */}
-        {subtitle && (
-          <div className="text-center mb-3">
-            <span className="inline-block font-mono text-[12px] uppercase tracking-[2.4px] text-[#0069B8] font-bold">
+        <div className="text-center max-w-[820px] mx-auto mb-[44px]">
+          {subtitle && (
+            <span className="inline-block font-sans text-[12px] uppercase tracking-[0.14em] text-[#0069B8] font-bold mb-3">
               {subtitle}
             </span>
-          </div>
-        )}
-        <h2
-          data-aos="fade-up"
-          className="text-center font-[850] text-[#08121E] leading-[1.04] tracking-[-0.01em] text-[clamp(36px,4.8vw,56px)] mb-[44px]"
-        >
-          {title}
-        </h2>
-        {description && (
-          <p
+          )}
+          <h2
             data-aos="fade-up"
-            data-aos-delay="100"
-            className="w-full mx-auto -mt-6 text-center text-[#334155] text-[18px] leading-[1.55] mb-[44px]"
+            className="m-0 text-center font-bold text-[#08121E] leading-[1.06] tracking-[-0.02em] text-[clamp(34px,4.5vw,52px)]"
           >
-            {description}
-          </p>
-        )}
+            {title}
+          </h2>
+          {description && (
+            <p
+              data-aos="fade-up"
+              data-aos-delay="100"
+              className="mt-4 mb-0 text-center text-[#334A63] text-[17.5px] leading-[1.6]"
+            >
+              {description}
+            </p>
+          )}
+        </div>
 
-        {/* Component C3 — Expandable Pillar Cards (4 Cards in 2x2 Equal-Height Grid) */}
-        <div className="grid grid-cols-2 gap-6 auto-rows-fr items-stretch max-md:grid-cols-1 max-md:auto-rows-auto">
+        {/* Five Expandable Pillar Cards (3 on top, 2 balanced on bottom on desktop) */}
+        <div className="grid grid-cols-6 gap-5 items-stretch max-lg:grid-cols-2 max-sm:grid-cols-1">
           {themeItems.map((theme, idx) => {
-            const isExpanded = expandedPillar === idx;
+            const isExpanded = showDetailedPillarMeta || expandedPillar === idx;
             return (
               <article
                 key={theme.index}
-                data-aos={idx % 2 === 0 ? "fade-right" : "fade-left"}
-                data-aos-delay={String((idx % 2) * 150)}
-                onMouseEnter={() => setExpandedPillar(idx)}
-                onMouseLeave={() => setExpandedPillar(null)}
-                onClick={() => setExpandedPillar(isExpanded ? null : idx)}
-                className={`group relative flex h-full flex-col justify-between p-7 rounded-[20px] border transition-all duration-300 cursor-pointer text-left bg-white ${
+                data-aos="fade-up"
+                data-aos-delay={String((idx % 3) * 90)}
+                onClick={() => {
+                  if (!showDetailedPillarMeta) {
+                    setExpandedPillar(expandedPillar === idx ? null : idx);
+                  }
+                }}
+                className={`group relative flex h-full flex-col justify-between p-7 rounded-[10px] border transition-all duration-300 text-left bg-white ${
+                  idx < 3 ? "col-span-2" : "col-span-3"
+                } max-lg:col-span-1 ${
+                  !showDetailedPillarMeta ? "cursor-pointer" : ""
+                } ${
                   isExpanded
-                    ? "border-[#F15928] shadow-[0_20px_48px_rgba(8,18,30,0.12)] -translate-y-1"
+                    ? "border-[#F15928] shadow-[0_20px_48px_rgba(8,18,30,0.12)] -translate-y-0.5"
                     : "border-[#0069B8]/22 shadow-[0_12px_32px_rgba(8,18,30,0.06)] hover:border-[#0069B8]"
                 }`}
               >
                 <div className="flex flex-1 flex-col">
-                  <div className="flex items-center justify-between gap-3 mb-5">
-                    <span
-                      className={`grid place-items-center w-[48px] h-[48px] border rounded-[14px] transition-all duration-300 ${
-                        isExpanded
-                          ? "border-[#F15928] bg-[#F15928]/10 text-[#F15928]"
-                          : "border-[#0069B8]/25 bg-[#0069B8]/10 text-[#0069B8]"
-                      }`}
-                    >
-                      <ThemeIcon index={idx} />
+                  <div className="flex items-center justify-between gap-3 mb-4">
+                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-[4px] border border-[#CCE1F1] bg-[#F7F9FC] text-[#0069B8] font-sans text-[12px] font-bold uppercase tracking-[0.12em]">
+                      <span className="text-[#F15928]">{theme.index}</span>
+                      <span>{theme.name}</span>
                     </span>
-                    <div className="flex items-center gap-2">
-                      <span
-                        className={`px-3 py-1 rounded-full border font-mono text-[11px] font-bold uppercase tracking-[1.8px] transition-colors duration-300 ${
-                          isExpanded
-                            ? "border-[#F15928]/50 bg-[#F15928]/10 text-[#F15928]"
-                            : "border-[#0069B8]/25 bg-[#F7F9FC] text-[#0069B8]"
-                        }`}
-                      >
-                        Sector Pillar
+                    <span className="text-[#475D75] font-mono text-[11.5px] font-semibold">({theme.day})</span>
+                    {!showDetailedPillarMeta && (
+                      <span className="text-[#475D75] font-mono text-[11.5px] px-2.5 py-1 rounded-[4px] border border-[#CCE1F1] bg-[#F7F9FC]">
+                        {isExpanded ? "− Scope" : "+ Scope"}
                       </span>
-                      <span className="text-[#52657A] font-mono text-xs px-2 py-0.5 rounded border border-[#0069B8]/20 bg-[#F7F9FC]">
-                        {isExpanded ? "− Collapse" : "+ Expand Scope"}
-                      </span>
-                    </div>
+                    )}
                   </div>
 
-                  <h3
-                    className={`m-0 mb-3 font-extrabold text-[21px] leading-[1.26] transition-colors duration-200 ${
-                      isExpanded ? "text-[#0069B8]" : "text-[#08121E]"
-                    }`}
-                  >
-                    {theme.label}
+                  <h3 className="m-0 mb-3 font-extrabold text-[20px] leading-[1.3] text-[#08121E] group-hover:text-[#0069B8] transition-colors">
+                    {theme.question}
                   </h3>
-
-                  <p className="m-0 text-[#334155] text-[15.5px] leading-[1.6]">
-                    {theme.shortDesc}
-                  </p>
 
                   <div
                     className={`grid transition-all duration-300 ease-out overflow-hidden ${
                       isExpanded
-                        ? "grid-rows-[1fr] opacity-100 mt-5 pt-4 border-t border-[#0069B8]/15"
+                        ? "grid-rows-[1fr] opacity-100 mt-3 pt-4 border-t border-[#0069B8]/15"
                         : "grid-rows-[0fr] opacity-0 mt-0 pt-0 border-t border-transparent"
                     }`}
                   >
-                    <div className="min-h-0 space-y-3 overflow-hidden">
+                    <div className="min-h-0 space-y-4 overflow-hidden">
                       <div>
-                        <span className="block font-mono text-[11px] uppercase tracking-[1.6px] text-[#0069B8] font-bold mb-1">
-                          Operational Scope &amp; Technical Focus
+                        <span className="block font-sans text-[11px] uppercase tracking-[0.12em] text-[#0069B8] font-bold mb-1">
+                          Scope
                         </span>
-                        <p className="m-0 text-[#334155] text-[14.5px] leading-[1.6]">
-                          {theme.expandedScope}
+                        <p className="m-0 text-[#334A63] text-[14.5px] leading-[1.6]">
+                          {theme.scope}
                         </p>
                       </div>
-                      <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#F7F9FC] border border-[#0069B8]/20 text-[#08121E] font-mono text-[11.5px]">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#F15928]" />
-                        Format: {theme.clinicalFormat}
-                      </div>
+
+                      {showDetailedPillarMeta && (
+                        <>
+                          <div>
+                            <span className="block font-sans text-[11px] uppercase tracking-[0.12em] text-[#33B1BD] font-bold mb-1.5">
+                              On the agenda
+                            </span>
+                            <ul className="m-0 pl-4 space-y-1 text-[#334A63] text-[14px] leading-[1.55]">
+                              {theme.onTheAgenda.map((item) => (
+                                <li key={item}>{item}</li>
+                              ))}
+                            </ul>
+                          </div>
+                          <div>
+                            <span className="block font-sans text-[11px] uppercase tracking-[0.12em] text-[#F15928] font-bold mb-1">
+                              Solution providers
+                            </span>
+                            <p className="m-0 text-[#334A63] text-[14px] leading-[1.55]">
+                              {theme.solutionProviders}
+                            </p>
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -260,55 +237,46 @@ export function AgendaSection({
           })}
         </div>
 
-        {/* S6 · Programme Architecture (Six-Part Block Methodology) */}
+        {/* Button under Five Pillars */}
+        {!showDetailedPillarMeta && (
+          <div className="mt-10 flex justify-center">
+            <a href="/dubai/healthcare/agenda/agenda/" className="bb-btn-primary">
+              View the Agenda <span className="bb-btn-arrow">→</span>
+            </a>
+          </div>
+        )}
+
+        {/* S6 · Programme at a glance (6 Tiles — replaces old 6-part block methodology) */}
         {showSixBlocks && (
-          <div className="mt-24 pt-16 border-t border-[#0069B8]/20">
-            <div className="text-center mb-12">
-              <h3 className="text-center font-[850] text-[#08121E] leading-[1.08] tracking-[-0.01em] text-[clamp(30px,4vw,46px)] w-full mx-auto">
-                Engineered to drive healthcare buyers from boardroom priorities down to{" "}
-                <GradientText>concrete procurement.</GradientText>
+          <div className="mt-20 pt-16 border-t border-[#0069B8]/20">
+            <div className="text-center mb-10">
+              <span className="inline-block font-sans text-[12px] uppercase tracking-[0.14em] text-[#0069B8] font-bold mb-2">
+                Programme at a glance
+              </span>
+              <h3 className="m-0 text-center font-bold text-[#08121E] leading-[1.08] tracking-[-0.02em] text-[clamp(28px,3.8vw,44px)]">
+                Built to turn conversation into <GradientText>pipeline.</GradientText>
               </h3>
             </div>
 
-            <div className="grid grid-cols-3 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
-              {sixPartBlocks.map((block) => {
-                const isGreen = block.accent === "green";
-                return (
-                  <div
-                    key={block.num}
-                    className={`p-6 rounded-[18px] border bg-white shadow-[0_12px_30px_rgba(8,18,30,0.05)] transition-all duration-300 hover:-translate-y-1 ${
-                      isGreen
-                        ? "border-[#0069B8]/22 hover:border-[#F15928]"
-                        : "border-[#0069B8]/22 hover:border-[#009EAD]"
-                    }`}
-                  >
-                    <span
-                      className={`inline-block px-3 py-1 rounded-full font-mono text-[11px] font-bold uppercase tracking-[1.6px] mb-3 border ${
-                        isGreen
-                          ? "border-[#F15928]/35 bg-[#F15928]/10 text-[#F15928]"
-                          : "border-[#009EAD]/35 bg-[#009EAD]/10 text-[#009EAD]"
-                      }`}
-                    >
-                      {block.num}
-                    </span>
-                    <h4 className="m-0 mb-2.5 text-[#08121E] font-extrabold text-[19px] leading-snug">
-                      {block.title}
-                    </h4>
-                    <p className="m-0 text-[#334155] text-[14.5px] leading-[1.6]">
-                      {block.desc}
-                    </p>
-                  </div>
-                );
-              })}
-            </div>
-
-            <div className="mt-10 flex justify-center">
-              <a
-                href="/dubai/healthcare/agenda/agenda/"
-                className="bb-btn-primary"
-              >
-                Explore the Event Schedule <span className="bb-btn-arrow">→</span>
-              </a>
+            <div className="grid grid-cols-3 gap-4 max-lg:grid-cols-2 max-sm:grid-cols-1">
+              {programmeAtAGlanceTiles.map((tile, idx) => (
+                <div
+                  key={tile.title}
+                  data-aos="fade-up"
+                  data-aos-delay={String((idx % 4) * 70)}
+                  className="p-6 rounded-[8px] border border-[#CCE1F1] bg-white shadow-[0_10px_28px_rgba(8,18,30,0.05)] hover:-translate-y-0.5 hover:border-[#009EAD] transition-all duration-300"
+                >
+                  <strong className="block text-[#F15928] font-bold text-[32px] leading-none tabular-nums mb-2">
+                    {tile.num}
+                  </strong>
+                  <h4 className="m-0 mb-1 text-[#08121E] font-extrabold text-[16.5px] leading-snug">
+                    {tile.title}
+                  </h4>
+                  <p className="m-0 text-[#475D75] text-[13.5px] leading-[1.5]">
+                    {tile.desc}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         )}

@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Session Tracker | World AI Show | Healthcare and Life Sciences | Dubai 2027",
-  description: "Session Attendance Tracker for World AI Show | Healthcare and Life Sciences | Dubai 2027.",
+  title: "Session Tracker | World AI Show – Healthcare & Diagnostics | Dubai 2027",
+  description: "Session Attendance Tracker for World AI Show – Healthcare & Diagnostics | Dubai 2027.",
 };
 
 export default function SessionTrackerPage() {

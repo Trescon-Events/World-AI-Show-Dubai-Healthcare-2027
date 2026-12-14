@@ -2,15 +2,22 @@
 
 import { Button, GradientText } from "../Shared";
 
+const metaChips = [
+  "Wed 2 – Thu 3 June 2027",
+  "08:30 – 17:15 each day",
+  "Dubai, UAE · Venue TBC",
+  "2-Day Executive Summit",
+];
+
 export function HeroSection() {
   return (
     <section
-      className="hero-bg relative min-h-[820px] grid place-items-center overflow-hidden text-center max-[980px]:min-h-[760px] max-sm:min-h-[720px]"
+      className="hero-bg relative min-h-[820px] grid place-items-center overflow-hidden max-[980px]:min-h-[760px] max-sm:min-h-[700px]"
       id="home"
     >
       {/* Background Video Layer */}
       <video
-        className="absolute inset-0 w-full h-full object-cover opacity-100 brightness-[1.25] contrast-[1.06] z-0"
+        className="absolute inset-0 w-full h-full object-cover opacity-100 brightness-[1.2] contrast-[1.06] z-0"
         autoPlay
         muted
         loop
@@ -21,117 +28,97 @@ export function HeroSection() {
         <source src="/dubai/healthcare/videos/wais-mumbai-hero-banner.webm" type="video/webm" />
       </video>
 
-      {/* Single Light Dark-Blue Tint Overlay */}
+      {/* Dark-Blue Readability Scrim */}
       <div
         className="absolute inset-0 z-[1] pointer-events-none"
         style={{
           background:
-            "linear-gradient(180deg, rgba(8, 18, 30, 0.56) 0%, rgba(8, 18, 30, 0.48) 60%, rgba(8, 18, 30, 0.92) 100%)",
+            "linear-gradient(96deg, rgba(8, 18, 30, 0.90) 0%, rgba(8, 18, 30, 0.72) 55%, rgba(8, 18, 30, 0.56) 100%)",
         }}
         aria-hidden="true"
       />
 
-      {/* Hero Content */}
-      <div className="w-[min(1172px,calc(100%-48px))] max-sm:w-[min(100%-32px,1172px)] relative z-10 mx-auto pt-[165px] lg:pt-[180px] pb-16 max-sm:pt-[124px] max-sm:pb-12 flex flex-col items-center">
+      {/* Hero Content (Left-Aligned per Doc 01 S1) */}
+      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10  relative z-10 mx-auto pt-[165px] lg:pt-[180px] pb-20 max-sm:pt-[124px] max-sm:pb-14 flex flex-col items-start text-left">
         {/* Kicker */}
         <span
           data-aos="fade-down"
           data-aos-delay="30"
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#009EAD]/45 bg-[#0D1B2E]/85 text-[#009EAD] font-mono text-[11.5px] uppercase tracking-[2.2px] font-bold mb-3"
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-[4px] border border-[#009EAD]/45 bg-[#002A4A]/85 text-[#33B1BD] font-sans text-[11.5px] uppercase tracking-[0.14em] font-bold mb-4"
         >
-          World AI Show Industry Series · Sector Edition
+          World AI Show Industry Series · Healthcare &amp; Diagnostics
         </span>
 
         {/* Event Lockup Sub-label */}
         <p
           data-aos="fade-down"
-          data-aos-delay="50"
-          className="text-white/95 font-mono text-[14px] sm:text-[17px] lg:text-[19px] uppercase tracking-[2.2px] font-bold mb-4"
+          data-aos-delay="60"
+          className="m-0 text-white/95 font-sans text-[13.5px] sm:text-[15.5px] uppercase tracking-[0.14em] font-bold mb-4"
         >
-          World AI Show | Healthcare and Life Sciences | Dubai 2027
+          World AI Show | Healthcare &amp; Diagnostics | Dubai 2027
         </p>
 
         {/* Hero Title */}
         <h1
           data-aos="fade-up"
           data-aos-delay="100"
-          className="w-full mx-auto text-white font-[850] leading-[1.08] xl:leading-[70px] tracking-[-0.01em] text-[clamp(32px,4.6vw,64px)] xl:text-[64px] text-center mb-3"
+          className="max-w-[920px] m-0 text-white font-bold leading-[1.06] tracking-[-0.02em] text-[clamp(34px,4.8vw,62px)] mb-4"
         >
-          <span className="block">Deployable, governed AI for</span>
-          <span className="block"><GradientText>clinical care &amp; hospital operations.</GradientText></span>
+          Where healthcare AI gets{" "}
+          <GradientText>approved, reimbursed and bought.</GradientText>
         </h1>
 
-        {/* Thesis */}
+        {/* Sub-headline */}
         <p
           data-aos="fade-up"
           data-aos-delay="150"
-          className="text-[#009EAD] font-mono text-[14px] sm:text-[16px] uppercase tracking-[2px] font-bold mb-4"
+          className="m-0 text-[#66C5CE] font-display text-[clamp(18px,2.2vw,24px)] font-bold tracking-[-0.01em] mb-4"
         >
-          From use case to operating outcome.
+          One venue, two days, three decisions.
         </p>
 
         {/* Standfirst */}
         <p
           data-aos="fade-up"
           data-aos-delay="200"
-          className="w-full mx-auto text-[#F7F9FC]/84 text-[clamp(15px,1.55vw,18.5px)] xl:text-[18.5px] font-normal leading-relaxed xl:leading-[30px] tracking-normal text-center mb-8"
+          className="max-w-[780px] m-0 text-[#CCE1F1] text-[clamp(15.5px,1.4vw,18px)] font-normal leading-[1.65] mb-7"
         >
-          Dubai&rsquo;s buyer-led forum connecting 300+ hospital group CXOs, Chief Medical Officers, and health regulators to validate clinical evidence, EMR integration, and 2027 health tech procurement.
+          World AI Show – Healthcare &amp; Diagnostics is the two-day Dubai executive summit where healthcare AI gets approved, reimbursed and bought. Convening 300+ decision-makers from hospital groups, laboratories, payers and regulators on 2–3 June 2027 in Dubai. Event by Trescon.
         </p>
 
-        <div data-aos="fade-in" data-aos-delay="250" className="w-full border-t border-[#0069B8]/40 opacity-80 mt-1" />
-
-        {/* Event Meta Footer */}
+        {/* Meta Chips */}
         <div
           data-aos="fade-up"
-          data-aos-delay="300"
-          className="grid grid-cols-[max-content_max-content_max-content] justify-center items-center gap-6 w-full mx-auto mt-7 text-center max-[980px]:grid-cols-1 max-sm:gap-3 max-sm:mt-5"
+          data-aos-delay="250"
+          className="flex flex-wrap items-center gap-2.5 mb-9"
         >
-          {/* Column 1: Dates */}
-          <div className="pr-6 border-r border-white/25 text-center max-[980px]:border-r-0 max-[980px]:pr-0 max-sm:w-full max-sm:pb-3 max-sm:border-b max-sm:border-white/20">
-            <strong className="block text-[34px] font-[850] text-white leading-none max-sm:text-[26px]">
-              <GradientText>25</GradientText>
-            </strong>
-            <span className="block mt-2 text-[13px] font-bold text-[#F7F9FC]/80 uppercase tracking-[1.5px] max-sm:text-[12px] max-sm:mt-1.5">
-              MARCH 2027
+          {metaChips.map((chip) => (
+            <span
+              key={chip}
+              className="inline-flex items-center px-3.5 py-2 rounded-[4px] border border-[#0069B8]/40 bg-[#002A4A]/90 text-white font-mono text-[12px] font-semibold tracking-[0.6px]"
+            >
+              {chip}
             </span>
-          </div>
-
-          {/* Column 2: Venue */}
-          <div className="pr-6 border-r border-white/25 text-center max-[980px]:border-r-0 max-[980px]:pr-0 max-sm:w-full max-sm:pb-3 max-sm:border-b max-sm:border-white/20">
-            <strong className="block text-[34px] font-[850] text-white leading-none max-sm:text-[26px]">
-              <GradientText>Dubai</GradientText>, United Arab Emirates
-            </strong>
-            <span className="block mt-2 text-[13px] font-bold text-[#F7F9FC]/80 uppercase tracking-[1.5px] max-sm:text-[12px] max-sm:mt-1.5">
-              DAY 2 · MARCH DUBAI CLUSTER
-            </span>
-          </div>
-
-          {/* Column 3: Duration */}
-          <div className="text-left max-[980px]:text-center max-sm:w-full">
-            <strong className="block text-[34px] font-[850] text-white leading-none max-sm:text-[26px]">
-              1-<GradientText>Day</GradientText>
-            </strong>
-            <span className="block mt-2 text-[13px] font-bold text-[#F7F9FC]/80 uppercase tracking-[1.5px] max-sm:text-[12px] max-sm:mt-1.5">
-              EXECUTIVE DECISION FORUM
-            </span>
-          </div>
+          ))}
         </div>
+
+        <p className="m-0 -mt-5 mb-9 text-[#CCE1F1] font-mono text-[12.5px] font-semibold tracking-[0.6px]">Co-located with World AI Show – Sovereign AI &amp; Cloud</p>
 
         {/* Hero CTA Actions */}
         <div
           data-aos="fade-up"
-          data-aos-delay="400"
-          className="flex justify-center flex-wrap gap-3.5 mt-9 max-sm:flex-col max-sm:items-center max-sm:gap-3.5 max-sm:w-full max-sm:max-w-[340px]"
+          data-aos-delay="320"
+          className="flex flex-wrap gap-3.5 max-sm:flex-col max-sm:w-full max-sm:max-w-[340px]"
         >
           <Button href="/dubai/healthcare/attend/delegate/" showArrow={true}>
-            Book Tickets
+            Apply for Delegate Pass
           </Button>
           <Button href="/dubai/healthcare/sponsorship-enquiry/" variant="outline" showArrow={true}>
             Enquire for Sponsorship
           </Button>
         </div>
       </div>
+      <div className="absolute bottom-0 left-0 right-0 h-[2px] z-10 pointer-events-none" style={{ background: "linear-gradient(to right, #0069B8, rgba(0,158,173,0.65), transparent)" }} aria-hidden="true" />
     </section>
   );
 }

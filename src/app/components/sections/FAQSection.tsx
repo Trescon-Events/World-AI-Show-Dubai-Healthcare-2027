@@ -3,45 +3,64 @@
 import { useState } from "react";
 import { GradientText } from "../Shared";
 
-const faqs = [
+export const healthcareFaqs = [
   {
-    q: "What is World AI Show | Healthcare and Life Sciences | Dubai 2027?",
-    a: "World AI Show | Healthcare and Life Sciences | Dubai 2027 is a 1-Day Executive Decision Forum taking place on 25 March 2027 in Dubai, United Arab Emirates. It convenes 300+ pre-qualified hospital group CXOs, Chief Medical Officers, healthcare CIOs, clinical informatics leaders, and health regulators (maintaining a minimum 80%+ buy-side institutional ratio) to advance deployable, governed, and evidence-backed artificial intelligence for clinical care and health operations.",
+    q: "What is World AI Show – Healthcare & Diagnostics?",
+    a: "World AI Show – Healthcare & Diagnostics is a two-day Dubai executive summit bringing 300+ decision-makers—hospital group executives, diagnostics and laboratory directors, payers, regulators and investors—into one curated room, with 75–80% of the room targeted as buyers and every sponsor matched to them in advance. Day 1 is the diagnostics day: regulatory approval, imaging AI validated on GCC data, digital pathology and lab economics, precision medicine, and the payer evidence that makes diagnostic AI bankable. Day 2 is care delivery and clinical operations: ambient documentation, population health, claims and revenue cycle, virtual care, mental health, workforce and enterprise procurement. Organised by Trescon as part of the World AI Show Industry Series, co-located with World AI Show – Sovereign AI & Cloud.",
   },
   {
-    q: "How does this forum fit into the March Dubai Cluster?",
-    a: "The forum is positioned as Day 2 of the March Dubai Cluster, paired back-to-back with World AI Show | BFSI | Dubai 2027 on 24 March 2027. Both forums share venue infrastructure while maintaining distinct P&Ls, dedicated sector agendas, and pre-qualified buyer audiences.",
+    q: "When and where is it?",
+    a: "Wednesday 2 and Thursday 3 June 2027, 08:30 – 17:15 each day, in Dubai, United Arab Emirates. The venue will be announced soon.",
   },
   {
-    q: "How do Business Passes and delegate registration work?",
-    a: "All forum attendees register via a Business Pass. Senior healthcare executives, hospital operators, clinical leaders, health authority officials, and health payers attend subject to verification against an active operational mandate, while commercial Business Passes for healthtech providers, software vendors, and consultancies are strictly capped to protect the minimum 80%+ buy-side institutional ratio.",
+    q: "How are the two days different?",
+    a: "Day 1 is diagnostics: approval, imaging, pathology and precision medicine. Day 2 is care delivery and clinical operations: ambient documentation, population health, claims, virtual care, mental health, workforce and procurement. Many hospital groups send different leaders on each day.",
   },
   {
-    q: "How does UAE Federal Law No. 2 of 2019 govern health data sovereignty and cloud AI hosting?",
-    a: "UAE Federal Law No. 2 of 2019 requires all health and patient data originating in the UAE to remain stored and processed domestically unless a specific regulatory exemption is granted. The curriculum addresses sovereign clinical cloud architecture, FHIR interoperability, and compliance across Nabidh (DHA), Malaffi (DoH), and Riayati (MOHAP) health information exchanges.",
+    q: "Who attends?",
+    a: "300+ decision-makers across the two days, with 75–80% targeted as buyers: hospital group executives, chiefs of radiology and pathology, lab directors, genomics leads, nursing and operations leaders, CIOs, procurement heads, payers, regulators and investors.",
   },
   {
-    q: "What are the four core sector content pillars?",
-    a: "The 1-day curriculum is structured around four operational mandates: (01) Ambient Intelligence, Clinical Documentation & Workforce Relief; (02) Diagnostic Imaging Triage, Pathology & Time-Critical Care; (03) Health System Operations, Capacity & Supply Chain Resilience; and (04) Health Data Interoperability, Sovereign Governance & Life Sciences.",
+    q: "How do I attend?",
+    a: "There are two ways in. Qualified hospital, lab, payer and regulator leaders apply for a complimentary Delegate Pass, which is by invitation and vetted against an active mandate. Solution providers and consultancies book a paid Business Pass, which has a capped quota, or take part through a sponsorship package.",
   },
   {
-    q: "What sponsorship formats and booth sizes are available?",
-    a: "Commercial partnerships are structured around 20-minute plenary keynotes, exclusive leadership of 75-minute workshop clinics, standardised 6 sqm, 9 sqm, and 12 sqm concourse exhibition booths, and private 15-buyer CXO closed-door boardrooms.",
+    q: "What are the five pillars?",
+    a: "Detect (imaging AI), Diagnose (digital pathology and lab diagnostics), Personalise (genomics in routine care), Reimburse (approval and payment), and Deliver and Buy (care delivery, operations and enterprise procurement).",
   },
   {
-    q: "What is the CXO Closed-Door Boardroom format?",
-    a: "The CXO Closed-Door Boardroom is an exclusive 60-minute curated session hosting 15 pre-qualified wishlist hospital leaders and clinical decision-makers, complete with an opening address and dedicated executive moderation.",
+    q: "What happens on the stage?",
+    a: "Each day has three buyer-led panels, a government keynote, keynotes and fireside chats, case studies and 1:2 buyer/seller sessions, an Innovation Showcase and four closed-door roundtables. Every clinical session states the problem, the regulatory and deployment status, the supplier's role and the measurable result.",
   },
   {
-    q: "Who organises the World AI Show Series?",
-    a: "World AI Show | Healthcare and Life Sciences | Dubai 2027 is organised by Trescon, bringing an unrivalled international pedigree across 48 completed global World AI Show editions on four continents, convening 42,000+ C-level executives and 2,600+ expert speakers.",
+    q: "How does meeting sponsors work?",
+    a: "There are no pre-scheduled meeting slots. Our team introduces named buyers to sponsor representatives in person at their stands during the networking blocks and over lunch.",
+  },
+  {
+    q: "What is the Sovereign AI & Cloud event?",
+    a: "World AI Show – Sovereign AI & Cloud is a separate event held at the same venue on the same dates, with its own hall, agenda and buyer list.",
+  },
+  {
+    q: "How can my company take part?",
+    a: "Seven packages are available, from Start-up and Exhibitor Pods to the Headline package, with turnkey stands from 4 sqm to 18 sqm that run both days, and six to ten hosted introductions on eligible packages. Enquire for Sponsorship to receive the prospectus.",
+  },
+  {
+    q: "Can start-ups take part?",
+    a: "Yes. Start-up Pods are open to companies that are bootstrapped or pre-seed, incorporated on or after January 2024, with revenue under US$1 million.",
+  },
+  {
+    q: "How is my data used?",
+    a: "Attendee contact data is shared only with your consent, under the UAE Personal Data Protection Law (PDPL).",
+  },
+  {
+    q: "Who organises the summit?",
+    a: "Trescon, the team behind 48 editions of World AI Show across Asia-Pacific and the Middle East and North Africa.",
   },
 ];
-
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqs.map((item) => ({
+  mainEntity: healthcareFaqs.map((item) => ({
     "@type": "Question",
     name: item.q,
     acceptedAnswer: {
@@ -55,24 +74,22 @@ export function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="relative py-[104px] pt-[104px] bg-[#F7F9FC] max-sm:py-[72px]" id="faq">
+    <section className="relative py-10 sm:py-12 lg:py-14 bg-[#F7F9FC] border-t border-[#CCE1F1]" id="faq">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="w-[min(1172px,calc(100%-48px))] mx-auto max-sm:w-[min(100%-32px,1172px)]">
-        {/* Title */}
-        <h2 className="text-center font-[850] text-[#08121E] leading-[1.04] tracking-[-0.01em] text-[clamp(42px,5.2vw,60px)]">
+      <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
+        <h2 className="text-center font-bold text-[#08121E] leading-[1.04] tracking-[-0.02em] text-[clamp(36px,4.8vw,54px)]">
           Frequently asked <GradientText>questions.</GradientText>
         </h2>
 
-        {/* Semantic Accordion List */}
         <div
           data-aos="fade-up"
-          data-aos-delay="150"
-          className="w-full mx-auto mt-12 p-[26px_16px] border border-[#0069B8]/22 rounded-[24px] bg-white shadow-[0_14px_38px_rgba(8,18,30,0.06)] max-sm:p-3"
+          data-aos-delay="120"
+          className="w-full mx-auto mt-12 p-[26px_16px] border border-[#CCE1F1] rounded-[10px] bg-white shadow-[0_14px_38px_rgba(8,18,30,0.06)] max-sm:p-3"
         >
-          {faqs.map((faq, index) => {
+          {healthcareFaqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (
               <details
@@ -90,11 +107,11 @@ export function FAQSection() {
                   <strong className="text-[#08121E] font-extrabold text-[18px] group-open:text-[#F15928] transition-colors max-sm:text-[16px] leading-snug">
                     {faq.q}
                   </strong>
-                  <i className="text-[#52657A] group-open:text-[#F15928] font-normal not-italic text-right text-xl transition-transform group-open:rotate-45 block">
+                  <i className="text-[#475D75] group-open:text-[#F15928] font-normal not-italic text-right text-xl transition-transform group-open:rotate-45 block">
                     +
                   </i>
                 </summary>
-                <p className="mt-[-6px] mr-[76px] mb-6 ml-6 text-[#334155] text-[15px] leading-relaxed max-sm:mx-2 max-sm:mb-[22px]">
+                <p className="mt-[-6px] mr-[76px] mb-6 ml-6 text-[#334A63] text-[15px] leading-relaxed max-sm:mx-2 max-sm:mb-[22px]">
                   {faq.a}
                 </p>
               </details>

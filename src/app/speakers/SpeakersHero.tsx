@@ -1,7 +1,5 @@
 "use client";
 
-import { GradientText } from "../components/Shared";
-
 export function SpeakersHero() {
   return (
     <section
@@ -11,10 +9,13 @@ export function SpeakersHero() {
           'linear-gradient(90deg, rgba(8, 18, 30, 0.94) 0%, rgba(8, 18, 30, 0.68) 46%, rgba(8, 18, 30, 0.16) 100%), url("/dubai/healthcare/images/speakers/Speaker-banner.webp")',
       }}
     >
-      <div className="relative z-10 w-[min(1172px,calc(100%-48px))] max-sm:w-[min(100%-32px,1172px)] mx-auto">
-        <h1 className="m-0 text-white font-[850] leading-[1.06] tracking-[-0.01em] text-[clamp(36px,4.8vw,62px)] w-full uppercase">
-          MEET THE <GradientText>CLINICAL ARCHITECTS</GradientText> OF HEALTHCARE AI IN THE MIDDLE EAST
+      <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10  mx-auto">
+        <h1 className="m-0 text-white font-bold leading-[1.08] tracking-[-0.02em] text-[clamp(36px,4.6vw,60px)] max-w-[900px]">
+          Meet the people who <span className="text-[#33B1BD]">approve, reimburse and buy</span> healthcare AI.
         </h1>
+        <p className="m-0 mt-5 max-w-[680px] text-[#CCE1F1] text-[18px] leading-[1.6]">
+          60+ speakers and hosted VIPs across two days, from hospital groups, reference labs, genome programmes, payers and regulators across the UAE and GCC.
+        </p>
       </div>
     </section>
   );

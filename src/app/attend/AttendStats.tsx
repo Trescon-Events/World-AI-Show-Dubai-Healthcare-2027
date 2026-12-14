@@ -50,12 +50,12 @@ function Counter({ end, prefix = "", suffix = "", duration = 1500 }: { end: numb
   );
 }
 
-const statsData = [
-  { number: 300, prefix: "", suffix: "+", label: "Pre-Qualified Healthcare CXOs" },
-  { number: 80, prefix: "", suffix: "%+", label: "Buy-Side Institutional Ratio" },
-  { number: 45, prefix: "35–", suffix: "", label: "Expert Clinical & Technical Speakers" },
-  { number: 4, prefix: "", suffix: "", label: "Core Sector Content Pillars" },
-  { number: 48, prefix: "", suffix: "", label: "Global Series Editions" },
+const statsData: { number?: number; text?: string; prefix?: string; suffix?: string; label: string }[] = [
+  { number: 300, prefix: "", suffix: "+", label: "Decision-makers across two days" },
+  { text: "75–80%", label: "Targeted buyers" },
+  { number: 60, prefix: "", suffix: "+", label: "Speakers & hosted VIPs" },
+  { number: 8, prefix: "", suffix: "", label: "Closed-door roundtables" },
+  { number: 48, prefix: "", suffix: "", label: "World AI Show editions" },
 ];
 
 export function AttendStats() {
@@ -63,13 +63,13 @@ export function AttendStats() {
     <div className="grid grid-cols-5 gap-4 mt-9 max-[980px]:grid-cols-2 max-sm:grid-cols-1">
       {statsData.map((stat) => (
         <article
-          className="min-h-[143px] p-6 text-center flex flex-col items-center justify-center border border-[#0069B8]/52 rounded-[14px] bg-[#0D1B2E] shadow-[0_16px_40px_rgba(0,0,0,0.35)] group hover:-translate-y-1 hover:border-[#009EAD] transition-all duration-300"
+          className="min-h-[143px] p-6 text-center flex flex-col items-center justify-center border border-[#0069B8]/40 rounded-[8px] bg-[#002A4A]/50 shadow-[0_16px_40px_rgba(0,0,0,0.35)] group hover:-translate-y-1 hover:border-[#009EAD] transition-all duration-300"
           key={stat.label}
         >
-          <strong className="block text-[#009EAD] text-[34px] font-[850] leading-none">
-            <Counter end={stat.number} prefix={stat.prefix} suffix={stat.suffix} />
+          <strong className="block text-[#33B1BD] text-[34px] font-bold leading-none">
+            {stat.text ? stat.text : <Counter end={stat.number ?? 0} prefix={stat.prefix} suffix={stat.suffix} />}
           </strong>
-          <span className="block mt-[18px] text-[#F7F9FC]/80 text-[15px] leading-snug">{stat.label}</span>
+          <span className="block mt-[18px] text-[#CCE1F1] text-[15px] leading-snug">{stat.label}</span>
         </article>
       ))}
     </div>

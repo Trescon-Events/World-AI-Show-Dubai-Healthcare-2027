@@ -1,7 +1,5 @@
 "use client";
 
-import { GradientText } from "../components/Shared";
-
 export function PartnersHero() {
   return (
     <section
@@ -12,13 +10,19 @@ export function PartnersHero() {
           'linear-gradient(90deg, rgba(8, 18, 30, 0.94) 0%, rgba(8, 18, 30, 0.68) 46%, rgba(8, 18, 30, 0.16) 100%), url("/dubai/healthcare/images/sponsors/Partners-logo-banner.webp")',
       }}
     >
-      <div className="relative z-10 w-[min(1172px,calc(100%-48px))] max-sm:w-[min(100%-32px,1172px)] mx-auto">
-        <h1 className="m-0 text-white font-[850] leading-[1.06] tracking-[-0.01em] text-[clamp(42px,5.4vw,68px)] w-full">
-          <GradientText>Partner With us</GradientText> at World AI Show
+      <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10  mx-auto">
+        <h1 className="m-0 text-white font-bold leading-[1.06] tracking-[-0.01em] text-[clamp(42px,5.4vw,68px)] max-w-[900px]">
+          Partner with <span className="text-[#33B1BD]">World AI Show – Healthcare &amp; Diagnostics.</span>
         </h1>
-        <p className="w-full mt-6 mb-0 text-[#F7F9FC]/84 text-[19px] leading-relaxed max-sm:text-base">
-          Commercial partnerships are structured around plenary keynotes, exclusive workshop clinics, standardised concourse booths, and private CXO closed-door boardrooms.
+        <p className="max-w-[780px] mt-6 mb-0 text-[#CCE1F1] text-[19px] leading-relaxed max-sm:text-base">
+          Seven packages, from Start-up and Exhibitor Pods to Headline, built around hosted introductions with named buyers, stage roles and turnkey stands from 4 sqm to 18 sqm that run both days.
         </p>
+        <div className="mt-8">
+          <a href="/dubai/healthcare/sponsorship-enquiry/" className="bb-btn-primary">
+            Enquire for Sponsorship
+            <span className="bb-btn-arrow font-mono text-[16px] font-bold">→</span>
+          </a>
+        </div>
       </div>
     </section>
   );

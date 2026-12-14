@@ -2,16 +2,18 @@
 
 import { useMemo, useState } from "react";
 import { SpeakerCard } from "./SpeakerCard";
-import { GradientText } from "../components/Shared";
 import { speakers as pastSpeakers } from "./data";
 
 const FILTER_PILLS = [
   "All",
-  "Hospital Group CXOs",
-  "Chief Medical Officers (CMO)",
-  "Clinical Informatics Leads",
-  "Health Authorities & Regulators",
-  "Life Sciences & Genomics",
+  "Hospital group executives",
+  "Imaging & radiology",
+  "Pathology & laboratories",
+  "Genomics & precision medicine",
+  "Nursing & clinical operations",
+  "Payers & regulators",
+  "Digital, data & IT",
+  "Investors",
 ] as const;
 
 type FilterPill = (typeof FILTER_PILLS)[number];
@@ -19,22 +21,27 @@ type FilterPill = (typeof FILTER_PILLS)[number];
 function matchesFilter(designation: string, company: string, filter: FilterPill): boolean {
   if (filter === "All") return true;
   const d = `${designation} ${company}`.toLowerCase();
-  if (filter === "Hospital Group CXOs") {
-    return d.includes("ceo") || d.includes("cio") || d.includes("cto") || d.includes("chief") || d.includes("president") || d.includes("group");
+  const has = (...k: string[]) => k.some((x) => d.includes(x));
+  switch (filter) {
+    case "Hospital group executives":
+      return has("ceo", "cio", "cto", "chief", "president", "group", "hospital", "medical");
+    case "Imaging & radiology":
+      return has("imaging", "radiolog");
+    case "Pathology & laboratories":
+      return has("patholog", "laborator", "lab ", "diagnostic");
+    case "Genomics & precision medicine":
+      return has("genom", "precision", "research", "science");
+    case "Nursing & clinical operations":
+      return has("nurs", "clinical operations", "operations");
+    case "Payers & regulators":
+      return has("authority", "mohap", "ministry", "government", "policy", "regulat", "insur", "payer");
+    case "Digital, data & IT":
+      return has("digital", "data", "ai", "information", "analytics", "technology", "it ");
+    case "Investors":
+      return has("invest", "venture", "capital", "fund");
+    default:
+      return true;
   }
-  if (filter === "Chief Medical Officers (CMO)") {
-    return d.includes("dr.") || d.includes("dr ") || d.includes("health") || d.includes("medical") || d.includes("clinical") || d.includes("advisor");
-  }
-  if (filter === "Clinical Informatics Leads") {
-    return d.includes("digital") || d.includes("data") || d.includes("ai") || d.includes("information") || d.includes("analytics") || d.includes("standards");
-  }
-  if (filter === "Health Authorities & Regulators") {
-    return d.includes("authority") || d.includes("mohap") || d.includes("ministry") || d.includes("government") || d.includes("policy") || d.includes("director");
-  }
-  if (filter === "Life Sciences & Genomics") {
-    return d.includes("research") || d.includes("university") || d.includes("science") || d.includes("innovation") || d.includes("professor") || d.includes("dr");
-  }
-  return true;
 }
 
 export function SpeakersList() {
@@ -66,21 +73,21 @@ export function SpeakersList() {
   }, [baseList, searchQuery, activeFilter]);
 
   return (
-    <section className="relative py-[92px] bg-[#F7F9FC] max-sm:py-[62px]" id="lineup">
-      <div className="w-[min(1172px,calc(100%-48px))] mx-auto max-sm:w-[min(100%-32px,1172px)]">
+    <section className="relative py-10 sm:py-12 lg:py-14 bg-[#F7F9FC]" id="lineup">
+      <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
 
         {/* Clinical & Technical Faculty Pre-Announcement Banner (Section 09) */}
-        <div className="mb-12 p-7 rounded-2xl border border-[#0069B8]/22 bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="mb-12 p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="max-w-[740px]">
-            <span className="inline-block font-mono text-[11px] font-bold uppercase tracking-[2px] text-[#0069B8] mb-2">
-              Clinical &amp; Technical Faculty · 2027 Cohort Status
+            <span className="inline-block font-sans text-[11px] font-bold uppercase tracking-[0.14em] text-[#0069B8] mb-2">
+              2027 faculty · announced in rounds
             </span>
-            <p className="m-0 text-[#334155] text-[16px] leading-relaxed">
-              The 2027 Dubai Healthcare Faculty is currently under peer review. 35–45 senior Hospital Group CXOs, Chief Medical Officers, Clinical Informatics Leads, and Health Authorities will be announced in rolling cohorts.
+            <p className="m-0 text-[#334A63] text-[16px] leading-relaxed">
+              The 2027 faculty is being confirmed. Speakers will be announced in rounds ahead of 2–3 June 2027. In the meantime, browse past World AI Show speakers below.
             </p>
           </div>
           <a
-            href="/dubai/healthcare/agenda/call-for-speakers/"
+            href="/dubai/healthcare/speaker-enquiry/"
             className="bb-btn-primary shrink-0 whitespace-nowrap"
           >
             Have a deployment case study? Apply to speak <span className="bb-btn-arrow">→</span>
@@ -90,18 +97,18 @@ export function SpeakersList() {
         {/* Search & Filter Controls (Section 09) */}
         <div className="mb-10 flex flex-col gap-5">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#0069B8]/18 pb-6">
-            <h2 className="font-[850] text-[#08121E] leading-tight tracking-[-0.01em] text-[clamp(28px,3.6vw,42px)] m-0">
-              Global Series <GradientText>Past Speakers</GradientText>
+            <h2 className="font-bold text-[#08121E] leading-tight tracking-[-0.01em] text-[clamp(28px,3.6vw,42px)] m-0">
+              Past World AI Show speakers
             </h2>
 
-            {/* Search by name, designation, or company */}
+            {/* Search by name, title or organisation */}
             <div className="relative w-full max-w-[360px]">
               <input
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search by name, designation, or company"
-                className="w-full h-[44px] px-4 rounded-full bg-white border border-[#0069B8]/25 text-[#08121E] text-[14px] placeholder:text-[#52657A] focus:outline-none focus:border-[#0069B8] transition-colors"
+                placeholder="Search by name, title or organisation"
+                className="w-full h-[44px] px-4 rounded-[4px] bg-white border border-[#CCE1F1] text-[#08121E] text-[14px] placeholder:text-[#475D75] focus:outline-none focus:border-[#0069B8] transition-colors"
               />
             </div>
           </div>
@@ -115,10 +122,10 @@ export function SpeakersList() {
                   key={pill}
                   type="button"
                   onClick={() => setActiveFilter(pill)}
-                  className={`px-4 py-2 rounded-full font-mono text-[12px] uppercase tracking-[1.2px] font-bold transition-all duration-200 cursor-pointer border ${
+                  className={`px-4 py-2 rounded-[4px] font-sans text-[12px] uppercase tracking-[0.12em] font-bold transition-all duration-200 cursor-pointer border ${
                     isActive
                       ? "bg-[#0069B8] text-white border-[#0069B8]"
-                      : "bg-white text-[#334155] border-[#0069B8]/22 hover:border-[#0069B8] hover:text-[#0069B8]"
+                      : "bg-white text-[#334A63] border-[#CCE1F1] hover:border-[#0069B8] hover:text-[#0069B8]"
                   }`}
                 >
                   {pill}
@@ -129,7 +136,7 @@ export function SpeakersList() {
         </div>
 
         {filteredSpeakers.length === 0 ? (
-          <p className="text-[#52657A] text-lg">No speakers match your current search or filter criteria.</p>
+          <p className="text-[#475D75] text-lg">No speakers match your search.</p>
         ) : (
           <div className="speaker-grid grid grid-cols-4 gap-[20px] max-[980px]:grid-cols-2 max-sm:grid-cols-1">
             {filteredSpeakers.map((speaker, index) => (

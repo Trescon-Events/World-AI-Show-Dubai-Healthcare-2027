@@ -1,122 +1,60 @@
 "use client";
 
 import React from "react";
-import { GradientText } from "../components/Shared";
+
+const Arrow = () => (
+  <svg className="bb-btn-arrow w-4 h-4 flex-shrink-0 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.8">
+    <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+  </svg>
+);
+
+function Stat({ value, label, color }: { value: string; label: string; color: string }) {
+  return (
+    <div className="flex flex-col pr-2">
+      <strong className="text-[24px] xl:text-[26px] font-bold leading-none tracking-tight tabular-nums" style={{ color }}>
+        {value}
+      </strong>
+      <span className="mt-1.5 text-[10.5px] font-sans font-bold uppercase tracking-[0.12em] text-[#CCE1F1] leading-snug">{label}</span>
+    </div>
+  );
+}
 
 export function SpeakersCTASection() {
   return (
-    <section className="relative py-[104px] max-sm:py-[72px] bg-[#08121E] overflow-visible border-t border-[#0069B8]/30" id="cta">
-      <div className="relative z-10 w-[min(1172px,calc(100%-48px))] mx-auto max-sm:w-[min(100%-32px,1172px)]">
+    <section className="relative py-9 sm:py-11 lg:py-12 bg-[#08121E] overflow-visible border-t border-[#0069B8]/35" id="cta">
+      <div className="relative z-10 w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-7 items-stretch overflow-visible">
-          {/* ── Card 1: Business Pass ── */}
-          <article className="group relative p-10 max-sm:p-7 rounded-[28px] border border-[#0069B8]/42 bg-[#0D1B2E] shadow-[0_24px_64px_rgba(0,0,0,0.45)] hover:border-[#F15928] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+          <article className="relative p-10 max-sm:p-7 rounded-[12px] border border-[#0069B8]/42 bg-[#002A4A]/50 hover:border-[#009EAD] hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
             <div>
-              <div className="grid grid-cols-3 gap-3 mb-8 p-4 rounded-2xl border border-[#0069B8]/35 bg-[#08121E] max-sm:grid-cols-1">
-                <div className="flex flex-col pr-2 border-r border-[#0069B8]/25 max-sm:border-r-0 max-sm:border-b max-sm:pb-3">
-                  <strong className="text-[24px] xl:text-[26px] font-[850] leading-none text-[#F15928] tracking-tight tabular-nums">
-                    300+
-                  </strong>
-                  <span className="mt-1.5 text-[10.5px] font-mono font-bold uppercase tracking-[1px] text-[#F7F9FC]/70 leading-snug">
-                    Healthcare CXOs
-                  </span>
-                </div>
-
-                <div className="flex flex-col px-1 border-r border-[#0069B8]/25 max-sm:border-r-0 max-sm:border-b max-sm:pb-3 max-sm:px-0">
-                  <strong className="text-[24px] xl:text-[26px] font-[850] leading-none text-[#009EAD] tracking-tight tabular-nums">
-                    35–45
-                  </strong>
-                  <span className="mt-1.5 text-[10.5px] font-mono font-bold uppercase tracking-[1px] text-[#F7F9FC]/70 leading-snug">
-                    Clinical &amp; Tech Speakers
-                  </span>
-                </div>
-
-                <div className="flex flex-col pl-1 max-sm:pl-0">
-                  <strong className="text-[24px] xl:text-[26px] font-[850] leading-none text-white tracking-tight">
-                    1-Day
-                  </strong>
-                  <span className="mt-1.5 text-[10.5px] font-mono font-bold uppercase tracking-[1px] text-[#F7F9FC]/70 leading-snug">
-                    25 Mar 2027
-                  </span>
-                </div>
+              <div className="grid grid-cols-3 gap-3 mb-8 p-4 rounded-[10px] border border-[#0069B8]/35 bg-[#08121E] max-sm:grid-cols-1">
+                <Stat value="300+" label="Decision-makers" color="#009EAD" />
+                <Stat value="60+" label="Speakers & hosted VIPs" color="#009EAD" />
+                <Stat value="2–3 Jun 2027" label="Dubai" color="#FFFFFF" />
               </div>
-
-              <h2 className="m-0 text-white font-[850] leading-[1.1] tracking-[-0.01em] text-[clamp(26px,3.1vw,38px)]">
-                Be in the room where{" "}
-                <GradientText>2027&apos;s clinical AI architecture gets finalised</GradientText>
-              </h2>
-
-              <p className="m-0 mt-4 text-[#F7F9FC]/84 text-[15.5px] leading-[1.65]">
-                Business Pass — executive forum access for senior hospital, clinical informatics, health authority, and life sciences leaders (subject to room composition governance).
+              <p className="m-0 text-[#CCE1F1] text-[17px] leading-[1.65]">
+                Delegate Pass: complimentary, by invitation, for qualified hospital, lab, payer and regulator leaders.
               </p>
             </div>
-
             <div className="mt-9 pt-6 border-t border-[#0069B8]/25">
-              <a
-                href="/dubai/healthcare/attend/delegate/"
-                className="bb-btn-primary max-sm:w-full"
-              >
-                Book Tickets
-                <svg
-                  className="bb-btn-arrow w-4 h-4 flex-shrink-0 text-white"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth="2.8"
-                >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
+              <a href="/dubai/healthcare/attend/delegate/" className="bb-btn-primary max-sm:w-full">
+                Apply for Delegate Pass <Arrow />
               </a>
             </div>
           </article>
 
-          {/* ── Card 2: Commercial Partnerships ── */}
-          <article className="group relative p-10 max-sm:p-7 rounded-[28px] border border-[#0069B8]/52 bg-[#0D1B2E] shadow-[0_24px_64px_rgba(0,0,0,0.45)] hover:border-[#009EAD] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+          <article className="relative p-10 max-sm:p-7 rounded-[12px] border border-[#0069B8]/42 bg-[#002A4A]/50 hover:border-[#009EAD] hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
             <div>
-              <div className="grid grid-cols-[1fr_1.15fr] gap-4 mb-8 p-4 rounded-2xl border border-[#0069B8]/35 bg-[#08121E] max-sm:grid-cols-1">
-                <div className="flex flex-col pr-3 border-r border-[#0069B8]/25 max-sm:border-r-0 max-sm:border-b max-sm:pb-3">
-                  <strong className="text-[24px] xl:text-[26px] font-[850] leading-none text-[#009EAD] tracking-tight tabular-nums">
-                    20 &amp; 75 Min
-                  </strong>
-                  <span className="mt-1.5 text-[10.5px] font-mono font-bold uppercase tracking-[1px] text-[#F7F9FC]/70 leading-snug">
-                    Plenary Keynotes &amp; Workshop Clinics
-                  </span>
-                </div>
-
-                <div className="flex flex-col pl-1 max-sm:pl-0">
-                  <strong className="text-[24px] xl:text-[26px] font-[850] leading-none text-[#F15928] tracking-tight">
-                    6, 9 &amp; 12 sqm
-                  </strong>
-                  <span className="mt-1.5 text-[10.5px] font-mono font-bold uppercase tracking-[1px] text-[#F7F9FC]/70 leading-snug">
-                    Standardised Concourse Booths
-                  </span>
-                </div>
+              <div className="grid grid-cols-2 gap-3 mb-8 p-4 rounded-[10px] border border-[#0069B8]/35 bg-[#08121E] max-sm:grid-cols-1">
+                <Stat value="4–18 sqm" label="Stands for both days" color="#009EAD" />
+                <Stat value="6–10" label="Hosted introductions" color="#009EAD" />
               </div>
-
-              <h2 className="m-0 text-white font-[850] leading-[1.1] tracking-[-0.01em] text-[clamp(26px,3.1vw,38px)]">
-                Put your clinical solution directly before{" "}
-                <GradientText>qualified hospital procurement committees</GradientText>
-              </h2>
-
-              <p className="m-0 mt-4 text-[#F7F9FC]/84 text-[15.5px] leading-[1.65]">
-                Commercial partnerships are structured around 20-minute plenary keynotes, exclusive 75-minute workshop clinics, standardised 6 sqm, 9 sqm, and 12 sqm concourse booths, and private 15-buyer CXO closed-door boardrooms.
+              <p className="m-0 text-[#CCE1F1] text-[17px] leading-[1.65]">
+                Put your team in front of the named buyers who approve, reimburse and buy healthcare AI.
               </p>
             </div>
-
             <div className="mt-9 pt-6 border-t border-[#0069B8]/25">
-              <a
-                href="/dubai/healthcare/sponsorship-enquiry/"
-                className="bb-btn-outline-dark max-sm:w-full"
-              >
-                Enquire for Sponsorship
-                <svg
-                  className="bb-btn-arrow w-4 h-4 flex-shrink-0 text-white"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth="2.8"
-                >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
+              <a href="/dubai/healthcare/sponsorship-enquiry/" className="bb-btn-primary max-sm:w-full">
+                Enquire for Sponsorship <Arrow />
               </a>
             </div>
           </article>

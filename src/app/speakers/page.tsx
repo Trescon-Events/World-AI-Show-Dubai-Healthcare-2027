@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { Header } from "../components/sections/Header";
 import { SpeakersHero } from "./SpeakersHero";
 import { SpeakersList } from "./SpeakersList";
+import { SpeakerCallToStage } from "./SpeakerCallToStage";
 import { SpeakersCTASection } from "./SpeakersCTASection";
 import { FooterSection } from "../components/sections/FooterSection";
 
 export const metadata: Metadata = {
-  title: "Speakers Hub | World AI Show | Healthcare and Life Sciences | Dubai 2027",
+  title: "Speakers | World AI Show – Healthcare & Diagnostics | Dubai 2027",
   description:
-    "Explore the Clinical & Technical Faculty and past global series speakers for World AI Show | Healthcare and Life Sciences | Dubai 2027 (35–45 Expert Clinical & Technical Speakers).",
+    "Meet the hospital, lab, genomics, operations, payer and regulatory leaders speaking at World AI Show – Healthcare & Diagnostics, Dubai, 2–3 June 2027.",
 };
 
 export default function SpeakersPage() {
@@ -17,6 +18,7 @@ export default function SpeakersPage() {
       <Header activeItem="Speakers" />
       <SpeakersHero />
       <SpeakersList />
+      <SpeakerCallToStage />
       <SpeakersCTASection />
       <FooterSection />
     </main>

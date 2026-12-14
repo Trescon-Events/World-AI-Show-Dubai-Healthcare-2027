@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { GradientText } from "../components/Shared";
 import archivedPartners from "../../data/konfhub-archive/entity-2-partners.json";
 
 type SponsorLogo = {
@@ -62,7 +61,7 @@ const INDIA_GOVERNMENT_ASSOCIATIONS: SponsorLogo[] = [
 
 function LogoCard({ item }: { item: SponsorLogo }) {
   return (
-    <div className="group relative overflow-hidden flex flex-col items-center justify-center border border-[#0069B8]/40 rounded-[18px] bg-[#0D1B2E] p-3 hover:-translate-y-1.5 hover:border-[#F15928] transition-all duration-300 select-none w-full aspect-[1.75/1]">
+    <div className="group relative overflow-hidden flex flex-col items-center justify-center border border-[#0069B8]/40 rounded-[8px] bg-[#002A4A]/50 p-3 hover:-translate-y-1.5 hover:border-[#F15928] transition-all duration-300 select-none w-full aspect-[1.75/1]">
       <div className="w-full h-full flex items-center justify-center bg-white rounded-[12px] p-4 shadow-[inset_0_2px_4px_rgba(0,0,0,0.03)] group-hover:scale-[1.02] transition-all duration-300">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -77,23 +76,18 @@ function LogoCard({ item }: { item: SponsorLogo }) {
 }
 
 export function SponsorsGrid() {
-  const [activeTab, setActiveTab] = useState<"sponsors-exhibitors" | "associations-media">("sponsors-exhibitors");
   const [mediaPartners, setMediaPartners] = useState<SponsorLogo[]>([]);
 
   useEffect(() => {
     const rawPartners: any = archivedPartners;
     const extractedMedia: SponsorLogo[] = [];
-
     if (Array.isArray(rawPartners?.categorized)) {
       for (const cat of rawPartners.categorized) {
         const rawName = (cat.category_name || "").toLowerCase();
         if (rawName.includes("media") && Array.isArray(cat.entity)) {
           for (const e of cat.entity) {
             if (e.entity_name && e.image_url) {
-              extractedMedia.push({
-                name: e.entity_name,
-                logo: e.image_url,
-              });
+              extractedMedia.push({ name: e.entity_name, logo: e.image_url });
             }
           }
         }
@@ -103,85 +97,36 @@ export function SponsorsGrid() {
   }, []);
 
   return (
-    <section className="relative py-[92px] bg-[#08121E]" id="sponsors">
-      <div className="w-[min(1172px,calc(100%-48px))] mx-auto max-sm:w-[min(100%-32px,1172px)]">
-        {/* Section intro */}
-        <div className="text-center mb-12">
-          <span className="inline-flex items-center mb-5 px-3.5 py-1.5 border border-[#009EAD]/40 rounded-full text-[#009EAD] font-mono text-[12px] uppercase tracking-[2px] bg-[#0D1B2E]">
-            Past Ecosystem · World AI Show Global Series
-          </span>
-          <h2 className="font-[850] text-white leading-tight tracking-[-0.01em] text-[clamp(36px,4.5vw,54px)] w-full mx-auto">
-            Past Sponsors &amp; <GradientText>Partners</GradientText>
+    <section className="relative py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35" id="past-partners">
+      <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
+        <div className="mb-14">
+          <h2 className="m-0 mb-6 text-white font-bold leading-tight text-[clamp(26px,3vw,36px)]">
+            Past World AI Show series sponsors &amp; exhibitors
           </h2>
-        </div>
-
-        {/* Secondary Navigation Tab Bar */}
-        <div className="flex justify-center mb-14 max-sm:mb-10">
-          <div className="flex flex-wrap justify-center p-1.5 gap-1 sm:gap-1 bg-[#0D1B2E] border border-[#0069B8]/42 rounded-full max-sm:rounded-[24px] shadow-[0_8px_32px_rgba(0,0,0,0.35)] max-w-full">
-            <button
-              type="button"
-              onClick={() => setActiveTab("sponsors-exhibitors")}
-              className={`flex-none px-8 py-3 max-sm:px-4 max-sm:py-2.5 rounded-full text-sm max-sm:text-xs font-extrabold transition-all duration-300 cursor-pointer ${
-                activeTab === "sponsors-exhibitors"
-                  ? "bg-[#0069B8] text-white"
-                  : "text-[#F7F9FC]/75 hover:text-white"
-              }`}
-            >
-              Past Sponsors &amp; Exhibitors
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab("associations-media")}
-              className={`flex-none px-8 py-3 max-sm:px-4 max-sm:py-2.5 rounded-full text-sm max-sm:text-xs font-extrabold transition-all duration-300 cursor-pointer ${
-                activeTab === "associations-media"
-                  ? "bg-[#0069B8] text-white"
-                  : "text-[#F7F9FC]/75 hover:text-white"
-              }`}
-            >
-              Past Government, Association &amp; Media Partners
-            </button>
-          </div>
-        </div>
-
-        {/* Tab 1: Past Sponsors */}
-        {activeTab === "sponsors-exhibitors" && (
           <div className="grid grid-cols-4 gap-5 max-[980px]:grid-cols-3 max-sm:grid-cols-2">
             {INDIA_PAST_SPONSORS.map((item) => (
               <LogoCard key={item.name} item={item} />
             ))}
           </div>
-        )}
+        </div>
 
-        {/* Tab 2: Past Government, Association & Media Partners */}
-        {activeTab === "associations-media" && (
-          <div className="space-y-14">
-            <div>
-              <h3 className="m-0 mb-6 text-white font-[850] text-[22px] flex items-center gap-2.5">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#F15928]" />
-                Past Government &amp; Institutional Partners (GCC &amp; Global Series)
-              </h3>
-              <div className="grid grid-cols-4 gap-5 max-[980px]:grid-cols-3 max-sm:grid-cols-2">
-                {INDIA_GOVERNMENT_ASSOCIATIONS.map((item) => (
-                  <LogoCard key={item.name} item={item} />
-                ))}
-              </div>
-            </div>
-
-            {mediaPartners.length > 0 && (
-              <div>
-                <h3 className="m-0 mb-6 text-white font-[850] text-[22px] flex items-center gap-2.5">
-                  <span className="w-2.5 h-2.5 rounded-full bg-[#009EAD]" />
-                  Media Partners
-                </h3>
-                <div className="grid grid-cols-4 gap-5 max-[980px]:grid-cols-3 max-sm:grid-cols-2">
-                  {mediaPartners.map((item, idx) => (
-                    <LogoCard key={`${item.name}-${idx}`} item={item} />
-                  ))}
-                </div>
-              </div>
-            )}
+        <div>
+          <h2 className="m-0 mb-6 text-white font-bold leading-tight text-[clamp(26px,3vw,36px)]">
+            Past government, association &amp; media partners
+          </h2>
+          <div className="grid grid-cols-4 gap-5 max-[980px]:grid-cols-3 max-sm:grid-cols-2">
+            {INDIA_GOVERNMENT_ASSOCIATIONS.map((item) => (
+              <LogoCard key={item.name} item={item} />
+            ))}
+            {mediaPartners.map((item, idx) => (
+              <LogoCard key={`${item.name}-${idx}`} item={item} />
+            ))}
           </div>
-        )}
+        </div>
+
+        <p className="mt-10 mb-0 text-[#CCE1F1] text-[14px] leading-relaxed">
+          Past logos are shown as series history only. 2027 partner logos need written permission from each partner.
+        </p>
       </div>
     </section>
   );

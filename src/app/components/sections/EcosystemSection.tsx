@@ -71,10 +71,10 @@ export function EcosystemSection() {
       className="relative py-[104px] bg-[#08121E] max-sm:py-[72px]"
       id="ecosystem"
     >
-      <div className="w-[min(1172px,calc(100%-48px))] mx-auto max-sm:w-[min(100%-32px,1172px)]">
+      <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         
         {/* Section Heading */}
-        <h2 className="text-center font-[850] text-white leading-[1.04] tracking-[-2px] text-[clamp(42px,5.2vw,60px)]">
+        <h2 className="text-center font-bold text-white leading-[1.04] tracking-[-2px] text-[clamp(42px,5.2vw,60px)]">
           Malaysia&apos;s <br />
           <GradientText>AI Growth Ecosystem</GradientText>
         </h2>
@@ -83,7 +83,7 @@ export function EcosystemSection() {
         <div className="grid grid-cols-[1fr_0.95fr] gap-[88px] items-center mt-[74px] max-[980px]:grid-cols-1 max-[980px]:gap-12">
           
           {/* Donut Chart and List Wrapper */}
-          <div className="flex flex-col min-h-[526px] p-[38px_26px] border border-[#0069B8]/45 rounded-[18px] bg-[#0D1B2E] max-sm:min-h-auto max-sm:p-6 max-sm:px-[18px]">
+          <div className="bb-accent-bar overflow-hidden flex flex-col min-h-[526px] p-[38px_26px] border border-[#0069B8]/40 rounded-[8px] bg-[#002A4A]/50 max-sm:min-h-auto max-sm:p-6 max-sm:px-[18px]">
             
             {/* The Donut Circle - triggers scale bounce only when visible */}
             <div className={`relative w-[min(330px,70vw)] aspect-square mx-auto mb-[34px] rounded-full ${

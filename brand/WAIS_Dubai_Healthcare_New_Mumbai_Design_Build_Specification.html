@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World AI Show | Healthcare and Life Sciences | Dubai 2027 — Homepage Build Specification (New Mumbai Design Architecture)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* New Mumbai Design System Tokens */
+    --bg-base: #030814;
+    --bg-hero: #060A12;
+    --bg-surface: #071022;
+    --bg-card: #0B152A;
+    --bg-navy: #061D4A;
+    --bg-tickets: #0B101B;
+    --border-dark: rgba(255, 255, 255, 0.12);
+    --border-wire: rgba(255, 255, 255, 0.22);
+    --gold: #F4C542;
+    --gold-hover: #FAD364;
+    --gold-light-accent: #D49B00;
+    --blue-signal: #0091F0;
+    --blue-sky: #38BDF8;
+    --blue-ice: #E2F2FE;
+    --blue-tint: #EBF6FE;
+    --parchment: #FAF8F3;
+    --ink-dark: #030814;
+    --text-white: #FFFFFF;
+    --text-soft: #C2D0E3;
+    --text-muted: #8FA0B8;
+    --green: #34D399;
+    --green-bg: rgba(52, 211, 153, 0.08);
+    --amber: #F4C542;
+    --amber-bg: rgba(244, 197, 66, 0.08);
+    --red: #F87171;
+    --red-bg: rgba(248, 113, 113, 0.08);
+    --blue-bg: rgba(0, 145, 240, 0.08);
+
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-company: 'Syne', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--text-white);
+    background: var(--bg-base);
+    line-height: 1.62;
+    font-size: 14.5px;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--gold); color: var(--ink-dark); }
+
+  .top-progress {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 3px;
+    z-index: 100;
+    background: linear-gradient(90deg, #0091F0 0%, #38BDF8 50%, #F4C542 100%);
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px 120px; }
+
+  /* Master Header */
+  header.doc {
+    background: linear-gradient(135deg, #030814 0%, #061D4A 65%, #071224 100%);
+    border-bottom: 1px solid rgba(244, 197, 66, 0.3);
+    padding: 58px 0 46px;
+    margin-bottom: 36px;
+    position: relative;
+  }
+  header.doc .wrap { padding-bottom: 0; }
+  header.doc .kicker {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 14px;
+    font-weight: 700;
+  }
+  header.doc h1 {
+    font-size: clamp(26px, 3.2vw, 38px);
+    line-height: 1.15;
+    margin: 0 0 12px;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+  }
+  header.doc h1 span { color: var(--gold); }
+  header.doc p.lead {
+    margin: 0;
+    color: var(--text-soft);
+    max-width: 80ch;
+    font-size: 15px;
+  }
+  header.doc .meta {
+    margin-top: 22px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--blue-sky);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+  }
+  header.doc .meta span {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+  header.doc .meta a { color: var(--gold); text-decoration: none; }
+  header.doc .meta a:hover { text-decoration: underline; }
+
+  /* Table of Contents */
+  nav.toc {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-dark);
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 40px;
+  }
+  nav.toc h2 {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 14px;
+  }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 36px; }
+  nav.toc li { margin-bottom: 6px; font-size: 13.5px; color: var(--text-muted); }
+  nav.toc a { color: var(--blue-sky); text-decoration: none; }
+  nav.toc a:hover { color: var(--gold); text-decoration: underline; }
+
+  /* Section Headings */
+  h2.sec {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 56px 0 10px;
+    padding-top: 22px;
+    border-top: 2px solid var(--border-dark);
+    color: var(--text-white);
+  }
+  h2.sec .num {
+    font-family: var(--font-mono);
+    color: var(--gold);
+    font-variant-numeric: tabular-nums;
+    margin-right: 10px;
+    font-size: 20px;
+  }
+  h3 { font-size: 17px; font-weight: 700; margin: 28px 0 8px; color: var(--blue-sky); }
+  h4 { font-size: 14.5px; font-weight: 700; margin: 18px 0 6px; color: var(--text-white); }
+  p { margin: 0 0 12px; max-width: 82ch; color: var(--text-soft); }
+  ul, ol { max-width: 82ch; color: var(--text-soft); padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  a { color: var(--blue-sky); }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.86em;
+    background: rgba(56, 189, 248, 0.1);
+    color: var(--blue-sky);
+    padding: 1px 6px;
+    border-radius: 3px;
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    word-break: break-word;
+  }
+
+  /* Tables */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 14px 0 22px;
+    font-size: 13.5px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-dark);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  th, td {
+    border: 1px solid var(--border-dark);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #0B172E;
+    color: var(--text-white);
+    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  tr:nth-child(even) td { background: rgba(255, 255, 255, 0.018); }
+  td { color: var(--text-soft); }
+  td strong, td b { color: var(--text-white); }
+
+  /* Swatches */
+  .sw {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    vertical-align: -2px;
+    margin-right: 7px;
+  }
+
+  /* Labels */
+  .lbl {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    background: rgba(0, 145, 240, 0.16);
+    color: var(--blue-sky);
+    padding: 2px 7px;
+    border-radius: 3px;
+    margin-right: 6px;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .lbl-gold {
+    background: rgba(244, 197, 66, 0.16);
+    color: var(--gold);
+    border-color: rgba(244, 197, 66, 0.4);
+  }
+  .lbl-light {
+    background: #E2F2FE;
+    color: #071224;
+    border-color: #BFDFF9;
+  }
+
+  /* Wireframe Blocks */
+  .blk {
+    border: 1px solid var(--border-dark);
+    border-left: 4px solid var(--gold);
+    border-radius: 6px;
+    margin: 20px 0;
+    background: #050C1B;
+    overflow: hidden;
+  }
+  .blk.light-sec { border-left-color: var(--blue-signal); }
+  .blk > .bh {
+    background: var(--bg-card);
+    padding: 10px 16px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    border-bottom: 1px solid var(--border-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .blk.light-sec > .bh { color: var(--blue-sky); }
+  .blk > .bb { padding: 16px; }
+
+  .copy {
+    font-family: var(--font-mono);
+    font-size: 12.8px;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    background: #020610;
+    border: 1px dashed var(--border-wire);
+    border-radius: 5px;
+    padding: 13px 15px;
+    margin: 0 0 12px;
+    color: #DCE6F4;
+  }
+
+  /* Callouts */
+  .note { border-left: 4px solid var(--blue-signal); background: var(--blue-bg); padding: 11px 14px; margin: 12px 0; border-radius: 0 5px 5px 0; }
+  .note .h { font-family: var(--font-mono); font-weight: 700; color: var(--blue-sky); font-size: 11.5px; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 4px; }
+  .asset { border-left: 4px solid var(--amber); background: var(--amber-bg); padding: 11px 14px; margin: 12px 0; border-radius: 0 5px 5px 0; }
+  .asset .h { font-family: var(--font-mono); font-weight: 700; color: var(--gold); font-size: 11.5px; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 4px; }
+  .rule { border-left: 4px solid var(--red); background: var(--red-bg); padding: 11px 14px; margin: 12px 0; border-radius: 0 5px 5px 0; }
+  .rule .h { font-family: var(--font-mono); font-weight: 700; color: var(--red); font-size: 11.5px; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 4px; }
+  .ok { border-left: 4px solid var(--green); background: var(--green-bg); padding: 11px 14px; margin: 12px 0; border-radius: 0 5px 5px 0; }
+  .ok .h { font-family: var(--font-mono); font-weight: 700; color: var(--green); font-size: 11.5px; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 4px; }
+  .note p:last-child, .asset p:last-child, .rule p:last-child, .ok p:last-child { margin-bottom: 0; }
+
+  /* Grids & Cards */
+  .grid { display: grid; gap: 12px; margin: 12px 0 16px; }
+  .g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .g4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .g5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .card {
+    border: 1px solid var(--border-dark);
+    background: var(--bg-card);
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: var(--text-soft);
+  }
+  .card b { display: block; color: var(--text-white); margin-bottom: 4px; font-size: 14px; }
+  .card .stat { font-size: 22px; font-weight: 800; color: var(--gold); font-variant-numeric: tabular-nums; line-height: 1.15; margin-bottom: 3px; }
+  .card .org { font-family: var(--font-company); font-weight: 700; color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; margin-top: 4px; }
+
+  /* Section Cadence Strip */
+  .cadence {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 8px;
+    margin: 14px 0 22px;
+  }
+  .cad-item {
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+  }
+  .cad-item b { display: block; font-size: 12.5px; margin-bottom: 2px; }
+  .cad-item code { font-size: 10.5px; }
+
+  /* Button Previews */
+  .btn-demo {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 820px) {
+    nav.toc ol { columns: 1; }
+    .g2, .g3, .g4, .g5 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="top-progress" aria-hidden="true"></div>
+
+<header class="doc">
+  <div class="wrap">
+    <p class="kicker">Confidential · Production Homepage Build Specification (v2.0 — New Mumbai Design System)</p>
+    <h1>World AI Show | Healthcare and Life Sciences | Dubai 2027<br><span>Homepage Build Specification — Adapted to New Mumbai Design Architecture</span></h1>
+    <p class="lead">Authoritative homepage build specification combining 100% cleared <strong>World AI Show | Healthcare and Life Sciences | Dubai 2027</strong> copy, clinical benchmarks, governance, and conversion routes with the visual design language, dark/light cadence, cinema hero, spotlight carousels, perforated ticket stub, and UX architecture of the new Mumbai 2027 reference build (<code>trescon-web.github.io/wais-mumbai-27/</code>).</p>
+    <div class="meta">
+      <span>25 March 2027 · Dubai, UAE</span>
+      <span>1-Day Executive Decision Forum · Day 2 of the March Dubai Cluster</span>
+      <span>BasePath: /dubai/healthcare</span>
+      <span>Visual Reference: <a href="https://trescon-web.github.io/wais-mumbai-27/" target="_blank" rel="noopener">wais-mumbai-27</a></span>
+      <span>Organised by Trescon</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#sec-01">How to Use This Specification &amp; Stack</a></li>
+    <li><a href="#sec-02">New Mumbai Visual System &amp; Chromatic Tokens</a></li>
+    <li><a href="#sec-03">Layout Geometry, Section Cadence &amp; Persistent Chrome</a></li>
+    <li><a href="#sec-04">Button System &amp; Strict Healthcare CTA Governance</a></li>
+    <li><a href="#sec-05">Global Fixed Header &amp; Mobile Drawer</a></li>
+    <li><a href="#sec-06">Homepage Sections S1–S12 (Verbatim Healthcare Spec)</a></li>
+    <li><a href="#sec-07">Footer Architecture</a></li>
+    <li><a href="#sec-08">Complete Conversion &amp; Route Map</a></li>
+    <li><a href="#sec-09">Creative Asset Manifest (Dubai Healthcare Paths)</a></li>
+    <li><a href="#sec-10">Mandatory Healthcare Content, Legal &amp; QA Rules</a></li>
+  </ol>
+</nav>
+
+<!-- ==================== 01 ==================== -->
+<h2 class="sec" id="sec-01"><span class="num">01</span>How to Use This Specification &amp; Stack</h2>
+<p>This specification is engineered for direct implementation in the existing <strong>Next.js 16 static export</strong> repository (<code>WAIS Dubai Healthcare</code>). Every section below maps the exact visual geometry, responsive behavior, typography, and motion patterns of the new Mumbai 2027 homepage onto the cleared Healthcare &amp; Life Sciences Dubai 2027 content, routes, logos, and compliance rules.</p>
+
+<table>
+  <tr><th style="width:24%">Property</th><th>Production Specification</th></tr>
+  <tr><td><strong>Event Title</strong></td><td><code>World AI Show | Healthcare and Life Sciences | Dubai 2027</code> (<code>25th Global Edition · UAE</code>)</td></tr>
+  <tr><td><strong>Date &amp; Format</strong></td><td><code>Thursday, 25 March 2027 · Dubai, United Arab Emirates · 1-Day Executive Decision Forum (Day 2 of the March Dubai Cluster)</code></td></tr>
+  <tr><td><strong>Live URL &amp; BasePath</strong></td><td><code>https://worldaishow.com/dubai/healthcare/</code> · Next.js <code>basePath: "/dubai/healthcare"</code>, <code>output: "export"</code>, <code>trailingSlash: true</code></td></tr>
+  <tr><td><strong>Meta <code>&lt;title&gt;</code></strong></td><td><code>World AI Show | Healthcare and Life Sciences | Dubai 2027</code></td></tr>
+  <tr><td><strong>Meta Description</strong></td><td><code>Dubai's buyer-led executive decision forum connecting 300+ hospital group CXOs, Chief Medical Officers, and health regulators to validate clinical AI evidence, EMR integration, and 2027 health tech procurement. 25 March 2027 in Dubai, UAE.</code></td></tr>
+  <tr><td><strong>Frontend Stack</strong></td><td>Next.js 16 (Static Export) · React 19 · Tailwind CSS v4 · Framer Motion (or CSS transitions) · Lucide React Icons</td></tr>
+  <tr><td><strong>Google Fonts (<code>next/font/google</code>)</strong></td><td><code>Plus Jakarta Sans</code> (weights <code>400, 500, 600, 700, 800</code>) for UI, display headings &amp; body + <code>Syne</code> (weights <code>700, 800</code>) for speaker company badges (<code>.font-company</code>)</td></tr>
+  <tr><td><strong>HubSpot Portal</strong></td><td>Portal ID <code>2953901</code> (<code>region: "na1"</code>) on downstream enquiry pages; no blocking popup modal on homepage load (matching Mumbai UX)</td></tr>
+</table>
+
+<div class="ok">
+  <div class="h">Implementation Sequence for Developers / Antigravity</div>
+  <p>1) Update <code>layout.tsx</code> and <code>globals.css</code> with New Mumbai fonts, tokens, cinema scrim/grain classes, and marquee keyframes (Section 02). 2) Build persistent chrome: top scroll-progress bar, fixed shrink-on-scroll <code>Header</code> with dual identical primary gold CTAs, and floating circular scroll-to-top button (Sections 03–05). 3) Build Homepage sections <code>S1</code> through <code>S12</code> + <code>Footer</code> in exact vertical order using the verbatim Healthcare copy below (Sections 06–07). 4) Verify <code>npx tsc --noEmit</code> and <code>npm run build</code> export cleanly with zero broken <code>/dubai/healthcare/</code> paths.</p>
+</div>
+
+<!-- ==================== 02 ==================== -->
+<h2 class="sec" id="sec-02"><span class="num">02</span>New Mumbai Visual System &amp; Chromatic Tokens</h2>
+<p>Adopt the New Mumbai high-contrast executive palette: deep midnight and royal navy dark anchors paired with crisp pure white and soft ice-blue light bands, unified by Executive Gold (<code>#F4C542</code> on dark / <code>#D49B00</code> on light) and Signal Blue (<code>#0091F0</code>) precision accents. <strong>No gradient text is permitted</strong> — all highlighted headline spans use solid <code>#F4C542</code> on dark surfaces or solid <code>#D49B00</code> on light surfaces.</p>
+
+<h3>Master Palette Tokens</h3>
+<table>
+  <tr><th>Token / Role</th><th>Hex / CSS Value</th><th>Application on Healthcare Homepage</th></tr>
+  <tr><td><strong>Executive Gold (Primary CTA)</strong></td><td><span class="sw" style="background:#F4C542"></span><code>#F4C542</code></td><td>Primary solid CTAs (<code>Book Tickets</code>, <code>Enquire for Sponsorship</code>, <code>Apply to Speak</code>), hero/dark headline accents, active nav indicator bar, speaker organisation labels, perforated ticket gold stub, tile hover accent bars, text selection background.</td></tr>
+  <tr><td><strong>Gold Hover (Dark / Light)</strong></td><td><span class="sw" style="background:#FAD364"></span><code>#FAD364</code> / <span class="sw" style="background:#E7B62D"></span><code>#E7B62D</code></td><td><code>#FAD364</code> hover on dark surfaces; <code>#E7B62D</code> hover on light surfaces.</td></tr>
+  <tr><td><strong>Gold Light-Surface Accent</strong></td><td><span class="sw" style="background:#D49B00"></span><code>#D49B00</code></td><td>Highlighted H2 phrases on white and ice-blue sections so contrast remains crisp against light backgrounds.</td></tr>
+  <tr><td><strong>Midnight Base</strong></td><td><span class="sw" style="background:#030814"></span><code>#030814</code></td><td>Document base, fixed Header, Organiser strip (<code>S12</code>), Footer, and mandatory dark text ink on gold CTAs.</td></tr>
+  <tr><td><strong>Hero Cinema Black</strong></td><td><span class="sw" style="background:#060A12"></span><code>#060A12</code></td><td>Hero section base (<code>S1</code>) and translucent glass pill buttons (<code>bg-[#060A12]/65 backdrop-blur-md</code>).</td></tr>
+  <tr><td><strong>Deep Royal Navy</strong></td><td><span class="sw" style="background:#061D4A"></span><code>#061D4A</code></td><td>Past Faculty &amp; Speakers spotlight section (<code>S4</code>), paired with <code>border-[#1A4B9C]/50</code>.</td></tr>
+  <tr><td><strong>Ticket Slate Dark</strong></td><td><span class="sw" style="background:#0B101B"></span><code>#0B101B</code></td><td>Business Pass ticket section (<code>S9</code>) and circular perforation cutouts.</td></tr>
+  <tr><td><strong>Video Obsidian</strong></td><td><span class="sw" style="background:#020610"></span><code>#020610</code></td><td>16:9 YouTube showcase containers (<code>S3</code>, <code>S11</code>) and mobile drawer overlay.</td></tr>
+  <tr><td><strong>Pure White Canvas</strong></td><td><span class="sw" style="background:#FFFFFF"></span><code>#FFFFFF</code></td><td><code>S2</code> Highlights/Benchmarks, <code>S3</code> Video Stories, <code>S5</code> 4 Mandates Agenda, <code>S6</code> Buying Unit, <code>S11</code> Series Showcase, and light cards.</td></tr>
+  <tr><td><strong>Ice Blue Strip</strong></td><td><span class="sw" style="background:#E2F2FE"></span><code>#E2F2FE</code></td><td>Hero docked 4-stat bar (with <code>#BFDFF9</code> hairlines) and Constituency card hover fill in <code>S6</code>.</td></tr>
+  <tr><td><strong>Soft Sky Tint</strong></td><td><span class="sw" style="background:#EBF6FE"></span><code>#EBF6FE</code></td><td>Past Sponsors, Governments &amp; Testimonials section (<code>S7</code>), with <code>#D2EAFC</code> / <code>#C7E4FA</code> borders.</td></tr>
+  <tr><td><strong>Cool Grey Surface</strong></td><td><span class="sw" style="background:#F7F8FA"></span><code>#F7F8FA</code></td><td>Commercial &amp; Strategic Partnerships section (<code>S8</code>).</td></tr>
+  <tr><td><strong>Soft Slate Surface</strong></td><td><span class="sw" style="background:#F6F8FC"></span><code>#F6F8FC</code></td><td>FAQ section (<code>S10</code>), pill tab switcher container, and secondary concierge button.</td></tr>
+  <tr><td><strong>Executive Parchment</strong></td><td><span class="sw" style="background:#FAF8F3"></span><code>#FAF8F3</code></td><td>Left main body of the perforated Business Pass ticket stub (<code>border-[#E2DDD2]</code>).</td></tr>
+  <tr><td><strong>Signal Blue / Sky Accent</strong></td><td><span class="sw" style="background:#0091F0"></span><code>#0091F0</code> / <span class="sw" style="background:#38BDF8"></span><code>#38BDF8</code></td><td>Top scroll-progress gradient (<code>#0091F0 → #38BDF8 → #F4C542</code>), interactive borders; <code>#0052A8</code> / <code>#0066B8</code> for light-surface eyebrows and benchmark callouts.</td></tr>
+</table>
+
+<h3>Typography &amp; Cinema CSS Utilities</h3>
+<div class="copy">/* Fonts (next/font/google in src/app/layout.tsx) */
+--font-sans:    "Plus Jakarta Sans", system-ui, -apple-system, sans-serif; /* 400, 500, 600, 700, 800 */
+--font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+--font-company: "Syne", system-ui, sans-serif;                              /* 700, 800 — S4 speaker orgs */
+
+.type-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 1.25rem + 2.1vw, 3.15rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.028em;
+}
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+/* Cinema Hero Layering */
+.hero-video-grade { filter: saturate(0.92) contrast(1.06) brightness(0.98); }
+.hero-cinema-scrim {
+  background:
+    linear-gradient(102deg, #060a12b8, #060b1485 42%, #060c1829 76%, #060a1257),
+    linear-gradient(#060a127a, #060a120a 30%, #060a1214 64%, #060a12c7);
+}
+.hero-cinema-grain { opacity: 0.045; mix-blend-mode: overlay; }
+
+/* Infinite Marquee Keyframes (S6 Clinical Domains) */
+@keyframes marquee-left  { from { transform: translateX(0); } to { transform: translateX(-50%); } } /* 72s linear infinite */
+@keyframes marquee-right { from { transform: translateX(-50%); } to { transform: translateX(0); } } /* 80s linear infinite */
+.marquee-track:hover { animation-play-state: paused; }</div>
+
+<!-- ==================== 03 ==================== -->
+<h2 class="sec" id="sec-03"><span class="num">03</span>Layout Geometry, Section Cadence &amp; Persistent Chrome</h2>
+
+<table>
+  <tr><th style="width:26%">Element</th><th>Exact Specification</th></tr>
+  <tr><td><strong>Standard Container</strong></td><td><code>mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10</code></td></tr>
+  <tr><td><strong>Speakers Spotlight Container</strong></td><td><code>mx-auto max-w-[1400px] px-4 sm:px-8 lg:px-10</code></td></tr>
+  <tr><td><strong>16:9 Video Embed Frame</strong></td><td><code>max-width: min(94vw, 1320px, 115.556svh)</code> · <code>bg-[#020610] rounded-[10px] sm:rounded-[12px] shadow-[0_28px_80px_rgba(7,18,36,0.18)]</code></td></tr>
+  <tr><td><strong>Section Vertical Rhythm</strong></td><td>Standard sections: <code>py-16 sm:py-20 lg:py-24</code> · Video sections: <code>py-14 sm:py-16 lg:py-20</code> · <code>&lt;main&gt;</code> uses <code>overflow-x-clip</code> (no unintended scrollbars).</td></tr>
+  <tr><td><strong>Top Scroll Progress Bar</strong></td><td><code>fixed inset-x-0 top-0 z-[70] h-[2.5px] bg-gradient-to-r from-[#0091F0] via-[#38BDF8] to-[#F4C542]</code> scaled by <code>scaleX(progress)</code>.</td></tr>
+  <tr><td><strong>Floating Scroll-to-Top</strong></td><td><code>fixed right-4 bottom-4 sm:right-6 sm:bottom-6 z-50 h-12 w-12 rounded-full bg-[#061A3A]/95 text-white hover:bg-[#F4C542] hover:text-[#030814]</code> wrapped by SVG circular <code>#F4C542</code> progress ring.</td></tr>
+</table>
+
+<h3>Homepage Dark / Light Section Cadence</h3>
+<div class="cadence">
+  <div class="cad-item" style="background:#030814;color:#fff"><b>Header</b><code>#030814</code> Fixed</div>
+  <div class="cad-item" style="background:#060A12;color:#fff"><b>S1 Cinema Hero</b><code>#060A12</code> Dark</div>
+  <div class="cad-item" style="background:#E2F2FE;color:#071224"><b>S1b 4-Stat Strip</b><code>#E2F2FE</code> Ice Blue</div>
+  <div class="cad-item" style="background:#FFFFFF;color:#071224"><b>S2 Highlights &amp; Evidence</b><code>#FFFFFF</code> Light</div>
+  <div class="cad-item" style="background:#FFFFFF;color:#071224"><b>S3 Endorsement Video</b><code>#FFFFFF</code> Light</div>
+  <div class="cad-item" style="background:#061D4A;color:#fff"><b>S4 Past Faculty</b><code>#061D4A</code> Royal Navy</div>
+  <div class="cad-item" style="background:#FFFFFF;color:#071224"><b>S5 4 Pillars &amp; 6 Blocks</b><code>#FFFFFF</code> Light</div>
+  <div class="cad-item" style="background:#FFFFFF;color:#071224"><b>S6 5 Constituencies</b><code>#FFFFFF</code> Light</div>
+  <div class="cad-item" style="background:#EBF6FE;color:#071224"><b>S7 Sponsors &amp; Quotes</b><code>#EBF6FE</code> Sky Tint</div>
+  <div class="cad-item" style="background:#F7F8FA;color:#071224"><b>S8 Commercial &amp; Partners</b><code>#F7F8FA</code> Cool Grey</div>
+  <div class="cad-item" style="background:#0B101B;color:#fff"><b>S9 Business Pass Stub</b><code>#0B101B</code> Dark + Gold</div>
+  <div class="cad-item" style="background:#F6F8FC;color:#071224"><b>S10 FAQ + Concierge</b><code>#F6F8FC</code> Soft Slate</div>
+  <div class="cad-item" style="background:#FFFFFF;color:#071224"><b>S11 Series Showcase</b><code>#FFFFFF</code> Light</div>
+  <div class="cad-item" style="background:#030814;color:#fff"><b>S12 Organised By</b><code>#030814</code> Midnight</div>
+  <div class="cad-item" style="background:#030814;color:#fff;border-top:2px solid #F4C542"><b>Footer</b><code>#030814</code> Gold Rule</div>
+</div>
+
+<!-- ==================== 04 ==================== -->
+<h2 class="sec" id="sec-04"><span class="num">04</span>Button System &amp; Strict Healthcare CTA Governance</h2>
+
+<div class="rule">
+  <div class="h">Mandatory Healthcare CTA Policy (Standing Project Rule)</div>
+  <p>1) Every standard conversion button across the homepage must strictly use <strong><code>Book Tickets</code></strong> (<code>/dubai/healthcare/attend/delegate/</code>) or <strong><code>Enquire for Sponsorship</code></strong> (<code>/dubai/healthcare/sponsorship-enquiry/</code>).<br>
+  2) <strong>Header Rule:</strong> Both <strong><code>Book Tickets</code></strong> and <strong><code>Enquire for Sponsorship</code></strong> must appear in the Header using the <strong>exact same primary gold button design</strong>.<br>
+  3) <strong>Speakers Exception:</strong> Only the Speakers section (<code>S4</code>) retains the <strong><code>Apply to Speak</code></strong> CTA (<code>/dubai/healthcare/agenda/call-for-speakers/</code>).<br>
+  4) <strong>Zero General Enquiry CTAs:</strong> Never render "General Enquiry", "Enquire Now", or "Contact Us" links to <code>/general-enquiry</code> anywhere in the header, sections, or footer.</p>
+</div>
+
+<table>
+  <tr><th>Button Variant</th><th>Visual Preview</th><th>Tailwind Classes &amp; Usage</th></tr>
+  <tr>
+    <td><strong>Primary Gold CTA</strong></td>
+    <td><span class="btn-demo" style="background:#F4C542;color:#030814">Book Tickets →</span></td>
+    <td><code>rounded-[4px] bg-[#F4C542] text-[#030814] font-semibold h-12 px-6 hover:bg-[#FAD364]</code> (on dark) or <code>hover:bg-[#E7B62D]</code> (on light), <code>active:scale-[0.98]</code>. Header uses identical compact variant for both CTAs: <code>h-8.5 sm:h-9 xl:h-9.5 2xl:h-10 px-3 sm:px-3.5 xl:px-4 text-[12.5px] xl:text-[13px]</code>.</td>
+  </tr>
+  <tr>
+    <td><strong>Dark Solid CTA (Gold Stub)</strong></td>
+    <td><span class="btn-demo" style="background:#0B1220;color:#FFFFFF">Book Tickets →</span></td>
+    <td><code>h-12 w-full rounded-[4px] bg-[#0B1220] px-5 text-[14px] font-semibold text-white hover:bg-[#19253D]</code> — used inside the <code>#F4C542</code> gold ticket stub in <code>S9</code>.</td>
+  </tr>
+  <tr>
+    <td><strong>Light Bordered CTA (Concierge / Secondary)</strong></td>
+    <td><span class="btn-demo" style="background:#F6F8FC;color:#071224;border:1px solid #BCCBDF">Enquire for Sponsorship</span></td>
+    <td><code>h-10 rounded-[3px] border border-[#BCCBDF] bg-[#F6F8FC] px-4 text-[13px] font-semibold text-[#071224] hover:border-[#0052A8] hover:text-[#0052A8]</code> — secondary CTA in <code>S10</code> FAQ Concierge card.</td>
+  </tr>
+  <tr>
+    <td><strong>Inline Underline Text CTA</strong></td>
+    <td><span style="border-bottom:1px solid rgba(255,255,255,0.55);padding-bottom:3px;color:#fff;font-weight:600;font-size:13px">Enquire for Sponsorship</span></td>
+    <td><code>border-b border-white/55 pb-1.5 text-[14px] sm:text-[16px] font-semibold text-white hover:border-[#F4C542] hover:text-[#F4C542]</code> — secondary hero CTA &amp; <code>S9</code> vendor access link.</td>
+  </tr>
+  <tr>
+    <td><strong>Glass Pill / Circle Controls</strong></td>
+    <td><span style="display:inline-block;padding:5px 12px;border-radius:9999px;border:1px solid rgba(255,255,255,0.24);background:rgba(6,10,18,0.65);color:#fff;font-size:12px">▶ Watch Series Reel</span></td>
+    <td>Hero right controls: <code>rounded-full border border-white/24 bg-[#060A12]/65 backdrop-blur-md</code>. Carousel arrows: <code>h-10 w-10 rounded-full border</code> (next arrow highlighted in <code>#F4C542</code>).</td>
+  </tr>
+</table>
+
+<!-- ==================== 05 ==================== -->
+<h2 class="sec" id="sec-05"><span class="num">05</span>Global Fixed Header &amp; Mobile Drawer</h2>
+
+<div class="blk">
+  <div class="bh"><span>Fixed Full-Width Header · &lt;header&gt;</span><span>#030814 · z-40 · Dual Identical Gold CTAs</span></div>
+  <div class="bb">
+    <div class="copy">LEFT     [ Logo: /dubai/healthcare/logos/wais-27-healthcare_footer.svg (White Lockup · 967.36×426.73) → /dubai/healthcare/ ]
+CENTRE   Home  |  Agenda  |  Speakers  |  Attend  |  Partner  |  Networking      (Exhibition REMOVED)
+RIGHT    [ Book Tickets ] (Primary Gold)   [ Enquire for Sponsorship ] (Primary Gold — SAME DESIGN)   [ ☰ ] (&lt; lg)</div>
+    <div class="note">
+      <div class="h">Geometry, Scroll Shrink &amp; Active Indicator</div>
+      <p>Full-width fixed header (<code>fixed inset-x-0 top-0 z-40 w-full bg-[#030814]</code>) matching Mumbai's clean executive bar rather than a floating white pill. At <code>scrollY = 0</code>: height <code>h-[64px] sm:h-[68px] xl:h-[74px]</code> with <code>border-b border-white/10</code>. On scroll: compacts to <code>h-[56px] sm:h-[60px] xl:h-[64px]</code> with <code>border-white/14 shadow-[0_12px_36px_rgba(0,0,0,0.45)]</code>. Active nav item uses <code>text-white</code> + bottom <code>h-[2px] bg-[#F4C542]</code> bar; inactive items use <code>text-[#B4C4DA] hover:text-white</code>.</p>
+    </div>
+    <table>
+      <tr><th>Slot</th><th>Label</th><th>Exact Route (<code>basePath: /dubai/healthcare</code>)</th><th>Notes</th></tr>
+      <tr><td>Nav 1–6</td><td><code>Home</code> · <code>Agenda</code> · <code>Speakers</code> · <code>Attend</code> · <code>Partner</code> · <code>Networking</code></td><td><code>/dubai/healthcare/</code> · <code>/dubai/healthcare/agenda/</code> · <code>/dubai/healthcare/speakers/</code> · <code>/dubai/healthcare/attend/</code> · <code>/dubai/healthcare/partners/</code> · <code>/dubai/healthcare/networking/</code></td><td><code>hidden lg:flex</code>; retains sub-nav on inner routes (<code>Attend</code>, <code>Agenda</code>, <code>Networking</code>). No <code>Exhibition</code> link.</td></tr>
+      <tr><td>Header CTA 1</td><td><code>Book Tickets</code></td><td><code>/dubai/healthcare/attend/delegate/</code></td><td>Primary Gold (<code>bg-[#F4C542] text-[#030814]</code>).</td></tr>
+      <tr><td>Header CTA 2</td><td><code>Enquire for Sponsorship</code></td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td><td>Identical Primary Gold style (<code>bg-[#F4C542] text-[#030814]</code>); hides below <code>460px</code> and appears in drawer.</td></tr>
+      <tr><td>Mobile Drawer</td><td><code>#mobile-nav-drawer</code> — Eyebrow: <code>DUBAI HEALTHCARE 2027 · NAVIGATION</code></td><td>Vertical stack of all 6 nav links (with collapsible sub-links for Attend/Agenda/Networking) + full-width stacked <code>Book Tickets</code> &amp; <code>Enquire for Sponsorship</code> gold buttons.</td><td><code>lg:hidden</code></td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== 06 ==================== -->
+<h2 class="sec" id="sec-06"><span class="num">06</span>Homepage Sections S1–S12 (Verbatim Healthcare Spec)</h2>
+
+<!-- S1 -->
+<div class="blk" id="s1">
+  <div class="bh"><span>S1 · Cinema Video Hero &amp; Docked Ice-Blue 4-Stat Strip</span><span>id="home" · #060A12 + #E2F2FE</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-gold">Hero Lockup</span>   [ /dubai/healthcare/logos/wais-27-healthcare_footer.svg — max-w-[320px] sm:max-w-[380px] ]
+                (25TH GLOBAL EDITION · UAE | HEALTHCARE &amp; LIFE SCIENCES)
+
+<span class="lbl">Kicker Pill</span>   World AI Show Industry Series · Sector Edition
+
+<span class="lbl lbl-gold">H1</span>            Deployable, governed AI for [GOLD: clinical care &amp; hospital operations.]
+
+<span class="lbl">Event Meta</span>    [Calendar #F4C542] 25 March 2027   ·   [MapPin #F4C542] Dubai, United Arab Emirates
+                [Clock #F4C542] 1-Day Executive Decision Forum · Day 2 of the March Dubai Cluster
+
+<span class="lbl">Subheadline</span>   Dubai's buyer-led forum connecting 300+ hospital group CXOs, Chief Medical Officers, and health
+                regulators to validate clinical evidence, EMR integration, and 2027 health tech procurement.
+
+<span class="lbl lbl-gold">Primary CTA</span>   [ Book Tickets → ]           → /dubai/healthcare/attend/delegate/
+<span class="lbl">Text CTA</span>      Enquire for Sponsorship      → /dubai/healthcare/sponsorship-enquiry/  (underlined white → gold hover)
+<span class="lbl">Right Pills</span>   ( ▶ Watch Series Reel → #aftermovie )   ( Pause background video [aria-pressed] )</div>
+
+    <div class="grid g4">
+      <div class="card" style="background:#E2F2FE;color:#071224;border-color:#BFDFF9"><div class="stat" style="color:#071224">300+</div><b style="color:#2C4766;font-size:12.5px">Pre-Qualified Healthcare CXOs</b></div>
+      <div class="card" style="background:#E2F2FE;color:#071224;border-color:#BFDFF9"><div class="stat" style="color:#071224">80%+</div><b style="color:#2C4766;font-size:12.5px">Buy-Side Institutional Ratio</b></div>
+      <div class="card" style="background:#E2F2FE;color:#071224;border-color:#BFDFF9"><div class="stat" style="color:#071224">35–45</div><b style="color:#2C4766;font-size:12.5px">Expert Clinical &amp; Technical Speakers</b></div>
+      <div class="card" style="background:#E2F2FE;color:#071224;border-color:#BFDFF9"><div class="stat" style="color:#071224">4</div><b style="color:#2C4766;font-size:12.5px">Core Sector Content Pillars</b></div>
+    </div>
+
+    <div class="note">
+      <div class="h">Layout &amp; Video Layer Stack (Mumbai Pattern)</div>
+      <p><code>min-h-[100svh] md:h-[100dvh] md:min-h-[600px] bg-[#060A12] flex flex-col justify-between</code>. Full-bleed muted looping video (<code>/dubai/healthcare/videos/wais-dubai-hero-banner.mp4</code> + WebM fallback) graded with <code>.hero-video-grade</code>, <code>bg-[#0A1931]/16 mix-blend-multiply</code>, <code>.hero-cinema-scrim</code>, radial gold/blue ambient highlight, and <code>.hero-cinema-grain</code>. Docked bottom KPI bar sits flush at the bottom of the hero viewport in <code>bg-[#E2F2FE] border-t border-[#BFDFF9] grid-cols-2 lg:grid-cols-4 gap-px bg-[#BFDFF9]</code>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S2 -->
+<div class="blk light-sec" id="s2">
+  <div class="bh"><span>S2 · Clinical Evidence Benchmarks &amp; Series Highlights (2-Tab Light Band)</span><span>id="ecosystem" · #FFFFFF</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-light">Header Row</span>    LEFT: Dynamic H2 + Subcopy   |   RIGHT: Pill Tablist ( [ Clinical Benchmarks ]  [ Series Heritage ] )
+
+<span class="lbl lbl-gold">Tab 1 (Default)</span> H2: Moving clinical AI [D49B00: from experimental trials to reimbursable practice.]
+                Subcopy: Healthcare providers cannot afford unvalidated AI when patient safety, liability, and data
+                sovereignty are at stake. World AI Show bridges the gap between algorithmic accuracy and hospital
+                adoption, convening Middle East healthcare leaders around live EMR interoperability, clinical
+                governance, and regulatory compliance.
+
+<span class="lbl">Tab 2</span>          H2: Series [D49B00: Heritage &amp; Scale]
+                Subcopy: A decade of institutional continuity convening C-suite buyers, sovereign regulators,
+                and enterprise AI pioneers across four continents.</div>
+
+    <h4>Tab 1 — 3 Source-Cited Clinical Benchmark Cards (Light Precision Tiles + Plain-Text Citations)</h4>
+    <div class="grid g3">
+      <div class="card">
+        <div class="stat">USD 1.8B+</div>
+        <b>Middle East healthcare AI market projection by 2027 (CAGR exceeding 35%)</b>
+        Bars: Regional Health System AI Capital Priority (<code>82%</code>) · Annual Healthcare AI Growth Rate (<code>35%</code>)<br>
+        <small>Source: Frost &amp; Sullivan / Healthcare Technology Insights</small>
+      </div>
+      <div class="card">
+        <div class="stat">45% of Hours</div>
+        <b>Clinician time consumed by documentation and EHR data entry (68% regional providers prioritising ambient voice)</b>
+        Bars: Regional providers prioritising ambient voice (<code>68%</code>) · Clinician hours consumed by EHR data entry (<code>45%</code>)<br>
+        <small>Source: American Medical Association / Regional Digital Health Survey</small>
+      </div>
+      <div class="card">
+        <div class="stat">&gt;60% Faster</div>
+        <b>Reduction in time-to-treatment for critical acute events (ischemic stroke, ICH) with AI triage</b>
+        Bars: Acute stroke &amp; ICH time-to-treatment reduction (<code>60%</code>) · Diagnostic imaging triage sensitivity benchmark (<code>94%</code>)<br>
+        <small>Source: The Lancet Digital Health / Clinical Trial Results</small>
+      </div>
+    </div>
+
+    <h4>Tab 2 — 5-Column Series Heritage Hairline Strip (Mumbai 5-Tile Pattern)</h4>
+    <div class="grid g5">
+      <div class="card"><div class="stat" style="color:var(--blue-sky)">48</div><b>Global Editions</b><span>Across 4 continents</span></div>
+      <div class="card"><div class="stat" style="color:var(--blue-sky)">42K+</div><b>C-Level Executives</b><span>Enterprise &amp; clinical buyers</span></div>
+      <div class="card"><div class="stat" style="color:var(--blue-sky)">2,600+</div><b>Expert Speakers</b><span>Global AI authorities</span></div>
+      <div class="card"><div class="stat" style="color:var(--blue-sky)">4</div><b>Continents</b><span>Global institutional network</span></div>
+      <div class="card"><div class="stat" style="color:var(--blue-sky)">80%+</div><b>Buy-Side Ratio</b><span>Protected Dubai Healthcare quota</span></div>
+    </div>
+
+    <div class="copy"><span class="lbl lbl-light">Executive Mandate Callout Bar (bg-[#F2F9FF] border-[#D2EAFC] border-l-4 border-l-[#F4C542])</span>
+  Eyebrow [#0052A8]: THE EXECUTIVE MANDATE
+  Copy: World AI Show | Healthcare and Life Sciences convenes hospital operators, health authorities, and
+        life-sciences leaders at the exact moment architecture specifications, clinical governance protocols,
+        and annual enterprise healthtech procurement shortlists are locked down.</div>
+  </div>
+</div>
+
+<!-- S3 -->
+<div class="blk light-sec" id="s3">
+  <div class="bh"><span>S3 · Industry &amp; Partner Video Endorsements</span><span>id="client-stories" · #FFFFFF</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-light">Centered H2</span>   What industry leaders [D49B00: say about us]
+<span class="lbl">16:9 Embed</span>    https://www.youtube.com/embed/1Trq5urDZM8?rel=0&amp;modestbranding=1
+                Iframe Title: "World AI Show Testimonial Video"</div>
+    <div class="note">
+      <div class="h">Mumbai Video Showcase Geometry</div>
+      <p><code>bg-white pt-4 sm:pt-5 lg:pt-6 pb-14 sm:pb-16 lg:pb-20</code>. Scaled responsive 16:9 frame: <code>max-width: min(94vw, 1320px, 115.556svh)</code>, <code>bg-[#020610]</code>, <code>rounded-[10px] sm:rounded-[12px]</code>, <code>shadow-[0_28px_80px_rgba(7,18,36,0.18)]</code>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S4 -->
+<div class="blk" id="s4">
+  <div class="bh"><span>S4 · Past Faculty Spotlight Carousel (Royal Navy Video Stage)</span><span>id="speakers" · #061D4A Royal Navy</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-gold">Centered H2</span>   Past Faculty at [GOLD: World AI Show]
+<span class="lbl">Subcopy</span>       Senior health authority advisors, clinical informatics pioneers, government AI directors, and institutional
+                executives who have anchored World AI Show stages across the UAE and GCC.
+<span class="lbl">Controls</span>      ( ← Previous speaker )   ( → Next speaker [#F4C542] )
+<span class="lbl lbl-gold">Primary CTA</span>   [ Apply to Speak → ]  → /dubai/healthcare/agenda/call-for-speakers/
+<span class="lbl">Faculty Note</span>  "If you have deployed AI into live hospital workflows, we want you on stage — we are seeking hospital
+                group executives, Chief Medical Officers, healthcare CIOs, and clinical informatics directors with
+                unvarnished case studies: EMR integration hurdles, clinical safety benchmarks, and verified outcomes."
+<span class="lbl">Directory Link</span> View All Past Speakers → /dubai/healthcare/speakers/  (underlined text link)</div>
+
+    <div class="grid g4">
+      <div class="card"><b>1. DR. Eesa Bastaki</b>President<div class="org">University of Dubai · UAE</div><code>Dr-Eesa-Bastaki.png</code></div>
+      <div class="card"><b>2. Dr. Omar Hatamleh</b>Chief Advisor, Artificial Intelligence &amp; Innovation<div class="org">NASA Goddard · USA</div><code>Dr-Omar-Hatamleh.png</code></div>
+      <div class="card"><b>3. DR. RAMADAN ALBLOOSHI</b>Senior Advisor to the Director General<div class="org">Dubai Health Authority · UAE</div><code>DR.-RAMADAN-ALBLOOSHI.png</code></div>
+      <div class="card"><b>4. Dr. Salim Al-Shuaili</b>Director, AI &amp; Advanced Technology<div class="org">MTCIT · Oman</div><code>Dr.-Salim-Al-Shuaili.png</code></div>
+      <div class="card"><b>5. Salwa Al Blushi</b>Head of Digital Standards and Operations<div class="org">MOHAP · UAE</div><code>Mrs.-Salwa-Al-Blushi.png</code></div>
+      <div class="card"><b>6. Dr. Fatmah Baothman</b>Board President<div class="org">AI Society · Saudi Arabia</div><code>Dr.-Fatmah-Baothman.png</code></div>
+      <div class="card"><b>7. Ali Abdulla</b>Chief of Information Technology<div class="org">Ministry of Oil &amp; Env · Bahrain</div><code>Ali-Abdulla.png</code></div>
+      <div class="card"><b>8. Fatmah Alabdouli</b>Director of Data Management &amp; Statistics<div class="org">Ministry of Energy · UAE</div><code>Fatmah-Alabdouli.png</code></div>
+    </div>
+
+    <div class="note">
+      <div class="h">Mumbai Spotlight Carousel Mechanics</div>
+      <p>Container <code>max-w-[1400px]</code> on <code>bg-[#061D4A] border-t border-[#1A4B9C]/50</code> with ambient AI processor background video (or dark radial + dotted grid fallback) and bottom scrim. Active center speaker portrait scales to <code>h-[240px] md:h-[272px] w-[204px] md:w-[232px] border-[2.5px] border-white</code> flanked by side cards (<code>h-[188px] md:h-[216px] w-[158px] md:w-[182px] border-[1.5px] border-white/65</code>) over luminous radial studio backdrops. Organisation labels render in <code>Syne</code> (<code>.font-company</code>) gold <code>#F4C542</code>. Hover/tap reveals concise verified bio tooltip. Retains <strong><code>Apply to Speak</code></strong> CTA per Speaker Section exception.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S5 -->
+<div class="blk light-sec" id="s5">
+  <div class="bh"><span>S5 · Agenda — Four Operational Mandates &amp; 6-Block Architecture</span><span>id="agenda" · #FFFFFF</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-light">Split Header</span>  LEFT: H2 "Four operational mandates. [D49B00: One day.]"
+                      Subcopy: "Engineered to drive healthcare buyers from boardroom priorities down to concrete
+                      2027 procurement — backed by live EMR integration and UAE health data sovereignty."
+                RIGHT: [ Book Tickets → ]  → /dubai/healthcare/attend/delegate/
+                       (Text link below: "Explore Full 1-Day Master Schedule →" → /dubai/healthcare/agenda/agenda/)</div>
+
+    <h4>Interactive 3-Card Overlapping Carousel + 4-Segment Progress Tablist (Mumbai Pattern)</h4>
+    <table>
+      <tr><th style="width:5%">#</th><th style="width:18%">Side Pill Label</th><th style="width:27%">Full Active Card Heading</th><th>Verbatim Scope &amp; Clinical Format</th><th style="width:21%">Image Asset</th></tr>
+      <tr><td><strong>01</strong></td><td><code>Ambient &amp; Workforce</code></td><td><strong>Ambient Intelligence, Clinical Documentation &amp; Workforce Relief</strong></td><td>Ambient clinical voice listening, automated medical coding and billing triage, physician burnout reduction, clinical decision support (CDS) copilots, nursing documentation workflows, and automated discharge summaries. <em>Format: Interactive 75-min Workshop Clinic A &amp; Buyer Evidence Plenary.</em></td><td><code>/dubai/healthcare/images/agenda/keynotes.webp</code></td></tr>
+      <tr><td><strong>02</strong></td><td><code>Diagnostics &amp; Triage</code></td><td><strong>Diagnostic Imaging Triage, Pathology &amp; Time-Critical Care</strong></td><td>Computer vision for radiology triage (stroke, trauma, oncology), automated pathology screening, early cancer detection pipelines, time-critical clinical coordination, multi-modal diagnostic data fusion, and regulatory validation. <em>Format: Interactive 75-min Workshop Clinic B &amp; Applied Case Studies.</em></td><td><code>/dubai/healthcare/images/agenda/panel-discussion.webp</code></td></tr>
+      <tr><td><strong>03</strong></td><td><code>Hospital Operations</code></td><td><strong>Health System Operations, Capacity &amp; Supply Chain Resilience</strong></td><td>Predictive bed management and patient length-of-stay forecasting, emergency department triage optimisation, surgical scheduling and operating theatre utilisation, clinical staffing allocation, and hospital cold-chain tracking. <em>Format: Applied Case Studies Plenary &amp; Outcome Roundtables.</em></td><td><code>/dubai/healthcare/images/agenda/driving-malaysia-stage.webp</code></td></tr>
+      <tr><td><strong>04</strong></td><td><code>Sovereignty &amp; HIE</code></td><td><strong>Health Data Interoperability, Sovereign Governance &amp; Life Sciences</strong></td><td>Compliance with UAE health data residency laws (Nabidh, Malaffi, Riayati), FHIR standards and multi-EMR integration, patient privacy and de-identification, federated learning, synthetic clinical trials, and AI-accelerated drug discovery. <em>Format: Risk and Trust Plenary Panel &amp; Sovereign Governance Sessions.</em></td><td><code>/dubai/healthcare/images/agenda/Fireside.webp</code></td></tr>
+    </table>
+
+    <h4>Compact 6-Part Trescon Block Methodology Strip (3×2 Hairline Grid Below Carousel)</h4>
+    <div class="grid g3">
+      <div class="card"><span class="lbl lbl-gold">Block 1</span><b>Sector Priority Brief</b>Health authorities and hospital group CEOs establish ranked clinical priorities, clinician shortage pressures, and immediate ROI benchmarks.</div>
+      <div class="card"><span class="lbl lbl-gold">Block 2</span><b>Buyer Evidence</b>Frank, unvarnished clinical case studies examining deployment hurdles, EMR integration friction, physician adoption, and pilot post-mortems.</div>
+      <div class="card"><span class="lbl lbl-gold">Block 3</span><b>Risk and Trust Plenary</b>Specialised regulatory panels detailing patient privacy assurance, clinical safety validation, demographic bias mitigation, and UAE compliance.</div>
+      <div class="card"><span class="lbl lbl-gold">Block 4</span><b>Parallel Breakout Clinics (75 Min)</b>Clinic A: Ambient Clinical Voice, Copilots &amp; Documentation | Clinic B: Diagnostic AI, Radiology Triage &amp; Clinical Decision Support.</div>
+      <div class="card"><span class="lbl lbl-gold">Block 5</span><b>Applied Case Studies</b>Applied demonstrations detailing hospital capacity optimisation, operating theatre scheduling, and precision medicine across live workflows.</div>
+      <div class="card"><span class="lbl lbl-gold">Block 6</span><b>Outcome Roundtables</b>Curated peer discussions recording next actions, hospital procurement specifications, and verified vendor evaluation criteria for 2027.</div>
+    </div>
+  </div>
+</div>
+
+<!-- S6 -->
+<div class="blk light-sec" id="s6">
+  <div class="bh"><span>S6 · Healthcare Buying Unit &amp; Clinical Domains Dual Marquee</span><span>id="networking" · #FFFFFF</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-light">Split Header</span>  LEFT: H2 "Governed by [D49B00: Five Institutional Constituencies.]"
+                      Subcopy: "Meet with over 300 pre-qualified hospital group CXOs, Chief Medical Officers,
+                      healthcare CIOs, clinical informatics leaders, and health regulators convening around
+                      validated clinical deployments."
+                RIGHT: [ Enquire for Sponsorship → ]  → /dubai/healthcare/sponsorship-enquiry/</div>
+
+    <div class="grid g3">
+      <div class="card"><span class="lbl lbl-gold">HOSPITAL GROUPS &amp; PROVIDERS</span><b>Hospital Groups &amp; Clinical Providers (Buy-Side 80%+)</b>Hospital CEOs, Chief Medical Officers (CMOs), CIOs, Chief Digital Officers, Heads of Clinical Informatics, Nursing Directors, Operations Heads.</div>
+      <div class="card"><span class="lbl lbl-gold">HEALTH AUTHORITIES</span><b>Health Authorities &amp; Regulators</b>Ministry of Health and Prevention (MOHAP), Dubai Health Authority (DHA), Department of Health – Abu Dhabi (DoH), health data regulators.</div>
+      <div class="card"><span class="lbl lbl-gold">LIFE SCIENCES &amp; PHARMA</span><b>Life Sciences, Pharma &amp; Genomics</b>Chief Scientific Officers, Heads of R&amp;D, Clinical Trial Directors, Genomics Researchers, Bio-pharma Innovation Leads.</div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><span class="lbl lbl-gold">HEALTH PAYERS</span><b>Health Payers &amp; Insurers</b>Chief Medical Officers, Heads of Claims Automation, Actuarial Directors, Underwriting Leads from health insurance networks.</div>
+      <div class="card"><span class="lbl lbl-gold">HEALTHTECH &amp; AI PROVIDERS</span><b>Global Healthtech &amp; Enterprise AI Providers (Capped Quota)</b>Enterprise software vendors, cloud hyperscalers, diagnostic imaging AI developers, ambient voice providers, systems integrators.</div>
+    </div>
+
+    <div class="copy"><span class="lbl lbl-light">Dual-Direction Infinite Marquee (Mumbai Pattern)</span>
+  LEFT: PRIORITY CLINICAL &amp; HEALTH SYSTEMS DOMAINS   |   RIGHT: 12 HEALTHCARE SECTORS
+
+  Row 1 (← 72s): Ambient Clinical Voice · Diagnostic Radiology AI · Pathology &amp; Oncology Triage · EMR &amp; FHIR Interoperability · Nabidh / Malaffi / Riayati HIE · Predictive Bed &amp; Capacity Ops
+  Row 2 (→ 80s): Revenue Cycle Management (RCM) · Surgical &amp; Theatre Scheduling · Genomics &amp; Precision Medicine · Synthetic Clinical Trials · Federated Clinical Learning · SaMD &amp; UAE PDPL Governance
+
+<span class="lbl lbl-gold">Bottom CTA</span>  [ Enquire for Sponsorship → ]  → /dubai/healthcare/sponsorship-enquiry/</div>
+
+    <div class="note">
+      <div class="h">Card Hover &amp; Grid Geometry</div>
+      <p>Hairline bordered grid (<code>gap-px border-[#D8E2EE] bg-[#D8E2EE]</code>): top row 3 columns + bottom row 2 columns (or 6-col parent with <code>col-span-2</code> ×3 and <code>col-span-3</code> ×2). Cards use <code>bg-white hover:bg-[#E2F2FE]</code> with gold-tinted Lucide icon badges (<code>bg-[#F4C542]/18 border-[#F4C542]/60</code>). Replaces heavy sticky-scroll image traps with Mumbai's fast, scannable buying-unit architecture.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S7 -->
+<div class="blk light-sec" id="s7">
+  <div class="bh"><span>S7 · Past Series Sponsors, Governments &amp; Partner Testimonials</span><span>id="testimonials" · #EBF6FE Sky Tint</span></div>
+  <div class="bb">
+    <h4>Part A — Tabbed 4×4 Flip Logo Wall (White Card on <code>#EBF6FE</code>)</h4>
+    <div class="copy"><span class="lbl lbl-light">Centered H2</span>   Past Series [D49B00: Sponsors &amp; Institutions]
+<span class="lbl">Subcopy</span>       Global enterprise technology leaders and public sector institutions across the World AI Show series
+<span class="lbl">Tab Switcher</span>  ( Sponsors &amp; Partners [16] )   ( Governments &amp; Bodies [16] )  [bg-[#F2F9FF] border-[#D2EAFC]]
+<span class="lbl lbl-gold">Mid CTA</span>       [ Enquire for Sponsorship → ]  → /dubai/healthcare/sponsorship-enquiry/</div>
+    <div class="grid g2">
+      <div class="card">
+        <b>Tab 1 — Sponsors &amp; Partners (16 Existing Assets)</b>
+        Google Cloud · Dell Technologies &amp; Intel · Hewlett Packard Enterprise · HCLTech · Happiest Minds · KPMG · SAP · Oracle · Cisco · Snowflake · UiPath · Automation Anywhere · eClerx · Searce · Vernacular.ai · Denodo<br>
+        <code>/dubai/healthcare/images/sponsors/india-past/*.webp</code>
+      </div>
+      <div class="card">
+        <b>Tab 2 — Governments &amp; Public Bodies (16 Existing Assets)</b>
+        MeitY (India) · MoRTH (India) · NITI Aayog · NeGD · Digital India · Govt. of Maharashtra · Govt. of Andhra Pradesh · Dubai Police · DIFC · Dubai Economy · Supreme Council of Energy · Ministry of Finance · Petroleum Development Oman · Oman Chamber of Commerce · Oman Banks Association · Qatar Financial Centre<br>
+        <code>/dubai/healthcare/images/sponsors/governments/*.webp</code>
+      </div>
+    </div>
+
+    <h4>Part B — Partner Testimonials 3-Card Stacked Carousel</h4>
+    <div class="copy"><span class="lbl lbl-light">Centered H3</span>   What our [D49B00: partners say]   (.type-h2)
+<span class="lbl">Controls</span>      Auto-rotating (5.5s, pause on hover) + ( ← Previous testimonial )   ( → Next testimonial [#F4C542] )
+<span class="lbl lbl-gold">Bottom CTA</span>    [ Book Tickets → ]  → /dubai/healthcare/attend/delegate/</div>
+    <div class="grid g2">
+      <div class="card"><span class="lbl lbl-gold">01 / 04 · MS</span><b>Microsoft — Enterprise Cloud &amp; AI Partner</b>"We'd like to acknowledge Trescon for all the great efforts and structured organisation with thorough follow ups and accommodation."<br><small>Tag: <code>Structured Organisation &amp; Follow-Up</code></small></div>
+      <div class="card"><span class="lbl lbl-gold">02 / 04 · CF</span><b>Cloudflare — Connectivity &amp; Security Partner</b>"It was a great experience to work with Trescon. The team is super-efficient, proactive, and goes above and beyond to make the most out of the situation."<br><small>Tag: <code>Proactive Execution &amp; Delivery</code></small></div>
+      <div class="card"><span class="lbl lbl-gold">03 / 04 · SAP</span><b>SAP — Enterprise Applications Partner</b>"Ridiculously efficient is the phrase that comes to mind when I think about the team at Trescon. They have a sense of strong motivation and aims for excellence all the time. The team is creative, energetic, solution-oriented and highly motivated with great communication skills."<br><small>Tag: <code>Solution-Oriented Excellence</code></small></div>
+      <div class="card"><span class="lbl lbl-gold">04 / 04 · DDN</span><b>DDN Storage — AI Data Infrastructure Partner</b>"The thing I like the most is that Trescon has the right mix of users who are exploring AI, and the vendors who have the solutions."<br><small>Tag: <code>Curated Buyer &amp; Solution Mix</code></small></div>
+    </div>
+  </div>
+</div>
+
+<!-- S8 -->
+<div class="blk light-sec" id="s8">
+  <div class="bh"><span>S8 · Commercial Partnerships &amp; Strategic Alliances</span><span>id="partners" · #F7F8FA Cool Grey</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-light">Centered H2</span>   Where Middle East hospital leaders specify, validate, and [D49B00: procure production AI.]
+<span class="lbl">Subcopy</span>       Middle East healthcare networks are finalising their 2027 technology procurement decisions now. Put your
+                clinical architecture directly before pre-qualified hospital procurement committees.</div>
+    <div class="grid g2">
+      <div class="card">
+        <span class="lbl">Plenary Keynotes, Clinics &amp; Concourse Booths</span>
+        <b>Commercial Sponsorship &amp; Concourse Showcase</b>
+        <p style="font-size:12.5px;margin:6px 0">Position your enterprise healthtech, clinical AI, or sovereign cloud architecture on the main stage and concourse floor alongside active Middle East hospital operators.</p>
+        <div style="background:rgba(0,145,240,0.12);border:1px solid rgba(56,189,248,0.25);padding:8px 10px;border-radius:4px;margin:8px 0">
+          <strong style="color:var(--gold);font-size:16px">20 &amp; 75 Min</strong> Plenary keynotes &amp; exclusive parallel workshop clinics
+        </div>
+        <ul style="font-size:12.5px;margin:6px 0 10px">
+          <li>20-minute main-stage plenary keynotes and fireside chats</li>
+          <li>Exclusive leadership of 75-minute Parallel Breakout Clinics (A or B)</li>
+          <li>Standardised 6 sqm, 9 sqm, and 12 sqm turnkey concourse booths</li>
+        </ul>
+        <strong>CTA (Gold):</strong> <code>Enquire for Sponsorship</code> → <code>/dubai/healthcare/sponsorship-enquiry/</code><br>
+        <strong>Photo:</strong> <code>/dubai/healthcare/images/environment/keynotes.jpg</code>
+      </div>
+      <div class="card">
+        <span class="lbl">Private Buyer-Led Executive Sessions</span>
+        <b>CXO Closed-Door Boardrooms &amp; Matchmaking</b>
+        <p style="font-size:12.5px;margin:6px 0">Host curated, off-the-record executive sessions and pre-scheduled bilateral meetings with wishlist hospital group CEOs, Chief Medical Officers, and healthcare CIOs.</p>
+        <div style="background:rgba(0,145,240,0.12);border:1px solid rgba(56,189,248,0.25);padding:8px 10px;border-radius:4px;margin:8px 0">
+          <strong style="color:var(--gold);font-size:16px">15 Buyers</strong> Pre-qualified wishlist healthcare leaders per closed-door boardroom
+        </div>
+        <ul style="font-size:12.5px;margin:6px 0 10px">
+          <li>Exclusive 60-minute closed-door CXO boardroom with executive moderation</li>
+          <li>Pre-scheduled 1-on-1 VIP matchmaking lounge meetings</li>
+          <li>Minimum 80%+ buy-side institutional ratio strictly enforced</li>
+        </ul>
+        <strong>CTA (Gold):</strong> <code>Enquire for Sponsorship</code> → <code>/dubai/healthcare/sponsorship-enquiry/</code><br>
+        <strong>Photo:</strong> <code>/dubai/healthcare/images/environment/boardroom-discussions.jpg</code>
+      </div>
+    </div>
+    <div class="copy"><span class="lbl lbl-light">Strategic &amp; Association Partners Strip (Existing Assets in /dubai/healthcare/images/sponsors/association/)</span>
+Starfindo · Kumpul · Forums · DDAS · BeLux · La French Tech  (clean 6-col hairline strip on desktop / 2×3 on mobile)</div>
+    <div class="rule">
+      <div class="h">Strict Rule — Zero Public Pricing &amp; Exact Commercial Specs</div>
+      <p>Never display sponsorship pricing on the public website. Always cite strictly <code>20-minute</code> plenary keynotes, <code>75-minute</code> workshop clinics, <code>6 sqm, 9 sqm, and 12 sqm</code> concourse booths, and <code>15-buyer</code> CXO closed-door boardrooms.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S9 -->
+<div class="blk" id="s9">
+  <div class="bh"><span>S9 · Tickets — Perforated Business Pass Executive Stub</span><span>id="tickets" · #0B101B + #FAF8F3 + #F4C542</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-gold">Left Col (4/12)</span>
+  H2: Tickets
+  Lead [#F4C542]: Curated clinical rooms, 80%+ buy-side governance.
+  Body: Every seat in Dubai is role-verified to preserve candid peer-level dialogue among hospital group CXOs,
+        Chief Medical Officers, healthcare CIOs, and regulators actively governing and procuring clinical AI.
+  Vendor Note: Representing a healthtech vendor, sovereign cloud provider, or consultancy (strictly capped quota)?
+  Underlined Link: Enquire for Sponsorship → /dubai/healthcare/sponsorship-enquiry/
+
+<span class="lbl lbl-gold">Right Col (8/12) — Perforated Horizontal Ticket Card (rounded-[12px])</span>
+  ┌──────────────────────────────────────────────────────┆─────────────────────────────┐
+  │ PARCHMENT BODY (#FAF8F3)                             ┆ GOLD STUB (#F4C542)         │
+  │ [Logo: wais-27-healthcare_header.svg]  BUSINESS PASS ┆ EXECUTIVE CREDENTIAL        │
+  │                                                      ┆                             │
+  │ Business Pass — Dubai 2027                           ┆ Verified Operational Mandate│
+  │ Executive forum access for senior hospital, clinical,┆ Healthcare buyers verified  │
+  │ health authority, and life sciences leaders — plus   ┆ against active mandate;     │
+  │ strictly capped commercial solution provider passes. ┆ vendor quota strictly capped│
+  │                                                      ┆                             │
+  │ Date:        25 March 2027 (1-Day Executive Forum)   ┆ |||| || ||| | |||| ||| |||| │
+  │ Location:    Dubai, UAE (Day 2 · March Dubai Cluster)┆ WAIS · DXB-HLS  25 MAR 2027 │
+  │ Access:      Plenary, Parallel Clinic (A/B),         ┆                             │
+  │              Outcome Roundtables &amp; Hosted Reception  ┆ [ Book Tickets (#0B1220) ]  │
+  │ Governance:  UAE PDPL unbundled consent verified     ┆ → /dubai/healthcare/attend/ │
+  └──────────────────────────────────────────────────────┆    delegate/                ┘</div>
+    <div class="rule">
+      <div class="h">Business Pass Compliance Guardrail</div>
+      <p>Use strictly <strong><code>Business Pass</code></strong> terminology (never "complimentary pass" and never unqualified "by invitation only"). Preserve Mumbai's signature parchment (<code>#FAF8F3</code>) + gold stub (<code>#F4C542</code>) + semicircular <code>#0B101B</code> notches + CSS barcode + dark solid <code>#0B1220</code> <strong><code>Book Tickets</code></strong> CTA.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S10 -->
+<div class="blk light-sec" id="s10">
+  <div class="bh"><span>S10 · Frequently Asked Questions &amp; Sticky Executive Concierge</span><span>id="faq" · #F6F8FC Soft Slate</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-light">Left Col (4/12 · Sticky lg:top-28 2xl:top-32)</span>
+  H2: Frequently asked [D49B00: questions.]
+  Subcopy: Key details on Business Pass registration, the March Dubai Cluster, UAE Federal Law No. 2 of 2019,
+           the four sector mandates, and commercial sponsorship standards.
+  Concierge Card (bg-white border-[#D8E2EE] rounded-[8px] p-6):
+    Eyebrow [#0052A8]: DUBAI HEALTHCARE 2027 CONCIERGE
+    Copy: Need direct guidance on Business Pass registration, parallel clinics, or CXO boardrooms?
+    CTA 1 (Primary Gold):   [ Book Tickets ]            → /dubai/healthcare/attend/delegate/
+    CTA 2 (Light Bordered): [ Enquire for Sponsorship ] → /dubai/healthcare/sponsorship-enquiry/</div>
+
+    <table>
+      <tr><th style="width:5%">#</th><th style="width:34%">Question (8 Verbatim Healthcare FAQs + JSON-LD)</th><th>Verbatim Answer (UK English)</th></tr>
+      <tr><td><strong>1</strong></td><td><strong>What is World AI Show | Healthcare and Life Sciences | Dubai 2027?</strong> <em>(Open by default)</em></td><td>World AI Show | Healthcare and Life Sciences | Dubai 2027 is a 1-Day Executive Decision Forum taking place on 25 March 2027 in Dubai, United Arab Emirates. It convenes 300+ pre-qualified hospital group CXOs, Chief Medical Officers, healthcare CIOs, clinical informatics leaders, and health regulators (maintaining a minimum 80%+ buy-side institutional ratio) to advance deployable, governed, and evidence-backed artificial intelligence for clinical care and health operations.</td></tr>
+      <tr><td><strong>2</strong></td><td><strong>How does this forum fit into the March Dubai Cluster?</strong></td><td>The forum is positioned as Day 2 of the March Dubai Cluster, paired back-to-back with World AI Show | BFSI | Dubai 2027 on 24 March 2027. Both forums share venue infrastructure while maintaining distinct P&amp;Ls, dedicated sector agendas, and pre-qualified buyer audiences.</td></tr>
+      <tr><td><strong>3</strong></td><td><strong>How do Business Passes and delegate registration work?</strong></td><td>All forum attendees register via a Business Pass. Senior healthcare executives, hospital operators, clinical leaders, health authority officials, and health payers attend subject to verification against an active operational mandate, while commercial Business Passes for healthtech providers, software vendors, and consultancies are strictly capped to protect the minimum 80%+ buy-side institutional ratio.</td></tr>
+      <tr><td><strong>4</strong></td><td><strong>How does UAE Federal Law No. 2 of 2019 govern health data sovereignty and cloud AI hosting?</strong></td><td>UAE Federal Law No. 2 of 2019 requires all health and patient data originating in the UAE to remain stored and processed domestically unless a specific regulatory exemption is granted. The curriculum addresses sovereign clinical cloud architecture, FHIR interoperability, and compliance across Nabidh (DHA), Malaffi (DoH), and Riayati (MOHAP) health information exchanges.</td></tr>
+      <tr><td><strong>5</strong></td><td><strong>What are the four core sector content pillars?</strong></td><td>The 1-day curriculum is structured around four operational mandates: (01) Ambient Intelligence, Clinical Documentation &amp; Workforce Relief; (02) Diagnostic Imaging Triage, Pathology &amp; Time-Critical Care; (03) Health System Operations, Capacity &amp; Supply Chain Resilience; and (04) Health Data Interoperability, Sovereign Governance &amp; Life Sciences.</td></tr>
+      <tr><td><strong>6</strong></td><td><strong>What sponsorship formats and booth sizes are available?</strong></td><td>Commercial partnerships are structured around 20-minute plenary keynotes, exclusive leadership of 75-minute workshop clinics, standardised 6 sqm, 9 sqm, and 12 sqm concourse exhibition booths, and private 15-buyer CXO closed-door boardrooms.</td></tr>
+      <tr><td><strong>7</strong></td><td><strong>What is the CXO Closed-Door Boardroom format?</strong></td><td>The CXO Closed-Door Boardroom is an exclusive 60-minute curated session hosting 15 pre-qualified wishlist hospital leaders and clinical decision-makers, complete with an opening address and dedicated executive moderation.</td></tr>
+      <tr><td><strong>8</strong></td><td><strong>Who organises the World AI Show Series?</strong></td><td>World AI Show | Healthcare and Life Sciences | Dubai 2027 is organised by Trescon, bringing an unrivalled international pedigree across 48 completed global World AI Show editions on four continents, convening 42,000+ C-level executives and 2,600+ expert speakers.</td></tr>
+    </table>
+    <div class="ok">
+      <div class="h">SEO Structured Data</div>
+      <p>Retain the <code>application/ld+json</code> <code>FAQPage</code> schema block synced automatically from the 8 FAQ entries above.</p>
+    </div>
+  </div>
+</div>
+
+<!-- S11 -->
+<div class="blk light-sec" id="s11">
+  <div class="bh"><span>S11 · Watch World AI Show Global Series Showcase</span><span>id="aftermovie" · #FFFFFF</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-light">Centered H2</span>   Experience the World AI Show [D49B00: Global Series]
+<span class="lbl">16:9 Embed</span>    Use approved Dubai / Global World AI Show aftermovie YouTube ID inside Mumbai's scaled dark video frame
+                (max-width: min(94vw, 1320px, 115.556svh), bg-[#020610], rounded-[12px])</div>
+    <div class="asset">
+      <div class="h">Asset Check</div>
+      <p>Confirm the preferred Dubai / Global Series YouTube aftermovie URL with Marketing (until supplied, either link to the official World AI Show Dubai highlight reel or hide S11 if S3 already hosts the sole video embed so there is no duplicate video).</p>
+    </div>
+  </div>
+</div>
+
+<!-- S12 -->
+<div class="blk" id="s12">
+  <div class="bh"><span>S12 · Organised By Trescon Closing Band</span><span>id="organizer" · #030814 Midnight</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-gold">Left Col (4/12 · border-r white/12)</span>
+  Eyebrow [#A8BEDB]: ORGANISED BY
+  Logos: [ /dubai/healthcare/logos/Trescon-org.svg ]  |  [ /dubai/healthcare/logos/Wais-series-W.svg ]
+
+<span class="lbl lbl-gold">Right Col (8/12)</span>
+  H3:   48 global editions. The world's longest-running enterprise AI series.
+  Body: World AI Show | Healthcare and Life Sciences | Dubai 2027 is organised by Trescon, bringing an unrivalled
+        international pedigree across 48 completed global editions, 42,000+ C-level executives, and 2,600+ expert
+        speakers across four continents. Positioned as Day 2 of the March Dubai Cluster (paired back-to-back with
+        World AI Show | BFSI | Dubai 2027 on 24 March 2027).
+
+  CTA 1 (Primary Gold):   [ Book Tickets → ]            → /dubai/healthcare/attend/delegate/
+  CTA 2 (Dark Ghost):     [ Enquire for Sponsorship → ] → /dubai/healthcare/sponsorship-enquiry/
+  External Text Links:    Learn more about Trescon ↗ (https://www.tresconglobal.com/) · World AI Show ↗ (https://worldaishow.com/)</div>
+  </div>
+</div>
+
+<!-- ==================== 07 ==================== -->
+<h2 class="sec" id="sec-07"><span class="num">07</span>Footer Architecture</h2>
+
+<div class="blk">
+  <div class="bh"><span>Global Footer · &lt;footer&gt;</span><span>#030814 · border-t border-[#F4C542]/30</span></div>
+  <div class="bb">
+    <div class="copy"><span class="lbl lbl-gold">Top Row (Flex Between — Mumbai Compact Layout)</span>
+  LEFT:  [ /dubai/healthcare/logos/wais-27-healthcare_footer.svg ]
+         Tagline: Deployable, governed AI for clinical care &amp; hospital operations · 25 March 2027 · Dubai, UAE.
+
+  RIGHT (Pipe-Delimited Link Groups — ZERO General Enquiry / ZERO Exhibition links):
+         EVENT      Home | Agenda | Speakers | Attend | Partners | Networking
+         ENQUIRIES  Book Tickets | Enquire for Sponsorship | Apply to Speak | Media Partner
+
+<span class="lbl">Bottom Bar (#footer-bottom-bar · border-t border-white/10 pt-7)</span>
+  LEFT:  © 2026–2027 World AI Show | Healthcare and Life Sciences | Dubai 2027. All rights reserved. Organised by Trescon.
+  RIGHT: Circular Social Buttons (h-11 w-11 rounded-full border-white/16 hover:border-[#F4C542] hover:text-[#F4C542])
+         LinkedIn · Twitter / X · Instagram · YouTube</div>
+    <table>
+      <tr><th>Group</th><th>Link Label</th><th>Exact Route / URL</th></tr>
+      <tr><td><strong>EVENT</strong></td><td><code>Home</code> · <code>Agenda</code> · <code>Speakers</code> · <code>Attend</code> · <code>Partners</code> · <code>Networking</code></td><td><code>/dubai/healthcare/</code> · <code>/dubai/healthcare/agenda/</code> · <code>/dubai/healthcare/speakers/</code> · <code>/dubai/healthcare/attend/</code> · <code>/dubai/healthcare/partners/</code> · <code>/dubai/healthcare/networking/</code></td></tr>
+      <tr><td><strong>ENQUIRIES</strong></td><td><code>Book Tickets</code></td><td><code>/dubai/healthcare/attend/delegate/</code></td></tr>
+      <tr><td><strong>ENQUIRIES</strong></td><td><code>Enquire for Sponsorship</code></td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td></tr>
+      <tr><td><strong>ENQUIRIES</strong></td><td><code>Apply to Speak</code></td><td><code>/dubai/healthcare/speaker-enquiry/</code></td></tr>
+      <tr><td><strong>ENQUIRIES</strong></td><td><code>Media Partner</code></td><td><code>/dubai/healthcare/media-enquiry/</code></td></tr>
+      <tr><td><strong>SOCIAL</strong></td><td><code>LinkedIn</code> · <code>X</code> · <code>Instagram</code> · <code>YouTube</code></td><td><code>linkedin.com/showcase/world-ai-show/</code> · <code>x.com/WorldAIShow</code> · <code>instagram.com/world_ai_show</code> · <code>youtube.com/channel/UCrJB-EsWzCNPk34FO_N8Qew/videos</code></td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== 08 ==================== -->
+<h2 class="sec" id="sec-08"><span class="num">08</span>Complete Conversion &amp; Route Map</h2>
+<p>Every internal route preserves <code>basePath: "/dubai/healthcare"</code>. GitHub Actions (<code>.github/workflows/deploy.yml</code>) automatically rewrites <code>/dubai/healthcare</code> to <code>/World-AI-Show-Dubai-Healthcare-2027</code> during GitHub Pages builds — never hardcode the GitHub Pages path in source code.</p>
+
+<table>
+  <tr><th>Section</th><th>CTA Label</th><th>Visual Style</th><th>Exact Internal Route</th><th>Downstream HubSpot Form ID</th></tr>
+  <tr><td>Header &amp; Drawer</td><td><code>Book Tickets</code></td><td>Primary Gold (Same Design)</td><td><code>/dubai/healthcare/attend/delegate/</code></td><td>Delegate Qualification Flow</td></tr>
+  <tr><td>Header &amp; Drawer</td><td><code>Enquire for Sponsorship</code></td><td>Primary Gold (Same Design)</td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td><td><code>df95eea7-9ada-4e00-b9b4-f5ff2f805a46</code></td></tr>
+  <tr><td>S1 Hero</td><td><code>Book Tickets</code></td><td>Primary Gold</td><td><code>/dubai/healthcare/attend/delegate/</code></td><td>Delegate Qualification Flow</td></tr>
+  <tr><td>S1 Hero</td><td><code>Enquire for Sponsorship</code></td><td>Underline Text CTA</td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td><td><code>df95eea7-9ada-4e00-b9b4-f5ff2f805a46</code></td></tr>
+  <tr><td>S4 Speakers</td><td><code>Apply to Speak</code></td><td>Primary Gold</td><td><code>/dubai/healthcare/agenda/call-for-speakers/</code></td><td><code>93555166-fc6e-4d46-a81f-faf27cc15b2a</code></td></tr>
+  <tr><td>S5 Agenda</td><td><code>Book Tickets</code></td><td>Primary Gold</td><td><code>/dubai/healthcare/attend/delegate/</code></td><td>Delegate Qualification Flow</td></tr>
+  <tr><td>S6 Buying Unit (×2)</td><td><code>Enquire for Sponsorship</code></td><td>Primary Gold</td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td><td><code>df95eea7-9ada-4e00-b9b4-f5ff2f805a46</code></td></tr>
+  <tr><td>S7 Sponsors Wall</td><td><code>Enquire for Sponsorship</code></td><td>Primary Gold</td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td><td><code>df95eea7-9ada-4e00-b9b4-f5ff2f805a46</code></td></tr>
+  <tr><td>S7 Testimonials</td><td><code>Book Tickets</code></td><td>Primary Gold</td><td><code>/dubai/healthcare/attend/delegate/</code></td><td>Delegate Qualification Flow</td></tr>
+  <tr><td>S8 Commercial Cards (×2)</td><td><code>Enquire for Sponsorship</code></td><td>Primary Gold</td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td><td><code>df95eea7-9ada-4e00-b9b4-f5ff2f805a46</code></td></tr>
+  <tr><td>S9 Tickets (Left)</td><td><code>Enquire for Sponsorship</code></td><td>Underline Text CTA</td><td><code>/dubai/healthcare/sponsorship-enquiry/</code></td><td><code>df95eea7-9ada-4e00-b9b4-f5ff2f805a46</code></td></tr>
+  <tr><td>S9 Tickets (Gold Stub)</td><td><code>Book Tickets</code></td><td>Dark Solid (<code>#0B1220</code>)</td><td><code>/dubai/healthcare/attend/delegate/</code></td><td>Delegate Qualification Flow</td></tr>
+  <tr><td>S10 FAQ Concierge</td><td><code>Book Tickets</code> / <code>Enquire for Sponsorship</code></td><td>Gold + Light Bordered</td><td><code>/dubai/healthcare/attend/delegate/</code> &amp; <code>/sponsorship-enquiry/</code></td><td>Portal <code>2953901</code> (<code>na1</code>)</td></tr>
+  <tr><td>S12 Organiser</td><td><code>Book Tickets</code> / <code>Enquire for Sponsorship</code></td><td>Gold + Dark Ghost</td><td><code>/dubai/healthcare/attend/delegate/</code> &amp; <code>/sponsorship-enquiry/</code></td><td>Portal <code>2953901</code> (<code>na1</code>)</td></tr>
+</table>
+
+<!-- ==================== 09 ==================== -->
+<h2 class="sec" id="sec-09"><span class="num">09</span>Creative Asset Manifest (Dubai Healthcare Paths)</h2>
+
+<table>
+  <tr><th>Asset Group</th><th>Status</th><th>Exact Path under <code>/dubai/healthcare/...</code></th></tr>
+  <tr><td><strong>White Vector Lockup (Dark Surfaces)</strong></td><td>Ready</td><td><code>/dubai/healthcare/logos/wais-27-healthcare_footer.svg</code> (<code>viewBox="0 0 967.36 426.73"</code> — used in Header, Hero, Footer)</td></tr>
+  <tr><td><strong>Dark Vector Lockup (Parchment Stub)</strong></td><td>Ready</td><td><code>/dubai/healthcare/logos/wais-27-healthcare_header.svg</code> (<code>viewBox="0 0 967.36 426.73"</code> — used in S9 Parchment Business Pass)</td></tr>
+  <tr><td><strong>Organiser &amp; Series Logos</strong></td><td>Ready</td><td><code>/dubai/healthcare/logos/Trescon-org.svg</code> · <code>/dubai/healthcare/logos/Wais-series-W.svg</code></td></tr>
+  <tr><td><strong>Hero Background Video</strong></td><td>Ready (+ Poster Needed)</td><td><code>/dubai/healthcare/videos/wais-dubai-hero-banner.mp4</code> (add preloaded <code>1920×1080</code> JPG poster for instant LCP)</td></tr>
+  <tr><td><strong>Clinical Benchmark Graphics</strong></td><td>Ready</td><td><code>/dubai/healthcare/images/benchmarks/benchmark-01-healthcare.jpg</code>, <code>benchmark-02-healthcare.jpg</code>, <code>benchmark-03-healthcare.jpg</code></td></tr>
+  <tr><td><strong>Speakers Backdrop Video</strong></td><td>Optional Upgrade</td><td>Add <code>speakers-ai-processor-bg.mp4</code> + poster JPG (or render royal navy radial + dotted grid CSS backdrop)</td></tr>
+  <tr><td><strong>8 Faculty Portraits</strong></td><td>Ready</td><td><code>/dubai/healthcare/images/speakers/dubai/*.png</code> (Dr Eesa Bastaki, Dr Omar Hatamleh, Dr Ramadan AlBlooshi, Dr Salim Al-Shuaili, Salwa Al Blushi, Dr Fatmah Baothman, Ali Abdulla, Fatmah Alabdouli)</td></tr>
+  <tr><td><strong>4 Agenda Pillar Photos</strong></td><td>Ready</td><td><code>/dubai/healthcare/images/agenda/keynotes.webp</code>, <code>panel-discussion.webp</code>, <code>driving-malaysia-stage.webp</code>, <code>Fireside.webp</code></td></tr>
+  <tr><td><strong>2 Commercial Partnership Photos</strong></td><td>Ready</td><td><code>/dubai/healthcare/images/environment/keynotes.jpg</code> · <code>boardroom-discussions.jpg</code></td></tr>
+  <tr><td><strong>16 Sponsors + 16 Gov + 6 Assoc Logos</strong></td><td>Ready</td><td><code>/dubai/healthcare/images/sponsors/india-past/*.webp</code> · <code>governments/*.webp</code> · <code>association/*.webp</code></td></tr>
+</table>
+
+<!-- ==================== 10 ==================== -->
+<h2 class="sec" id="sec-10"><span class="num">10</span>Mandatory Healthcare Content, Legal &amp; QA Rules</h2>
+
+<table>
+  <tr><th style="width:5%">#</th><th style="width:36%">Non-Negotiable Rule</th><th>Compliance &amp; Design Rationale</th></tr>
+  <tr><td><strong>1</strong></td><td><strong>1-Day Executive Decision Forum</strong> (25 March 2027)</td><td>Never state "2 Days" (Mumbai is 2 days; Dubai Healthcare is strictly 1 day, Day 2 of the March Dubai Cluster paired with BFSI on 24 March 2027).</td></tr>
+  <tr><td><strong>2</strong></td><td><strong>4 Core Sector Content Pillars</strong></td><td>Dubai Healthcare has 4 operational mandates (not 5 like Mumbai). S5 carousel &amp; progress bar use 4 segments.</td></tr>
+  <tr><td><strong>3</strong></td><td><strong>Business Pass Only · 80%+ Buy-Side Ratio</strong></td><td>Never write "complimentary pass" or unqualified "by invitation only". All attendees register via Business Pass with capped vendor quotas.</td></tr>
+  <tr><td><strong>4</strong></td><td><strong>Exact Commercial Specs &amp; Zero Public Pricing</strong></td><td>State strictly <code>20-minute</code> plenary keynotes, <code>75-minute</code> workshop clinics, <code>6 / 9 / 12 sqm</code> concourse booths, and <code>15-buyer</code> CXO boardrooms. Never publish pricing.</td></tr>
+  <tr><td><strong>5</strong></td><td><strong>Strict CTA Policy</strong></td><td>Only <code>Book Tickets</code> and <code>Enquire for Sponsorship</code> (both identical gold style in Header); <code>Apply to Speak</code> only in Speakers section; zero General Enquiry CTAs; no Exhibition link.</td></tr>
+  <tr><td><strong>6</strong></td><td><strong>UAE Federal Law No. 2 of 2019 &amp; UAE PDPL</strong></td><td>Health data stays stored and processed domestically (Nabidh, Malaffi, Riayati). Delegate contact data is shared only with explicit unbundled UAE PDPL consent.</td></tr>
+  <tr><td><strong>7</strong></td><td><strong>No Implied Regulatory Patronage</strong></td><td>Never imply official endorsement or patronage from MOHAP, DHA, or DoH without signed agreements.</td></tr>
+  <tr><td><strong>8</strong></td><td><strong>UK English &amp; Organiser Attribution</strong></td><td>Use UK spelling throughout (<code>programme</code>, <code>personalised</code>, <code>organisation</code>, <code>maximise</code>, <code>analyse</code>, <code>standardised</code>, <code>optimisation</code>, <code>centre</code>) and always state <code>Organised by Trescon</code>.</td></tr>
+  <tr><td><strong>9</strong></td><td><strong>New Mumbai Contrast Guardrail</strong></td><td>Never place white text on <code>#F4C542</code> gold (always use <code>#030814</code> / <code>#0B1220</code> ink). On light sections, use <code>#D49B00</code> for highlighted headline spans. Zero gradient text anywhere.</td></tr>
+  <tr><td><strong>10</strong></td><td><strong>Accessibility &amp; Motion Hygiene</strong></td><td>Expose <code>aria-pressed</code> on video pause, <code>role="tablist"</code>/<code>aria-selected</code> on S2 &amp; S7 tabs, <code>aria-expanded</code> on S10 FAQs, pause marquees on hover, and honour <code>prefers-reduced-motion</code>.</td></tr>
+</table>
+
+<p style="margin-top:52px;padding-top:18px;border-top:1px solid var(--border-dark);color:var(--text-muted);font-family:var(--font-mono);font-size:11.5px">
+  World AI Show | Healthcare and Life Sciences | Dubai 2027 — Homepage Build Specification (New Mumbai Design Architecture · v2.0)<br>
+  Confidential · Internal engineering, design, and marketing specification. © 2026–2027 Trescon. All rights reserved.
+</p>
+
+</div>
+</body>
+</html>

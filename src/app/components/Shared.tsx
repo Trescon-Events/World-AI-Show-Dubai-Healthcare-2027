@@ -56,21 +56,21 @@ export function Counter({ end, suffix = "", duration = 1500 }: CounterProps) {
 }
 
 export function GradientText({ children }: { children: ReactNode }) {
-  return <span className="text-[#009EAD]">{children}</span>;
+  return <span className="text-[#33B1BD]">{children}</span>;
 }
 
 export function Logo() {
   return (
     <a
-      className="flex items-center w-[176px] h-[56px] hover:opacity-90 transition-opacity duration-200"
+      className="flex items-center w-[176px] max-sm:w-[136px] h-[48px] max-sm:h-[38px] hover:opacity-90 transition-opacity duration-200 shrink-0"
       href="/dubai/healthcare/"
-      aria-label="World AI Show | Healthcare and Life Sciences | Dubai 2027"
+      aria-label="World AI Show – Healthcare & Diagnostics | Dubai 2027"
     >
       <img
-        src="/dubai/healthcare/logos/wais-27-healthcare_header.svg"
-        alt="World AI Show | Healthcare and Life Sciences | Dubai 2027"
-        width={176}
-        height={78}
+        src="/dubai/healthcare/logos/wais-27-healthcare_footer.svg"
+        alt="World AI Show – Healthcare & Diagnostics | Dubai 2027"
+        width={212}
+        height={62}
         className="w-full h-full object-contain object-left"
       />
     </a>

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { ScrollToTop } from "./components/ScrollToTop";
@@ -13,22 +13,25 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["500", "600", "700"],
   display: "swap",
   variable: "--font-space-grotesk",
 });
 
+export const viewport: Viewport = {
+  themeColor: "#08121E",
+};
+
 export const metadata: Metadata = {
-  title: "World AI Show | Healthcare and Life Sciences | Dubai 2027",
+  title: "World AI Show – Healthcare & Diagnostics | Dubai · 2–3 June 2027",
   description:
-    "The premier buyer-led executive decision forum connecting clinical leadership, hospital operations, and life-sciences innovation through deployable, governed, and evidence-backed artificial intelligence. 25 March 2027 · Dubai, United Arab Emirates · 1-Day Executive Decision Forum. Organised by Trescon.",
+    "The two-day Dubai executive summit where healthcare AI gets approved, reimbursed and bought. 300+ hospital, lab, payer and regulator decision-makers. 2–3 June 2027. Event by Trescon.",
   icons: {
     icon: "/dubai/healthcare/favicon.png",
   },
   openGraph: {
-    title: "World AI Show | Healthcare and Life Sciences | Dubai 2027",
-    description:
-      "Deployable, governed, and evidence-backed AI for clinical care and health operations. From use case to operating outcome. 25 March 2027 · Dubai, United Arab Emirates · Day 2 · March Dubai Cluster. Organised by Trescon.",
+    title: "World AI Show – Healthcare & Diagnostics · Dubai · 2–3 June 2027",
+    description: "Where healthcare AI gets approved, reimbursed and bought.",
     type: "website",
   },
 };
@@ -40,7 +43,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${plusJakartaSans.variable} ${spaceGrotesk.variable} h-full antialiased`}>
-      <body suppressHydrationWarning className="min-h-full flex flex-col font-sans bg-[#08121E] text-[#F7F9FC]">
+      <body suppressHydrationWarning className="min-h-full flex flex-col font-sans bg-[#08121E] text-[#F7F9FC] selection:bg-[#0069B8] selection:text-white">
         <AOSInit />
         {children}
         <ScrollToTop />

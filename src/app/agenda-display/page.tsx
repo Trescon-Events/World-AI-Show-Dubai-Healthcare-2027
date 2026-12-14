@@ -263,7 +263,7 @@ export default function AgendaDisplayPage() {
               <button
                 key={day.key}
                 onClick={() => setActiveDayKey(day.key)}
-                className={`px-5 py-2 rounded-full font-bold transition-all ${
+                className={`px-5 py-2 rounded-[4px] font-bold transition-all ${
                   activeDayKey === day.key
                     ? "bg-[#00a8e8] text-white shadow-lg"
                     : "bg-white/10 hover:bg-white/20"
@@ -276,18 +276,18 @@ export default function AgendaDisplayPage() {
 
           <div className="h-8 w-px bg-white/20 mx-2"></div>
 
-          <button onClick={handleDownload8K} className="flex items-center gap-2 px-6 py-2.5 rounded-full font-bold bg-[#1cd466] hover:bg-[#15b253] text-[#071324] transition-all">
+          <button onClick={handleDownload8K} className="flex items-center gap-2 px-6 py-2.5 rounded-[4px] font-bold bg-[#1cd466] hover:bg-[#15b253] text-[#071324] transition-all">
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
             Download 8K
           </button>
-          <button onClick={handleDownload16K} className="flex items-center gap-2 px-6 py-2.5 rounded-full font-bold bg-[#d4a01c] hover:bg-[#b28415] text-[#071324] transition-all">
+          <button onClick={handleDownload16K} className="flex items-center gap-2 px-6 py-2.5 rounded-[4px] font-bold bg-[#d4a01c] hover:bg-[#b28415] text-[#071324] transition-all">
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
             Download 16K
           </button>
           
           <button 
             onClick={() => document.documentElement.requestFullscreen()} 
-            className="flex items-center gap-2 px-6 py-2.5 rounded-full font-bold bg-white/10 hover:bg-white/20 transition-all ml-4"
+            className="flex items-center gap-2 px-6 py-2.5 rounded-[4px] font-bold bg-white/10 hover:bg-white/20 transition-all ml-4"
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" /></svg>
             TV Fullscreen

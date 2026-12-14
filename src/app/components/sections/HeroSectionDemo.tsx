@@ -200,12 +200,12 @@ export function HeroSectionDemo() {
       {/* Hero Content */}
       <div className="container relative z-10 mx-auto px-6 page-hero-top max-sm:px-4 flex flex-col items-center">
         {/* Glow Status Pill */}
-        <p className="inline-flex items-center h-8 px-3.5 mb-[25px] border border-[#009EAD]/60 rounded-full text-white/85 text-[14px] uppercase tracking-[1px] font-medium shadow-[0_0_12px_rgba(0,158,173,0.18)] bg-[#08121E]/60">
+        <p className="inline-flex items-center h-8 px-3.5 mb-[25px] border border-[#009EAD]/60 rounded-[4px] text-white/85 text-[14px] uppercase tracking-[0.12em] font-medium shadow-[0_0_12px_rgba(0,158,173,0.18)] bg-[#08121E]/60">
           48th Global Edition
         </p>
 
         {/* Hero Title */}
-        <h1 className="max-w-[1030px] mx-auto text-white font-[850] leading-[1.04] tracking-[-2px] text-[clamp(42px,7.2vw,94px)] text-center mb-8">
+        <h1 className="max-w-[1030px] mx-auto text-white font-bold leading-[1.04] tracking-[-2px] text-[clamp(42px,7.2vw,94px)] text-center mb-8">
           Where Malaysia&apos;s <GradientText>AI Decisions</GradientText> Get Made.
         </h1>
 
@@ -216,20 +216,20 @@ export function HeroSectionDemo() {
           
           {/* Column 1: Dates */}
           <div className="pr-6 border-r border-white/27 text-center max-[980px]:border-r-0 max-[980px]:pr-0 max-sm:w-full max-sm:pb-3 max-sm:border-b max-sm:border-white/20">
-            <strong className="block text-[36px] font-[850] text-white leading-none max-sm:text-[28px]">
+            <strong className="block text-[36px] font-bold text-white leading-none max-sm:text-[28px]">
               12-<GradientText>13</GradientText>
             </strong>
-            <span className="block mt-2 text-[15px] font-bold text-white/80 uppercase tracking-[1.5px] max-sm:text-[13px] max-sm:mt-1.5">
+            <span className="block mt-2 text-[15px] font-bold text-white/80 uppercase tracking-[0.12em] max-sm:text-[13px] max-sm:mt-1.5">
               OCT 2027
             </span>
           </div>
 
           {/* Column 2: Venue */}
           <div className="text-left max-[980px]:text-center max-sm:w-full">
-            <strong className="block text-[36px] font-[850] text-white leading-none max-sm:text-[28px]">
+            <strong className="block text-[36px] font-bold text-white leading-none max-sm:text-[28px]">
               Kuala <GradientText>Lumpur</GradientText>
             </strong>
-            <span className="block mt-2 text-[15px] font-bold text-white/80 uppercase tracking-[1.5px] max-sm:text-[13px] max-sm:mt-1.5">
+            <span className="block mt-2 text-[15px] font-bold text-white/80 uppercase tracking-[0.12em] max-sm:text-[13px] max-sm:mt-1.5">
               MALAYSIA
             </span>
           </div>

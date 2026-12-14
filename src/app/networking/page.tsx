@@ -1,311 +1,127 @@
 import type { Metadata } from "next";
 import { Header } from "../components/sections/Header";
 import { FooterSection } from "../components/sections/FooterSection";
-import { GradientText } from "../components/Shared";
+import { StandardClosingBand } from "../components/sections/CTASection";
+import { FocusSectors } from "./FocusSectors";
+import { PageHero, HeroButtons, Section, CardGrid } from "./NetworkingShared";
 
 export const metadata: Metadata = {
-  title: "Networking Suite & Attendee App | World AI Show | Healthcare and Life Sciences | Dubai 2027",
-  description: "Explore the Networking Suite for World AI Show | Healthcare and Life Sciences | Dubai 2027: Algorithmic pre-scheduled 1-on-1 meetings, personalised 1-day agenda builder, clinic selection, digital business card exchange, and executive photo gallery.",
+  title: "Networking | World AI Show – Healthcare & Diagnostics | Dubai 2027",
+  description:
+    "Hosted introductions at the stands, eight closed-door roundtables, VIP breakfasts and live demos. Meet named hospital, lab and payer buyers in Dubai on 2–3 June 2027.",
 };
 
-const subNav = ["Overview", "Attendee APP", "AI Matchmaking", "Photo Gallery"];
+const subNav = ["Overview", "Attendee App", "AI Matchmaking", "Photo Gallery"];
+
+const stats = [
+  ["300+", "Decision-makers across two days"],
+  ["75–80%", "Targeted buyers"],
+  ["8", "Closed-door roundtables, 15–25 buyers each"],
+  ["6–10", "Hosted introductions per eligible sponsor"],
+];
+
+const formats = [
+  { title: "Hosted introductions", desc: "There are no pre-scheduled meeting slots. Sponsors see the pre-qualified registration list in advance and choose who they want to meet; our team then introduces those named buyers in person at the sponsor's stand during the networking blocks and over lunch." },
+  { title: "Closed-door roundtables", desc: "Four parallel roundtables each afternoon, 16:15 – 17:15, with 15–25 buyers each. Eight across the two days." },
+  { title: "Closed-door VIP breakfasts", desc: "Day 1: a VIP breakfast for regulators and diagnostics leaders. Day 2: an operations breakfast for hospital, nursing and payer leaders. Both by invitation." },
+  { title: "Live demos at the stands", desc: "Coffee, live demos and hosted introductions run together in the 11:05 – 11:45 networking block each day." },
+  { title: "Networking lunch", desc: "Open seating for everyone, 13:30 – 14:30, with hosted introductions continuing." },
+];
+
+const days = [
+  { title: "Day 1 · Diagnostics", desc: "Diagnostics: approval, imaging, pathology and precision medicine. Meet chiefs of radiology and pathology, lab directors, genomics heads, regulators and payers." },
+  { title: "Day 2 · Care delivery", desc: "Care delivery and clinical operations. Meet COOs, CMOs, CFOs, CNOs, CMIOs, digital health leads, payers and procurement." },
+];
+
+const roles = [
+  "Hospital group CEO, COO and CFO",
+  "Chief Medical Officer",
+  "Chief Nursing Officer",
+  "Chief of Radiology",
+  "Chief of Pathology and Lab Director",
+  "Head of Genomics and Precision Medicine",
+  "CIO, CMIO and Chief AI or Data Officer",
+  "Head of Procurement and Biomedical Engineering",
+  "Payer CMO and Head of Claims",
+  "Regulator and Medical Device & IVD Registration Lead",
+  "Investor and Corporate Development Head",
+];
+const tools = [
+  { title: "Attendee App", desc: "Your agenda, connections and introductions in one app.", href: "/dubai/healthcare/networking/attendee-app/" },
+  { title: "AI Matchmaking", desc: "Suggested connections based on your role, day and pillar.", href: "/dubai/healthcare/networking/ai-matchmaking/" },
+  { title: "Photo Gallery", desc: "Find your photos with AI face recognition.", href: "/dubai/healthcare/networking/photo-gallery/" },
+];
 
 export default function NetworkingPage() {
-  const waysToConnect = [
-    {
-      title: "Attendee App",
-      desc: "Personalised 1-day agenda builder, clinic selection, and digital business card exchange — all from a single AI-powered executive app.",
-      href: "/dubai/healthcare/networking/attendee-app",
-      action: "Explore",
-      badgeBg: "bg-[#009EAD]",
-      actionColor: "text-[#009EAD]",
-      borderColor: "border-[#0069B8]/45",
-      hoverBorder: "hover:border-[#009EAD]",
-      hoverTitle: "group-hover:text-[#009EAD]"
-    },
-    {
-      title: "AI Matchmaking",
-      desc: "Algorithmic pre-scheduled 1-on-1 meetings connecting buy-side hospital and clinical leaders with vetted HealthTech infrastructure providers.",
-      href: "/dubai/healthcare/networking/ai-matchmaking",
-      action: "Explore",
-      badgeBg: "bg-[#F15928]",
-      actionColor: "text-[#F15928]",
-      borderColor: "border-[#0069B8]/45",
-      hoverBorder: "hover:border-[#F15928]",
-      hoverTitle: "group-hover:text-[#F15928]"
-    },
-    {
-      title: "AI Photo Gallery",
-      desc: "High-resolution executive photography from the global series, indexed instantly using AI face recognition.",
-      href: "/dubai/healthcare/networking/photo-gallery",
-      action: "Explore",
-      badgeBg: "bg-[#0069B8]",
-      actionColor: "text-[#009EAD]",
-      borderColor: "border-[#0069B8]/45",
-      hoverBorder: "hover:border-[#0069B8]",
-      hoverTitle: "group-hover:text-[#009EAD]"
-    }
-  ];
-
-  const roles = [
-    "Hospital Group CEO & Chief Operating Officer (COO)",
-    "Chief Medical Officer (CMO) & Chief Nursing Informatics Officer (CNIO)",
-    "Chief Information Officer (CIO) & Chief Digital Officer (CDO)",
-    "Head of Clinical Informatics & EHR/HIS Architecture",
-    "Director of Radiology, Pathology & Diagnostic Imaging",
-    "Head of Revenue Cycle Management (RCM) & Claims",
-    "Health Authority Regulator & Public Health Policy Maker",
-    "Precision Medicine, Genomics & Biopharma R&D Director"
-  ];
-
-  const industries = [
-    "Public & Private Hospital Networks",
-    "Academic Medical Centres & Tertiary Hospitals",
-    "Clinical Informatics & EHR/HIS Governance",
-    "Precision Medicine & National Genome Programmes",
-    "Biopharma, Clinical Trials & Life Sciences",
-    "Health Authorities & Regulatory Bodies",
-    "Health Insurance Payers & TPAs",
-    "Diagnostic Imaging, Radiology & Pathology Centres",
-    "Specialty Clinics & Ambulatory Care Networks",
-    "Revenue Cycle Management & Claims Coding",
-    "Sovereign Cloud & Health Data Exchanges (HIE)",
-    "Global HealthTech & Medical Device Innovators"
-  ];
-
-  const industryBorders = [
-    "border-[#F15928]/45",
-    "border-[#0069B8]/52",
-    "border-[#009EAD]/45",
-    "border-[#0069B8]/52",
-    "border-[#F15928]/45",
-    "border-[#009EAD]/45",
-    "border-[#0069B8]/52",
-    "border-[#F15928]/45",
-    "border-[#009EAD]/45",
-    "border-[#0069B8]/52",
-    "border-[#009EAD]/45",
-    "border-[#F15928]/45"
-  ];
-
   return (
     <main className="page-networking relative min-h-screen bg-[#08121E] text-white font-display overflow-x-clip">
       <Header activeItem="Networking" subNavItems={subNav} activeSubNavItem="Overview" />
 
-      {/* ── Section 1: Hero ── */}
-      <section
-        className="relative page-hero-subnav-top pb-[88px] overflow-hidden bg-cover bg-[position:center_top] flex items-center min-h-[580px] max-sm:pb-[64px] max-sm:min-h-[480px]"
-        style={{
-          backgroundImage: `linear-gradient(90deg, rgba(8, 18, 30, 0.96) 0%, rgba(8, 18, 30, 0.80) 45%, rgba(8, 18, 30, 0.25) 100%), url('/dubai/healthcare/images/networking/networking-hero-bg.webp')`
-        }}
+      <PageHero
+        eyebrow="Networking"
+        title={
+          <>
+            Where named buyers meet <span className="text-[#33B1BD]">the right solutions.</span>
+          </>
+        }
+        standfirst="Every day is built for meetings: hosted introductions at the stands, closed-door roundtables, a VIP breakfast each morning and live demos in every networking block."
+        image="/dubai/healthcare/images/networking/networking-hero-bg.webp"
       >
-        <div className="w-[min(1172px,calc(100%-48px))] max-sm:w-[min(100%-32px,1172px)] mx-auto relative z-10">
-          <div className="w-full">
-            <span className="inline-flex items-center mb-5 px-3.5 py-1.5 border border-[#009EAD]/40 rounded-full text-[#009EAD] font-mono text-[12px] uppercase tracking-[2px] bg-[#0D1B2E]">
-              Networking Suite &amp; Concierge · Dubai 2027
+        <HeroButtons />
+      </PageHero>
+
+      <section className="relative py-10 sm:py-12 lg:py-14 bg-[#002A4A]/50 border-y border-[#0069B8]/30">
+        <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10 grid grid-cols-4 gap-6 max-[980px]:grid-cols-2">
+          {stats.map(([v, l]) => (
+            <div key={l}>
+              <div className="font-bold text-[#33B1BD] text-[clamp(34px,4vw,48px)] leading-none">{v}</div>
+              <div className="mt-2 text-[#CCE1F1] text-[15px]">{l}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <Section id="formats" title={<>Networking <span className="text-[#33B1BD]">formats.</span></>}>
+        <CardGrid items={formats} />
+      </Section>
+
+      <Section id="two-days" title={<>Two days, <span className="text-[#33B1BD]">two networks.</span></>}>
+        <CardGrid items={days} cols={2} />
+      </Section>
+
+      <Section id="buying-unit" title={<>The buying <span className="text-[#33B1BD]">unit.</span></>}>
+        <div className="flex flex-wrap gap-3">
+          {roles.map((r) => (
+            <span key={r} className="px-5 py-2.5 rounded-[4px] border border-[#0069B8]/40 bg-[#002A4A]/50 text-[#F7F9FC] text-[15px] font-semibold">
+              {r}
             </span>
-            <h1 className="m-0 text-white font-[850] leading-[1.03] tracking-[-0.01em] text-[clamp(42px,5.6vw,70px)]">
-              Every <br />
-              Conversation. <br />
-              <GradientText>By Design.</GradientText>
-            </h1>
-            <p className="m-0 mt-6 text-[#F7F9FC]/84 text-[18px] leading-relaxed max-sm:text-[15px]">
-              Designed for senior healthcare and life sciences leaders, the forum enables high-impact peer exchange through pre-scheduled meetings, private boardroom discussions, and collaborative sessions focused on procurement and clinical priorities.
-            </p>
-
-            {/* Quick links buttons */}
-            <div className="flex flex-wrap items-center gap-4 mt-9 max-sm:flex-col max-sm:items-stretch">
-              <a
-                href="/dubai/healthcare/attend/delegate"
-                className="bb-btn-primary text-center"
-              >
-                Book Tickets <span className="bb-btn-arrow">➔</span>
-              </a>
-              <a
-                href="/dubai/healthcare/sponsorship-enquiry"
-                className="bb-btn-outline-dark text-center"
-              >
-                Enquire for Sponsorship <span className="bb-btn-arrow">➔</span>
-              </a>
-            </div>
-          </div>
+          ))}
         </div>
-      </section>
+      </Section>
 
-      {/* Stats Row */}
-      <section className="relative py-12 border-y border-[#0069B8]/30 bg-[#0D1B2E]">
-        <div className="w-[min(1172px,calc(100%-48px))] max-sm:w-[min(100%-32px,1172px)] mx-auto">
-          <div className="grid grid-cols-3 gap-8 max-md:grid-cols-2 max-sm:grid-cols-1 text-center divide-x divide-[#0069B8]/25 max-sm:divide-x-0 max-sm:divide-y">
-            <div className="flex flex-col max-sm:py-3">
-              <span className="text-[40px] font-[900] text-[#F15928] tracking-tight">
-                300+
-              </span>
-              <span className="text-[12.5px] text-[#F7F9FC]/70 uppercase tracking-widest font-mono font-bold mt-1.5">Pre-Qualified Healthcare CXOs</span>
-            </div>
-            <div className="flex flex-col max-sm:py-3">
-              <span className="text-[40px] font-[900] text-[#009EAD] tracking-tight">
-                80%+
-              </span>
-              <span className="text-[12.5px] text-[#F7F9FC]/70 uppercase tracking-widest font-mono font-bold mt-1.5">Buy-Side Institutional Ratio</span>
-            </div>
-            <div className="flex flex-col max-sm:py-3">
-              <span className="text-[40px] font-[900] text-[#F15928] tracking-tight">15 CXOs</span>
-              <span className="text-[12.5px] text-[#F7F9FC]/70 uppercase tracking-widest font-mono font-bold mt-1.5">Per Closed-Door Boardroom</span>
-            </div>
-          </div>
-        </div>
-      </section>
+      <Section id="segments" title={<>Segments <span className="text-[#33B1BD]">represented.</span></>}>
+        <FocusSectors />
+      </Section>
 
-      {/* ── Section 2: Ways to Connect ── */}
-      <section className="relative py-24 bg-[#08121E]">
-        <div className="w-[min(1172px,calc(100%-48px))] max-sm:w-[min(100%-32px,1172px)] mx-auto">
-
-          {/* Header */}
-          <div className="text-center mb-16 w-full mx-auto">
-            <span className="px-3.5 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-[2px] bg-[#0D1B2E] text-[#009EAD] border border-[#009EAD]/40 mb-5 inline-block">
-              Section 12 · Networking Suite &amp; Attendee App
-            </span>
-            <h2 className="font-[850] text-white leading-tight tracking-[-0.01em] text-[clamp(32px,4vw,44px)] m-0">
-              Engineered for the <GradientText>Regulated Healthcare Buying Unit</GradientText>
-            </h2>
-            <p className="m-0 mt-5 text-[#F7F9FC]/80 text-[16px] leading-relaxed max-sm:text-[14px]">
-              Healthcare AI procurement requires alignment across Hospital CEOs, CMOs, CIOs, CNIOs, Heads of Clinical Informatics, and CISOs. Our networking suite connects all 5 governed institutional constituencies during the 1-Day Executive Decision Forum.
-            </p>
-          </div>
-
-          {/* 3 Cards Grid */}
-          <div className="grid grid-cols-3 gap-6 max-lg:grid-cols-2 max-sm:grid-cols-1">
-            {waysToConnect.map((way) => (
-              <a
-                key={way.title}
-                href={way.href}
-                className={`group relative overflow-hidden p-8 border ${way.borderColor} ${way.hoverBorder} rounded-[24px] bg-[#0D1B2E] shadow-[0_14px_34px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between no-underline cursor-pointer`}
-              >
-                <div>
-                  <div className="flex justify-between items-center mb-6">
-                    <span className={`w-12 h-12 rounded-2xl flex items-center justify-center ${way.badgeBg}`}>
-                      <img
-                        src="/dubai/healthcare/images/networking/Icon.webp"
-                        alt="Icon"
-                        className="w-[18px] h-[18px] object-contain brightness-0 invert select-none"
-                      />
-                    </span>
-                  </div>
-
-                  <h3 className={`m-0 text-white font-extrabold text-[19px] tracking-tight ${way.hoverTitle} transition-colors`}>
-                    {way.title}
-                  </h3>
-                  <p className="m-0 mt-3 text-[#F7F9FC]/75 text-[14px] leading-relaxed">
-                    {way.desc}
-                  </p>
-                </div>
-
-                <div className="mt-8 border-t border-[#0069B8]/25 pt-4">
-                  <span className={`inline-flex items-center gap-1.5 text-[14px] font-bold transition-all ${way.actionColor}`}>
-                    {way.action} <span className="inline-block transition-transform duration-200 group-hover:translate-x-1">➔</span>
-                  </span>
-                </div>
-              </a>
-            ))}
-          </div>
-
-        </div>
-      </section>
-
-      {/* ── Section 3: 300 Qualified CXOs. One Room. ── */}
-      <section className="relative py-24 bg-[#08121E] border-t border-[#0069B8]/25">
-        <div className="w-[min(1172px,calc(100%-48px))] max-sm:w-[min(100%-32px,1172px)] mx-auto">
-
-          <div className="grid grid-cols-[1.1fr_0.9fr] gap-12 max-[980px]:grid-cols-1 max-[980px]:gap-12">
-
-            {/* Left Column: Heading and Roles List */}
-            <div className="flex flex-col">
-              <h2 className="font-[850] text-white leading-[1.1] tracking-[-0.01em] text-[clamp(36px,4.5vw,52px)] m-0 mb-8">
-                300+ Pre-Qualified Leaders.<br />
-                <GradientText>The Healthcare Buying Unit.</GradientText>
-              </h2>
-
-              {/* Roles List */}
-              <div className="flex flex-col gap-3">
-                {roles.map((role) => (
-                  <div
-                    key={role}
-                    className="px-6 py-4 text-[14.5px] font-bold text-[#F7F9FC]/88 border border-[#0069B8]/40 rounded-[14px] bg-[#0D1B2E] hover:border-[#009EAD] hover:text-white transition-all duration-200"
-                  >
-                    {role}
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Right Column: Industries represented & Starts Before Day One panel */}
-            <div className="flex flex-col gap-8">
-
-              <div>
-                <h3 className="m-0 mb-5 text-white font-extrabold text-[18px] tracking-tight">
-                  Healthcare Sub-Sectors &amp; Constituencies Represented
-                </h3>
-                <div className="flex flex-wrap gap-2.5">
-                  {industries.map((ind, i) => {
-                    const borderColor = industryBorders[i % industryBorders.length];
-                    return (
-                      <span
-                        key={ind}
-                        className={`px-5 py-2.5 rounded-full text-[13.5px] font-bold border ${borderColor} bg-[#0D1B2E] text-white hover:border-[#009EAD] transition-all duration-200`}
-                      >
-                        {ind}
-                      </span>
-                    );
-                  })}
-                </div>
-              </div>
-
-              {/* Starts Before Day One Panel */}
-              <div className="p-8 border border-[#0069B8]/52 rounded-[24px] bg-[#0D1B2E] shadow-[0_18px_46px_rgba(0,0,0,0.35)] relative overflow-hidden group hover:border-[#009EAD] transition-all duration-300">
-                <h3 className="m-0 text-white font-[850] text-[19px] tracking-tight mb-3">
-                  Your Network Starts <span className="text-[#009EAD]">Before Forum Day</span>
-                </h3>
-                <p className="m-0 text-[#F7F9FC]/80 text-[14px] leading-relaxed">
-                  Qualified delegates and commercial partners receive early access to the attendee app ahead of 25 March 2027 — build your personalised 1-day agenda, select your parallel breakout clinic, and pre-schedule 1-on-1 meetings.
-                </p>
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-      </section>
-
-      {/* ── Section 4: Closing CTA ── */}
-      <section className="relative py-24 bg-[#08121E] border-t border-[#0069B8]/25">
-        <div className="w-[min(820px,calc(100%-48px))] max-sm:w-[min(100%-32px,820px)] mx-auto relative overflow-hidden p-12 border border-[#0069B8]/52 rounded-[28px] bg-[#0D1B2E] text-center shadow-[0_24px_62px_rgba(0,0,0,0.45)] max-sm:p-8">
-          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#0069B8] via-[#009EAD] to-[#F15928]"></div>
-
-          <h2 className="font-[850] text-white leading-tight tracking-[-0.01em] text-[clamp(28px,3.5vw,38px)] m-0">
-            Be in the room where <GradientText>regulated clinical AI gets decided.</GradientText>
-          </h2>
-          <p className="m-0 mt-4 text-[#F7F9FC]/80 text-[15px] leading-relaxed w-full mx-auto">
-            Apply for a Business Pass or enquire about commercial sponsorship for World AI Show | Healthcare and Life Sciences | Dubai 2027 (25 March 2027 · Dubai, UAE · 1-Day Executive Decision Forum).
-          </p>
-
-          <div className="mt-8 flex justify-center gap-4 flex-wrap">
-            <a
-              href="/dubai/healthcare/attend/delegate"
-              className="bb-btn-primary"
-            >
-              Book Tickets <span className="bb-btn-arrow">➔</span>
+      <Section id="tools" title={<>Networking <span className="text-[#33B1BD]">tools.</span></>}>
+        <div className="grid grid-cols-3 gap-5 max-[980px]:grid-cols-1">
+          {tools.map((t) => (
+            <a key={t.title} href={t.href} className="group block rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 p-7 hover:border-[#009EAD] transition-colors">
+              <h3 className="m-0 mb-3 text-white font-bold text-[22px] group-hover:text-[#33B1BD]">{t.title}</h3>
+              <p className="m-0 text-[#CCE1F1] text-[15px] leading-relaxed">{t.desc}</p>
+              <span className="inline-block mt-5 text-[#33B1BD] font-mono text-[13px] font-bold">Explore →</span>
             </a>
-            <a
-              href="/dubai/healthcare/sponsorship-enquiry"
-              className="bb-btn-outline-dark"
-            >
-              Enquire for Sponsorship <span className="bb-btn-arrow">➔</span>
-            </a>
-          </div>
+          ))}
         </div>
-      </section>
+      </Section>
 
+      <Section id="before-the-day" title={<>Your network starts <span className="text-[#33B1BD]">before 2 June.</span></>}>
+        <p className="m-0 max-w-[760px] text-[#CCE1F1] text-[18px] leading-relaxed">
+          Approved delegates and sponsors get early access to the attendee app to plan their day, see who is attending and flag the people they want to be introduced to.
+        </p>
+      </Section>
+
+      <StandardClosingBand />
       <FooterSection />
     </main>
   );

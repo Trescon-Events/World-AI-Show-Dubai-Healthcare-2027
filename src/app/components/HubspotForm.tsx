@@ -171,7 +171,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
 
   if (isSubmitted) {
     return (
-      <div className="flex flex-col items-center justify-center text-center p-8 border border-[#009EAD]/35 rounded-[20px] bg-[#0D1B2E] min-h-[350px] transition-all duration-300">
+      <div className="flex flex-col items-center justify-center text-center p-8 border border-[#009EAD]/35 rounded-[10px] bg-[#002A4A]/50 min-h-[350px] transition-all duration-300">
         <span className="text-[52px] mb-4">✅</span>
         <h3 className="m-0 text-white font-extrabold text-[22px] mb-2 uppercase tracking-wide">
           Enquiry Received
@@ -196,7 +196,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
         <form onSubmit={handleFallbackSubmit} className="flex flex-col gap-5 w-full">
           <div className="grid grid-cols-2 gap-4 max-sm:grid-cols-1">
             <div className="flex flex-col gap-2">
-              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[1px] font-mono">Full Name *</label>
+              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[0.12em] font-sans">Full Name *</label>
               <input
                 type="text"
                 required
@@ -207,7 +207,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
               />
             </div>
             <div className="flex flex-col gap-2">
-              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[1px] font-mono">Company Email *</label>
+              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[0.12em] font-sans">Company Email *</label>
               <input
                 type="email"
                 required
@@ -221,7 +221,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
 
           <div className="grid grid-cols-2 gap-4 max-sm:grid-cols-1">
             <div className="flex flex-col gap-2">
-              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[1px] font-mono">Phone Number</label>
+              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[0.12em] font-sans">Phone Number</label>
               <input
                 type="tel"
                 value={phone}
@@ -231,7 +231,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
               />
             </div>
             <div className="flex flex-col gap-2">
-              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[1px] font-mono">Job Title</label>
+              <label className="text-[12px] font-bold text-white/50 uppercase tracking-[0.12em] font-sans">Job Title</label>
               <input
                 type="text"
                 value={jobTitle}
@@ -243,7 +243,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
           </div>
 
           <div className="flex flex-col gap-2">
-            <label className="text-[12px] font-bold text-white/50 uppercase tracking-[1px] font-mono">Company Name</label>
+            <label className="text-[12px] font-bold text-white/50 uppercase tracking-[0.12em] font-sans">Company Name</label>
             <input
               type="text"
               value={company}
@@ -254,7 +254,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
           </div>
 
           <div className="flex flex-col gap-2">
-            <label className="text-[12px] font-bold text-white/50 uppercase tracking-[1px] font-mono">Message / Requirements</label>
+            <label className="text-[12px] font-bold text-white/50 uppercase tracking-[0.12em] font-sans">Message / Requirements</label>
             <textarea
               rows={4}
               value={message}
@@ -277,11 +277,11 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
 
   return (
     <div className={`w-full ${className}`} suppressHydrationWarning={true}>
-      <div id={containerId} className="hubspot-form-container w-full min-h-[600px] flex items-center justify-center bg-white/[0.01] rounded-[16px]" suppressHydrationWarning={true}>
+      <div id={containerId} className="hubspot-form-container w-full min-h-[600px] flex items-center justify-center bg-white/[0.01] rounded-[8px]" suppressHydrationWarning={true}>
         {/* Loading Spinner */}
         <div className="flex flex-col items-center gap-3" suppressHydrationWarning={true}>
           <div className="w-8 h-8 rounded-full border-2 border-[#0069B8]/25 border-t-[#F15928] animate-spin" suppressHydrationWarning={true} />
-          <span className="text-[12px] font-mono text-white/40 uppercase tracking-[2px]" suppressHydrationWarning={true}>Loading Form...</span>
+          <span className="text-[12px] font-sans text-white/40 uppercase tracking-[0.14em]" suppressHydrationWarning={true}>Loading Form...</span>
         </div>
       </div>
     </div>

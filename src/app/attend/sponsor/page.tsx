@@ -4,16 +4,17 @@ import { FooterSection } from "../../components/sections/FooterSection";
 import { AttendSponsorSection } from "../page";
 
 export const metadata: Metadata = {
-  title: "Commercial Packages & Booth Standards | Attend | World AI Show | Healthcare and Life Sciences | Dubai 2027",
-  description: "Explore commercial partnerships for Dubai 2027: 20-minute plenary keynotes, 75-minute workshop clinics, standardised 6 sqm, 9 sqm, and 12 sqm booths, and closed-door CXO boardrooms.",
+  title: "Sponsor & Exhibit | World AI Show – Healthcare & Diagnostics | Dubai 2027",
+  description:
+    "Meet named hospital, lab and payer buyers through six to ten hosted introductions, stage roles and turnkey stands from 4 sqm to 18 sqm that run both days. Dubai, 2–3 June 2027.",
 };
 
-const subNav = ["Overview", "Delegate", "Sponsor", "Media Partner", "Association Partner"];
+const subNav = ["Overview", "Delegate Pass", "Sponsor & Exhibit", "Media Partner", "Association & Ecosystem Partner"];
 
 export default function SponsorPage() {
   return (
     <main className="relative min-h-screen bg-[#08121E] text-white font-display overflow-x-clip">
-      <Header activeItem="Attend" subNavItems={subNav} activeSubNavItem="Sponsor" />
+      <Header activeItem="Attend" subNavItems={subNav} activeSubNavItem="Sponsor & Exhibit" />
       <AttendSponsorSection />
       <FooterSection />
     </main>
