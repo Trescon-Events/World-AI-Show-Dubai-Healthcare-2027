@@ -70,12 +70,12 @@ export default function NetworkingPage() {
         <HeroButtons />
       </PageHero>
 
-      <section className="relative py-10 sm:py-12 lg:py-14 bg-[#002A4A]/50 border-y border-[#0069B8]/30">
+      <section className="relative py-10 sm:py-12 lg:py-14 bg-[#E5F0F8] border-y border-[#CCE1F1]">
         <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10 grid grid-cols-4 gap-6 max-[980px]:grid-cols-2">
           {stats.map(([v, l]) => (
-            <div key={l}>
-              <div className="font-bold text-[#33B1BD] text-[clamp(34px,4vw,48px)] leading-none">{v}</div>
-              <div className="mt-2 text-[#CCE1F1] text-[15px]">{l}</div>
+            <div key={l} className="p-6 rounded-[8px] border border-[#CCE1F1] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.04)]">
+              <div className="font-bold text-[#0069B8] text-[clamp(34px,4vw,48px)] leading-none tabular-nums">{v}</div>
+              <div className="mt-2 text-[#334A63] text-[15px]">{l}</div>
             </div>
           ))}
         </div>
@@ -85,8 +85,8 @@ export default function NetworkingPage() {
         <CardGrid items={formats} />
       </Section>
 
-      <Section id="two-days" title={<>Two days, <span className="text-[#33B1BD]">two networks.</span></>}>
-        <CardGrid items={days} cols={2} />
+      <Section surface="light" id="two-days" title={<>Two days, <span className="text-[#0069B8]">two networks.</span></>}>
+        <CardGrid items={days} cols={2} light />
       </Section>
 
       <Section id="buying-unit" title={<>The buying <span className="text-[#33B1BD]">unit.</span></>}>
@@ -99,8 +99,8 @@ export default function NetworkingPage() {
         </div>
       </Section>
 
-      <Section id="segments" title={<>Segments <span className="text-[#33B1BD]">represented.</span></>}>
-        <FocusSectors />
+      <Section surface="white" id="segments" title={<>Segments <span className="text-[#0069B8]">represented.</span></>}>
+        <FocusSectors light />
       </Section>
 
       <Section id="tools" title={<>Networking <span className="text-[#33B1BD]">tools.</span></>}>
@@ -115,8 +115,8 @@ export default function NetworkingPage() {
         </div>
       </Section>
 
-      <Section id="before-the-day" title={<>Your network starts <span className="text-[#33B1BD]">before 2 June.</span></>}>
-        <p className="m-0 max-w-[760px] text-[#CCE1F1] text-[18px] leading-relaxed">
+      <Section surface="light" id="before-the-day" title={<>Your network starts <span className="text-[#0069B8]">before 2 June.</span></>}>
+        <p className="m-0 max-w-[760px] text-[#334A63] text-[18px] leading-relaxed">
           Approved delegates and sponsors get early access to the attendee app to plan their day, see who is attending and flag the people they want to be introduced to.
         </p>
       </Section>

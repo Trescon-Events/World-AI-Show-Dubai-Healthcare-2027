@@ -58,18 +58,23 @@ const statsData: { number?: number; text?: string; prefix?: string; suffix?: str
   { number: 48, prefix: "", suffix: "", label: "World AI Show editions" },
 ];
 
-export function AttendStats() {
+export function AttendStats({ theme = "light" }: { theme?: "dark" | "light" }) {
+  const isLight = theme === "light";
   return (
-    <div className="grid grid-cols-5 gap-4 mt-9 max-[980px]:grid-cols-2 max-sm:grid-cols-1">
+    <div className="grid grid-cols-5 gap-4 max-[980px]:grid-cols-2 max-sm:grid-cols-1">
       {statsData.map((stat) => (
         <article
-          className="min-h-[143px] p-6 text-center flex flex-col items-center justify-center border border-[#0069B8]/40 rounded-[8px] bg-[#002A4A]/50 shadow-[0_16px_40px_rgba(0,0,0,0.35)] group hover:-translate-y-1 hover:border-[#009EAD] transition-all duration-300"
+          className={
+            isLight
+              ? "min-h-[143px] p-6 text-center flex flex-col items-center justify-center border border-[#CCE1F1] rounded-[8px] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.05)] group hover:-translate-y-1 hover:border-[#0069B8] transition-all duration-300"
+              : "min-h-[143px] p-6 text-center flex flex-col items-center justify-center border border-[#0069B8]/40 rounded-[8px] bg-[#002A4A]/50 shadow-[0_16px_40px_rgba(0,0,0,0.35)] group hover:-translate-y-1 hover:border-[#009EAD] transition-all duration-300"
+          }
           key={stat.label}
         >
-          <strong className="block text-[#33B1BD] text-[34px] font-bold leading-none">
+          <strong className={`block text-[34px] font-bold leading-none tabular-nums ${isLight ? "text-[#0069B8]" : "text-[#33B1BD]"}`}>
             {stat.text ? stat.text : <Counter end={stat.number ?? 0} prefix={stat.prefix} suffix={stat.suffix} />}
           </strong>
-          <span className="block mt-[18px] text-[#CCE1F1] text-[15px] leading-snug">{stat.label}</span>
+          <span className={`block mt-[18px] text-[15px] leading-snug ${isLight ? "text-[#334A63]" : "text-[#CCE1F1]"}`}>{stat.label}</span>
         </article>
       ))}
     </div>

@@ -14,13 +14,17 @@ const segments = [
   "Government health bodies",
   "Investors and corporate development",
 ];
-export function FocusSectors() {
+export function FocusSectors({ light = false }: { light?: boolean }) {
   return (
     <div className="flex flex-wrap gap-3">
       {segments.map((s) => (
         <span
           key={s}
-          className="px-5 py-2.5 rounded-[4px] border border-[#009EAD]/45 bg-[#002A4A]/50 text-[#F7F9FC] text-[15px] font-semibold"
+          className={
+            light
+              ? "px-5 py-2.5 rounded-[4px] border border-[#CCE1F1] bg-[#F7F9FC] text-[#08121E] text-[15px] font-semibold"
+              : "px-5 py-2.5 rounded-[4px] border border-[#009EAD]/45 bg-[#002A4A]/50 text-[#F7F9FC] text-[15px] font-semibold"
+          }
         >
           {s}
         </span>

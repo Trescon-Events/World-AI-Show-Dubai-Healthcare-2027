@@ -51,11 +51,36 @@ export function HeroButtons() {
   );
 }
 
-export function Section({ id, title, children }: { id?: string; title: ReactNode; children: ReactNode }) {
+export type Surface = "dark" | "light" | "white" | "ice";
+
+export function Section({
+  id,
+  title,
+  children,
+  surface = "dark",
+}: {
+  id?: string;
+  title: ReactNode;
+  children: ReactNode;
+  surface?: Surface;
+}) {
+  const isLight = surface !== "dark";
+  const bgClass =
+    surface === "white"
+      ? "bg-white border-[#CCE1F1]"
+      : surface === "light"
+      ? "bg-[#F7F9FC] border-[#CCE1F1]"
+      : surface === "ice"
+      ? "bg-[#E5F0F8] border-[#CCE1F1]"
+      : "bg-[#08121E] border-[#0069B8]/35";
   return (
-    <section id={id} className="relative py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35">
+    <section id={id} className={`relative py-10 sm:py-12 lg:py-14 border-t ${bgClass}`}>
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
-        <h2 className="m-0 mb-10 text-white font-bold leading-tight tracking-[-0.01em] text-[clamp(30px,4vw,46px)]">
+        <h2
+          className={`m-0 mb-10 font-bold leading-tight tracking-[-0.02em] text-[clamp(30px,4vw,46px)] ${
+            isLight ? "text-[#08121E]" : "text-white"
+          }`}
+        >
           {title}
         </h2>
         {children}
@@ -64,16 +89,30 @@ export function Section({ id, title, children }: { id?: string; title: ReactNode
   );
 }
 
-export function Card({ title, desc }: { title: string; desc: string }) {
+export function Card({ title, desc, light = false }: { title: string; desc: string; light?: boolean }) {
   return (
-    <div className="rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 p-7">
-      <h3 className="m-0 mb-3 text-white font-bold text-[20px] leading-tight">{title}</h3>
-      <p className="m-0 text-[#CCE1F1] text-[15px] leading-relaxed">{desc}</p>
+    <div
+      className={
+        light
+          ? "rounded-[10px] border border-[#CCE1F1] bg-white p-7 shadow-[0_8px_24px_rgba(8,18,30,0.04)] hover:border-[#0069B8] hover:bg-[#F2F7FB] transition-colors"
+          : "rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 p-7 hover:border-[#009EAD] transition-colors"
+      }
+    >
+      <h3 className={`m-0 mb-3 font-bold text-[20px] leading-tight ${light ? "text-[#08121E]" : "text-white"}`}>{title}</h3>
+      <p className={`m-0 text-[15px] leading-relaxed ${light ? "text-[#334A63]" : "text-[#CCE1F1]"}`}>{desc}</p>
     </div>
   );
 }
 
-export function CardGrid({ items, cols = 3 }: { items: { title: string; desc: string }[]; cols?: 2 | 3 }) {
+export function CardGrid({
+  items,
+  cols = 3,
+  light = false,
+}: {
+  items: { title: string; desc: string }[];
+  cols?: 2 | 3;
+  light?: boolean;
+}) {
   return (
     <div
       className={`grid gap-5 max-sm:grid-cols-1 ${
@@ -81,20 +120,32 @@ export function CardGrid({ items, cols = 3 }: { items: { title: string; desc: st
       }`}
     >
       {items.map((i) => (
-        <Card key={i.title} title={i.title} desc={i.desc} />
+        <Card key={i.title} title={i.title} desc={i.desc} light={light} />
       ))}
     </div>
   );
 }
 
-export function BenefitList({ heading, items }: { heading: string; items: string[] }) {
+export function BenefitList({ heading, items, light = false }: { heading: string; items: string[]; light?: boolean }) {
   return (
-    <div className="rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 p-8">
-      <h3 className="m-0 mb-5 text-white font-bold text-[22px]">{heading}</h3>
+    <div
+      className={
+        light
+          ? "rounded-[10px] border border-[#CCE1F1] bg-white p-8 shadow-[0_8px_24px_rgba(8,18,30,0.04)]"
+          : "rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 p-8"
+      }
+    >
+      <h3 className={`m-0 mb-5 font-bold text-[22px] ${light ? "text-[#08121E]" : "text-white"}`}>{heading}</h3>
       <ul className="m-0 p-0 list-none flex flex-col gap-3">
         {items.map((b) => (
-          <li key={b} className="flex items-start gap-3 text-[#CCE1F1] text-[15px] leading-relaxed">
-            <span className="mt-[3px] grid place-items-center w-[18px] h-[18px] flex-none rounded-full bg-[#F15928]/20 text-[#F15928] text-[10px] font-extrabold">✓</span>
+          <li key={b} className={`flex items-start gap-3 text-[15px] leading-relaxed ${light ? "text-[#334A63]" : "text-[#CCE1F1]"}`}>
+            <span
+              className={`mt-[3px] grid place-items-center w-[18px] h-[18px] flex-none rounded-full text-[10px] font-extrabold ${
+                light ? "bg-[#E5F0F8] text-[#0069B8]" : "bg-[#F15928]/20 text-[#F15928]"
+              }`}
+            >
+              ✓
+            </span>
             {b}
           </li>
         ))}

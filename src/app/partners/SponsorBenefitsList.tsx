@@ -11,16 +11,16 @@ const benefits = [
 
 export function SponsorBenefitsList() {
   return (
-    <section className="relative py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35" id="benefits">
+    <section className="relative py-10 sm:py-12 lg:py-14 bg-white border-t border-[#CCE1F1]" id="benefits">
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
-        <h2 className="m-0 mb-10 text-white font-bold leading-tight tracking-[-0.01em] text-[clamp(30px,4vw,46px)]">
-          What partners <span className="text-[#33B1BD]">get.</span>
+        <h2 className="m-0 mb-10 text-[#08121E] font-bold leading-tight tracking-[-0.02em] text-[clamp(30px,4vw,46px)]">
+          What partners <span className="text-[#0069B8]">get.</span>
         </h2>
         <div className="grid grid-cols-3 gap-5 max-[980px]:grid-cols-2 max-sm:grid-cols-1">
           {benefits.map((b) => (
-            <div key={b.title} className="rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 p-7">
-              <h3 className="m-0 mb-3 text-white font-bold text-[20px] leading-tight">{b.title}</h3>
-              <p className="m-0 text-[#CCE1F1] text-[15px] leading-relaxed">{b.desc}</p>
+            <div key={b.title} className="rounded-[10px] border border-[#CCE1F1] bg-[#F7F9FC] p-7 hover:border-[#0069B8] hover:bg-[#F2F7FB] transition-colors">
+              <h3 className="m-0 mb-3 text-[#08121E] font-bold text-[20px] leading-tight">{b.title}</h3>
+              <p className="m-0 text-[#334A63] text-[15px] leading-relaxed">{b.desc}</p>
             </div>
           ))}
         </div>
@@ -31,13 +31,13 @@ export function SponsorBenefitsList() {
 
 export function PartnersEnquiryBand() {
   return (
-    <section className="relative py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35" id="enquiry">
+    <section className="relative py-10 sm:py-12 lg:py-14 bg-[#E5F0F8] border-t border-[#CCE1F1]" id="enquiry">
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
-        <div className="p-12 max-sm:p-8 rounded-[12px] border border-[#0069B8]/40 bg-[#002A4A]/50 shadow-[0_24px_64px_rgba(0,0,0,0.45)] text-center">
-          <h2 className="m-0 font-bold text-white leading-[1.08] tracking-[-0.02em] text-[clamp(28px,4vw,46px)]">
+        <div className="bb-tri-bar relative overflow-hidden p-12 max-sm:p-8 rounded-[12px] border border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)] text-center">
+          <h2 className="m-0 font-bold text-[#08121E] leading-[1.08] tracking-[-0.02em] text-[clamp(28px,4vw,46px)]">
             Interested in a package?
           </h2>
-          <p className="max-w-[720px] mx-auto mt-4 mb-0 text-[#CCE1F1] text-[17px] leading-relaxed">
+          <p className="max-w-[720px] mx-auto mt-4 mb-0 text-[#334A63] text-[17px] leading-relaxed">
             Contact the partnerships team for the Sponsorship Prospectus and stand availability.
           </p>
           <div className="mt-8 flex justify-center">

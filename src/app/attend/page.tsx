@@ -25,6 +25,8 @@ type CardItem = { title: string; text: string };
 
 /* ---------- shared building blocks ---------- */
 
+type Surface = "dark" | "light" | "white" | "ice";
+
 export function ArrowButton({
   children,
   href = SPONSOR_ENQUIRY_HREF,
@@ -32,9 +34,14 @@ export function ArrowButton({
 }: {
   children: ReactNode;
   href?: string;
-  variant?: "solid" | "outline";
+  variant?: "solid" | "outline" | "outline-light";
 }) {
-  const variantClass = variant === "solid" ? "bb-btn-primary" : "bb-btn-outline-dark";
+  const variantClass =
+    variant === "solid"
+      ? "bb-btn-primary"
+      : variant === "outline-light"
+      ? "bb-btn-outline-light"
+      : "bb-btn-outline-dark";
   return (
     <a className={variantClass} href={href}>
       {children}
@@ -79,14 +86,51 @@ function Hero({
   );
 }
 
-function Section({ id, title, intro, children, center = false }: { id?: string; title?: ReactNode; intro?: ReactNode; children: ReactNode; center?: boolean }) {
+function Section({
+  id,
+  title,
+  intro,
+  children,
+  center = false,
+  surface = "dark",
+}: {
+  id?: string;
+  title?: ReactNode;
+  intro?: ReactNode;
+  children: ReactNode;
+  center?: boolean;
+  surface?: Surface;
+}) {
+  const isLight = surface !== "dark";
+  const bgClass =
+    surface === "white"
+      ? "bg-white border-[#CCE1F1]"
+      : surface === "light"
+      ? "bg-[#F7F9FC] border-[#CCE1F1]"
+      : surface === "ice"
+      ? "bg-[#E5F0F8] border-[#CCE1F1]"
+      : "bg-[#08121E] border-[#0069B8]/35";
   return (
-    <section id={id} className="py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35 scroll-mt-[120px]">
-      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10  mx-auto">
+    <section id={id} className={`py-10 sm:py-12 lg:py-14 border-t scroll-mt-[120px] ${bgClass}`}>
+      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
         {title && (
-          <h2 className={`m-0 mb-4 text-white font-bold leading-[1.08] tracking-[-0.01em] text-[clamp(32px,4.2vw,48px)] max-sm:text-[30px] ${center ? "text-center" : ""}`}>{title}</h2>
+          <h2
+            className={`m-0 mb-4 font-bold leading-[1.08] tracking-[-0.02em] text-[clamp(32px,4.2vw,48px)] max-sm:text-[30px] ${
+              isLight ? "text-[#08121E]" : "text-white"
+            } ${center ? "text-center" : ""}`}
+          >
+            {title}
+          </h2>
         )}
-        {intro && <div className={`mb-10 text-[#CCE1F1] text-[17px] leading-[1.65] max-w-[900px] ${center ? "mx-auto text-center" : ""}`}>{intro}</div>}
+        {intro && (
+          <div
+            className={`mb-10 text-[17px] leading-[1.65] max-w-[900px] ${
+              isLight ? "text-[#334A63]" : "text-[#CCE1F1]"
+            } ${center ? "mx-auto text-center" : ""}`}
+          >
+            {intro}
+          </div>
+        )}
         {!intro && title && <div className="mb-6" />}
         {children}
       </div>
@@ -94,43 +138,64 @@ function Section({ id, title, intro, children, center = false }: { id?: string; 
   );
 }
 
-function Card({ item }: { item: CardItem }) {
+function Card({ item, light = false }: { item: CardItem; light?: boolean }) {
   return (
-    <article className="group relative p-7 border border-[#0069B8]/42 rounded-[8px] bg-[#002A4A]/50 shadow-[0_18px_46px_rgba(0,0,0,0.35)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#009EAD]">
-      <span className="block w-2.5 h-2.5 mb-5 rounded-full bg-[#009EAD]" aria-hidden="true" />
-      <h3 className="m-0 mb-2.5 text-white font-bold text-[18px] leading-tight transition-colors duration-200 group-hover:text-[#33B1BD]">{item.title}</h3>
-      <p className="m-0 text-[#CCE1F1] text-[15px] leading-relaxed">{item.text}</p>
+    <article
+      className={
+        light
+          ? "group relative p-7 border border-[#CCE1F1] rounded-[8px] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0069B8] hover:bg-[#F2F7FB]"
+          : "group relative p-7 border border-[#0069B8]/40 rounded-[8px] bg-[#002A4A]/50 shadow-[0_18px_46px_rgba(0,0,0,0.35)] transition-all duration-300 hover:-translate-y-1 hover:border-[#009EAD]"
+      }
+    >
+      <span className={`block w-2.5 h-2.5 mb-5 rounded-full ${light ? "bg-[#0069B8]" : "bg-[#009EAD]"}`} aria-hidden="true" />
+      <h3
+        className={`m-0 mb-2.5 font-bold text-[18px] leading-tight transition-colors duration-200 ${
+          light ? "text-[#08121E] group-hover:text-[#0069B8]" : "text-white group-hover:text-[#33B1BD]"
+        }`}
+      >
+        {item.title}
+      </h3>
+      <p className={`m-0 text-[15px] leading-relaxed ${light ? "text-[#334A63]" : "text-[#CCE1F1]"}`}>{item.text}</p>
     </article>
   );
 }
 
-function CardGrid({ items, cols = 3 }: { items: CardItem[]; cols?: 2 | 3 | 4 }) {
+function CardGrid({ items, cols = 3, light = false }: { items: CardItem[]; cols?: 2 | 3 | 4; light?: boolean }) {
   const colClass = cols === 4 ? "grid-cols-4" : cols === 2 ? "grid-cols-2" : "grid-cols-3";
   return (
     <div className={`grid ${colClass} gap-4 max-[980px]:grid-cols-2 max-sm:grid-cols-1`}>
       {items.map((item) => (
-        <Card item={item} key={item.title} />
+        <Card item={item} light={light} key={item.title} />
       ))}
     </div>
   );
 }
 
-function TagList({ items }: { items: string[] }) {
+function TagList({ items, light = false }: { items: string[]; light?: boolean }) {
   return (
     <ul className="flex flex-wrap gap-3 m-0 p-0 list-none">
       {items.map((t) => (
-        <li key={t} className="px-4 py-2.5 border border-[#0069B8]/40 rounded-[4px] bg-[#002A4A]/50 text-[#CCE1F1] text-[15px]">{t}</li>
+        <li
+          key={t}
+          className={
+            light
+              ? "px-4 py-2.5 border border-[#CCE1F1] rounded-[4px] bg-white text-[#08121E] font-medium text-[15px]"
+              : "px-4 py-2.5 border border-[#0069B8]/40 rounded-[4px] bg-[#002A4A]/50 text-[#CCE1F1] text-[15px]"
+          }
+        >
+          {t}
+        </li>
       ))}
     </ul>
   );
 }
 
-function CheckList({ items, cols = 1 }: { items: string[]; cols?: 1 | 2 }) {
+function CheckList({ items, cols = 1, light = false }: { items: string[]; cols?: 1 | 2; light?: boolean }) {
   return (
     <ul className={`grid ${cols === 2 ? "grid-cols-2" : "grid-cols-1"} gap-x-10 gap-y-3.5 m-0 p-0 list-none max-[980px]:grid-cols-1`}>
       {items.map((t) => (
-        <li key={t} className="flex items-start gap-3 text-[#CCE1F1] text-[16px] leading-[1.55]">
-          <span className="text-[#33B1BD] font-bold" aria-hidden="true">✓</span>
+        <li key={t} className={`flex items-start gap-3 text-[16px] leading-[1.55] ${light ? "text-[#334A63]" : "text-[#CCE1F1]"}`}>
+          <span className={`font-bold ${light ? "text-[#0069B8]" : "text-[#33B1BD]"}`} aria-hidden="true">✓</span>
           <span>{t}</span>
         </li>
       ))}
@@ -138,14 +203,44 @@ function CheckList({ items, cols = 1 }: { items: string[]; cols?: 1 | 2 }) {
   );
 }
 
-function EnquiryBand({ heading, text, button, href }: { heading: string; text?: string; button: string; href: string }) {
+function EnquiryBand({
+  heading,
+  text,
+  button,
+  href,
+  light = true,
+}: {
+  heading: string;
+  text?: string;
+  button: string;
+  href: string;
+  light?: boolean;
+}) {
   return (
-    <section className="py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35">
-      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10  mx-auto p-12 max-sm:p-8 border border-[#009EAD]/45 rounded-[10px] bg-[#002A4A]/50 text-center">
-        <h2 className="m-0 mb-4 text-white font-bold leading-[1.1] text-[clamp(28px,3.6vw,42px)]">{heading}</h2>
-        {text && <p className="max-w-[720px] mx-auto mt-0 mb-8 text-[#CCE1F1] text-[17px] leading-[1.6]">{text}</p>}
-        <div className={`flex justify-center ${text ? "" : "mt-8"}`}>
-          <ArrowButton href={href}>{button}</ArrowButton>
+    <section
+      className={`py-10 sm:py-12 lg:py-14 border-t ${
+        light ? "bg-[#E5F0F8] border-[#CCE1F1]" : "bg-[#08121E] border-[#0069B8]/35"
+      }`}
+    >
+      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
+        <div
+          className={`p-12 max-sm:p-8 rounded-[10px] border text-center ${
+            light
+              ? "border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)]"
+              : "border-[#009EAD]/45 bg-[#002A4A]/50"
+          }`}
+        >
+          <h2 className={`m-0 mb-4 font-bold leading-[1.1] text-[clamp(28px,3.6vw,42px)] ${light ? "text-[#08121E]" : "text-white"}`}>
+            {heading}
+          </h2>
+          {text && (
+            <p className={`max-w-[720px] mx-auto mt-0 mb-8 text-[17px] leading-[1.6] ${light ? "text-[#334A63]" : "text-[#CCE1F1]"}`}>
+              {text}
+            </p>
+          )}
+          <div className={`flex justify-center ${text ? "" : "mt-8"}`}>
+            <ArrowButton href={href}>{button}</ArrowButton>
+          </div>
         </div>
       </div>
     </section>
@@ -241,14 +336,14 @@ export function AttendOverviewSection() {
         <ArrowButton href={SPONSOR_ENQUIRY_HREF} variant="outline">Enquire for Sponsorship</ArrowButton>
       </Hero>
 
-      <section className="py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35">
-        <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10  mx-auto">
-          <AttendStats />
+      <section className="py-10 sm:py-12 lg:py-14 bg-[#E5F0F8] border-t border-[#CCE1F1]">
+        <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
+          <AttendStats theme="light" />
         </div>
       </section>
 
-      <Section title={<>Two days that end in <span className="text-[#33B1BD]">decisions.</span></>}>
-        <div className="grid gap-5 max-w-[960px] text-[#CCE1F1] text-[17px] leading-[1.7]">
+      <Section surface="white" title={<>Two days that end in <span className="text-[#0069B8]">decisions.</span></>}>
+        <div className="grid gap-5 max-w-[960px] text-[#334A63] text-[17px] leading-[1.7]">
           <p className="m-0">
             World AI Show – Healthcare &amp; Diagnostics is a two-day Dubai executive summit bringing 300+ decision-makers—hospital group executives, diagnostics and laboratory directors, payers, regulators and investors—into one curated room, with 75–80% of the room targeted as buyers and every sponsor matched to them in advance.
           </p>
@@ -262,8 +357,8 @@ export function AttendOverviewSection() {
         <DayComparison />
       </Section>
 
-      <Section title={<>Why <span className="text-[#33B1BD]">attend</span></>}>
-        <CardGrid items={whyAttend} />
+      <Section surface="light" title={<>Why <span className="text-[#0069B8]">attend</span></>}>
+        <CardGrid items={whyAttend} light />
       </Section>
 
       <Section id="room-composition" title={<>Room <span className="text-[#33B1BD]">composition</span></>}>
@@ -273,27 +368,27 @@ export function AttendOverviewSection() {
         </p>
       </Section>
 
-      <Section id="two-ways" title={<>Two ways into <span className="text-[#33B1BD]">the room</span></>} center>
+      <Section surface="light" id="two-ways" title={<>Two ways into <span className="text-[#0069B8]">the room</span></>} center>
         <div className="grid grid-cols-2 gap-6 max-[980px]:grid-cols-1">
-          <div className="flex flex-col justify-between p-9 rounded-[10px] border border-[#F15928]/60 bg-[#002A4A]/50 shadow-[0_20px_50px_rgba(0,0,0,0.4)]">
+          <div className="flex flex-col justify-between p-9 rounded-[10px] border border-[#F15928]/60 bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)]">
             <div>
-              <h3 className="m-0 mb-5 text-white font-extrabold text-[25px] leading-[1.2]">Delegate Pass (Complimentary)</h3>
-              <p className="m-0 mb-1 text-[#33B1BD] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">Who it is for</p>
-              <p className="m-0 mb-5 text-[#CCE1F1] text-[16px] leading-[1.6]">Hospital group CEOs, COOs, CMOs, CFOs and CNOs, chiefs of radiology and pathology, lab directors, genomics heads, CIOs and CMIOs, payer CMOs, heads of claims, procurement and biomedical heads, clinical service heads, and government health regulators.</p>
-              <p className="m-0 mb-1 text-[#33B1BD] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">How it works</p>
-              <p className="m-0 mb-8 text-[#CCE1F1] text-[16px] leading-[1.6]">Complimentary and by invitation. Every application is vetted against an active clinical, diagnostic, regulatory, reimbursement or procurement mandate.</p>
+              <h3 className="m-0 mb-5 text-[#08121E] font-bold text-[25px] leading-[1.2]">Delegate Pass (Complimentary)</h3>
+              <p className="m-0 mb-1 text-[#0069B8] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">Who it is for</p>
+              <p className="m-0 mb-5 text-[#334A63] text-[16px] leading-[1.6]">Hospital group CEOs, COOs, CMOs, CFOs and CNOs, chiefs of radiology and pathology, lab directors, genomics heads, CIOs and CMIOs, payer CMOs, heads of claims, procurement and biomedical heads, clinical service heads, and government health regulators.</p>
+              <p className="m-0 mb-1 text-[#0069B8] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">How it works</p>
+              <p className="m-0 mb-8 text-[#334A63] text-[16px] leading-[1.6]">Complimentary and by invitation. Every application is vetted against an active clinical, diagnostic, regulatory, reimbursement or procurement mandate.</p>
             </div>
             <div><ArrowButton href={DELEGATE_HREF}>Apply for Delegate Pass</ArrowButton></div>
           </div>
-          <div className="flex flex-col justify-between p-9 rounded-[10px] border border-[#009EAD]/55 bg-[#002A4A]/50 shadow-[0_20px_50px_rgba(0,0,0,0.4)]">
+          <div className="flex flex-col justify-between p-9 rounded-[10px] border border-[#0069B8]/40 bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)]">
             <div>
-              <h3 className="m-0 mb-5 text-white font-extrabold text-[25px] leading-[1.2]">Business Pass (Paid)</h3>
-              <p className="m-0 mb-1 text-[#33B1BD] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">Who it is for</p>
-              <p className="m-0 mb-5 text-[#CCE1F1] text-[16px] leading-[1.6]">Healthcare AI vendors, medical imaging and IVD providers, cloud hyperscalers, system integrators, consultancies and other commercial suppliers.</p>
-              <p className="m-0 mb-1 text-[#33B1BD] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">How it works</p>
-              <p className="m-0 mb-8 text-[#CCE1F1] text-[16px] leading-[1.6]">Paid commercial access with a strictly capped quota, to protect the buyer ratio. For a stand, stage role and hosted introductions, see sponsorship.</p>
+              <h3 className="m-0 mb-5 text-[#08121E] font-bold text-[25px] leading-[1.2]">Business Pass (Paid)</h3>
+              <p className="m-0 mb-1 text-[#0069B8] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">Who it is for</p>
+              <p className="m-0 mb-5 text-[#334A63] text-[16px] leading-[1.6]">Healthcare AI vendors, medical imaging and IVD providers, cloud hyperscalers, system integrators, consultancies and other commercial suppliers.</p>
+              <p className="m-0 mb-1 text-[#0069B8] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">How it works</p>
+              <p className="m-0 mb-8 text-[#334A63] text-[16px] leading-[1.6]">Paid commercial access with a strictly capped quota, to protect the buyer ratio. For a stand, stage role and hosted introductions, see sponsorship.</p>
             </div>
-            <div><ArrowButton href={BUSINESS_PASS_HREF} variant="outline">Book a Business Pass</ArrowButton></div>
+            <div><ArrowButton href={BUSINESS_PASS_HREF} variant="outline-light">Book a Business Pass</ArrowButton></div>
           </div>
         </div>
       </Section>
@@ -306,7 +401,7 @@ export function AttendOverviewSection() {
             { t: "Media Partner", d: "Coverage, interviews and content partnerships.", h: "/dubai/healthcare/attend/media-partner/" },
             { t: "Association Partner", d: "For medical, lab, genomics, nursing, payer and health-tech bodies.", h: "/dubai/healthcare/attend/association-partner/" },
           ].map((c) => (
-            <a key={c.t} href={c.h} className="group block p-7 border border-[#0069B8]/42 rounded-[8px] bg-[#002A4A]/50 no-underline transition-all duration-300 hover:-translate-y-1.5 hover:border-[#009EAD]">
+            <a key={c.t} href={c.h} className="group block p-7 border border-[#0069B8]/40 rounded-[8px] bg-[#002A4A]/50 no-underline transition-all duration-300 hover:-translate-y-1 hover:border-[#009EAD]">
               <h3 className="m-0 mb-2.5 text-white font-bold text-[20px] group-hover:text-[#33B1BD] transition-colors">{c.t} <span aria-hidden="true">→</span></h3>
               <p className="m-0 text-[#CCE1F1] text-[15px] leading-relaxed">{c.d}</p>
             </a>
@@ -314,8 +409,8 @@ export function AttendOverviewSection() {
         </div>
       </Section>
 
-      <Section title={<>Co-located <span className="text-[#33B1BD]">event</span></>}>
-        <p className="m-0 max-w-[900px] text-[#CCE1F1] text-[17px] leading-[1.65]">
+      <Section surface="white" title={<>Co-located <span className="text-[#0069B8]">event</span></>}>
+        <p className="m-0 max-w-[900px] text-[#334A63] text-[17px] leading-[1.65]">
           World AI Show – Sovereign AI &amp; Cloud runs in a separate hall at the same venue on the same dates, with its own agenda, buyer list and ticket.
         </p>
         {/* TODO: link "World AI Show – Sovereign AI & Cloud" once the co-located event URL is confirmed. */}
@@ -327,8 +422,8 @@ export function AttendOverviewSection() {
         </p>
       </Section>
 
-      <Section title={<>Frequently asked <span className="text-[#33B1BD]">questions</span></>} center>
-        <AttendFaq faqs={healthcareFaqs} />
+      <Section surface="light" title={<>Frequently asked <span className="text-[#0069B8]">questions</span></>} center>
+        <AttendFaq faqs={healthcareFaqs} theme="light" />
       </Section>
 
       <StandardClosingBand />
@@ -371,38 +466,39 @@ export function AttendDelegateSection() {
         <ArrowButton href="#delegate-application">Apply for your Delegate Pass</ArrowButton>
       </Hero>
 
-      <Section title={<>Choose your <span className="text-[#33B1BD]">day</span></>}>
+      <Section surface="light" title={<>Choose your <span className="text-[#0069B8]">day</span></>}>
         <CardGrid
           cols={2}
+          light
           items={[
             { title: "Day 1 · Wednesday 2 June", text: "Diagnostics: approval, imaging, pathology and precision medicine. For chiefs of radiology and pathology, lab directors, genomics heads, regulators and payers." },
             { title: "Day 2 · Thursday 3 June", text: "Care delivery and clinical operations. For COOs, CMOs, CFOs, CNOs, CMIOs, digital health leads, payers and procurement." },
           ]}
         />
-        <p className="mt-6 mb-0 text-[#CCE1F1] text-[16px] leading-[1.6]">
+        <p className="mt-6 mb-0 text-[#334A63] text-[16px] leading-[1.6]">
           Many hospital groups send different leaders on each day. Apply for the day that matches your role, or both.
         </p>
       </Section>
 
-      <Section title={<>Who it <span className="text-[#33B1BD]">is for</span></>}>
-        <CheckList items={eligibleRoles} cols={2} />
+      <Section surface="white" title={<>Who it <span className="text-[#0069B8]">is for</span></>}>
+        <CheckList items={eligibleRoles} cols={2} light />
       </Section>
 
       <Section title={<>What your pass <span className="text-[#33B1BD]">includes</span></>}>
         <CheckList items={passInclusions} />
       </Section>
 
-      <Section title={<>How qualification <span className="text-[#33B1BD]">works</span></>}>
+      <Section surface="light" title={<>How qualification <span className="text-[#0069B8]">works</span></>}>
         <div className="grid grid-cols-3 gap-4 max-[980px]:grid-cols-1">
           {[
             { t: "1 · Apply", d: "Tell us your organisation, your role, the AI decisions you influence and the programmes you are responsible for." },
             { t: "2 · Review", d: "Each application is checked against an active clinical, diagnostic, regulatory, reimbursement or procurement mandate." },
             { t: "3 · Confirm", d: "Approved delegates receive their pass and early access to the attendee app." },
           ].map((s) => (
-            <Card key={s.t} item={{ title: s.t, text: s.d }} />
+            <Card key={s.t} light item={{ title: s.t, text: s.d }} />
           ))}
         </div>
-        <p className="mt-6 mb-0 text-[#CCE1F1] text-[16px] leading-[1.6]">
+        <p className="mt-6 mb-0 text-[#334A63] text-[16px] leading-[1.6]">
           Selected regulators and hospital, operations and payer leaders will also be invited to the closed-door VIP breakfast on Day 1 or the closed-door operations breakfast on Day 2.
         </p>
       </Section>
@@ -411,14 +507,14 @@ export function AttendDelegateSection() {
         <DelegateApplicationForm />
       </Section>
 
-      <Section title={<>Not a <span className="text-[#33B1BD]">buyer?</span></>}>
-        <div className="p-8 border border-[#F15928]/50 rounded-[10px] bg-[#002A4A]/50">
-          <p className="m-0 mb-7 max-w-[860px] text-[#CCE1F1] text-[17px] leading-[1.65]">
+      <Section surface="light" title={<>Not a <span className="text-[#0069B8]">buyer?</span></>}>
+        <div className="p-8 border border-[#F15928]/50 rounded-[10px] bg-white shadow-[0_10px_28px_rgba(8,18,30,0.05)]">
+          <p className="m-0 mb-7 max-w-[860px] text-[#334A63] text-[17px] leading-[1.65]">
             Solution providers, consultancies and other commercial suppliers are not eligible for a Delegate Pass. Book a Business Pass, or enquire about sponsorship for a stand, stage role and hosted introductions.
           </p>
           <div className="flex flex-wrap gap-3.5">
             <ArrowButton href={BUSINESS_PASS_HREF}>Book a Business Pass</ArrowButton>
-            <ArrowButton href={SPONSOR_ENQUIRY_HREF} variant="outline">Enquire for Sponsorship</ArrowButton>
+            <ArrowButton href={SPONSOR_ENQUIRY_HREF} variant="outline-light">Enquire for Sponsorship</ArrowButton>
           </div>
         </div>
       </Section>
@@ -487,8 +583,8 @@ export function AttendSponsorSection() {
         <ArrowButton href={SPONSOR_ENQUIRY_HREF}>Request the Sponsorship Prospectus</ArrowButton>
       </Hero>
 
-      <Section title={<>The <span className="text-[#33B1BD]">proposition</span></>}>
-        <div className="grid gap-5 max-w-[960px] text-[#CCE1F1] text-[17px] leading-[1.7]">
+      <Section surface="white" title={<>The <span className="text-[#0069B8]">proposition</span></>}>
+        <div className="grid gap-5 max-w-[960px] text-[#334A63] text-[17px] leading-[1.7]">
           <p className="m-0">Taking place on 2–3 June 2027 in Dubai, this two-day executive summit departs from crowded medical equipment exhibitions that sell generic footfall. Between 75 and 80 per cent of 300+ decision-makers are targeted as qualified buyers across imaging and radiology, pathology and laboratories, genomics, hospital C-suites, nursing and operations, procurement, payers and health regulators.</p>
           <p className="m-0">Day 1 reaches diagnostics leadership with regulators and payers. Day 2 reaches the chief operating, medical, financial and nursing officers who own the care pathway and its budgets. A two-day bundle reaches both.</p>
           <p className="m-0">Every eligible sponsor is matched in advance with named decision-makers through six to ten hosted business introductions at your stand, complemented by co-presented clinical case studies, eight closed-door roundtables, live product demonstrations and turnkey exhibition stands from 4 sqm to 18 sqm, running both days on a single stand fee.</p>
@@ -499,8 +595,8 @@ export function AttendSponsorSection() {
         <CardGrid items={whySponsor} />
       </Section>
 
-      <Section title={<>How introductions <span className="text-[#33B1BD]">work</span></>}>
-        <CardGrid items={introSteps} />
+      <Section surface="light" title={<>How introductions <span className="text-[#0069B8]">work</span></>}>
+        <CardGrid items={introSteps} light />
       </Section>
 
       <Section id="packages" title={<>Our <span className="text-[#33B1BD]">packages</span></>}>
@@ -533,8 +629,8 @@ export function AttendSponsorSection() {
         </p>
       </Section>
 
-      <Section title={<>Add-<span className="text-[#33B1BD]">ons</span></>} intro="Available with a Bronze package or above.">
-        <CardGrid items={addOns} cols={4} />
+      <Section surface="light" title={<>Add-<span className="text-[#0069B8]">ons</span></>} intro="Available with a Bronze package or above.">
+        <CardGrid items={addOns} cols={4} light />
       </Section>
 
       <Section title={<>Start-up <span className="text-[#33B1BD]">Pods</span></>}>
@@ -546,12 +642,12 @@ export function AttendSponsorSection() {
         </div>
       </Section>
 
-      <Section title={<>Who should sponsor <span className="text-[#33B1BD]">or exhibit</span></>}>
+      <Section surface="white" title={<>Who should sponsor <span className="text-[#0069B8]">or exhibit</span></>}>
         <div className="grid gap-4">
           {solutionCategories.map((r) => (
-            <div key={r.pillar} className="grid grid-cols-[220px_1fr] gap-6 p-6 border border-[#0069B8]/42 rounded-[8px] bg-[#002A4A]/50 max-[980px]:grid-cols-1 max-[980px]:gap-2">
-              <h3 className="m-0 text-[#33B1BD] font-bold text-[18px]">{r.pillar}</h3>
-              <p className="m-0 text-[#CCE1F1] text-[15px] leading-relaxed">{r.cats}</p>
+            <div key={r.pillar} className="grid grid-cols-[220px_1fr] gap-6 p-6 border border-[#CCE1F1] rounded-[8px] bg-[#F7F9FC] max-[980px]:grid-cols-1 max-[980px]:gap-2">
+              <h3 className="m-0 text-[#0069B8] font-bold text-[18px]">{r.pillar}</h3>
+              <p className="m-0 text-[#334A63] text-[15px] leading-relaxed">{r.cats}</p>
             </div>
           ))}
         </div>
@@ -622,19 +718,19 @@ export function AttendMediaPartnerSection() {
         <ArrowButton href="/dubai/healthcare/media-enquiry/">Apply for Media Partnership</ArrowButton>
       </Hero>
 
-      <Section title={<>Why <span className="text-[#33B1BD]">partner</span></>}>
-        <CardGrid items={mediaWhy} />
+      <Section surface="light" title={<>Why <span className="text-[#0069B8]">partner</span></>}>
+        <CardGrid items={mediaWhy} light />
       </Section>
 
       <Section title={<>Story <span className="text-[#33B1BD]">themes</span></>}>
         <TagList items={storyThemes} />
       </Section>
 
-      <Section title={<>About the event <span className="text-[#33B1BD]">(for media)</span></>}>
+      <Section surface="light" title={<>About the event <span className="text-[#0069B8]">(for media)</span></>}>
         <div className="grid gap-4">
-          <CopyBlock label="Media descriptor" text={MEDIA_DESCRIPTOR} />
-          <CopyBlock label="Short description" text={MEDIA_SHORT} />
-          <CopyBlock label="Press background" text={MEDIA_PRESS} />
+          <CopyBlock label="Media descriptor" text={MEDIA_DESCRIPTOR} theme="light" />
+          <CopyBlock label="Short description" text={MEDIA_SHORT} theme="light" />
+          <CopyBlock label="Press background" text={MEDIA_PRESS} theme="light" />
         </div>
       </Section>
 
@@ -701,10 +797,10 @@ export function AttendAssociationPartnerSection() {
         <ArrowButton href="/dubai/healthcare/association-enquiry/" variant="outline">Enquire about the Ecosystem Partner Table</ArrowButton>
       </Hero>
 
-      <Section title={<>Association <span className="text-[#33B1BD]">partners</span></>} intro="Who we partner with">
-        <TagList items={associationTypes} />
+      <Section surface="light" title={<>Association <span className="text-[#0069B8]">partners</span></>} intro="Who we partner with">
+        <TagList items={associationTypes} light />
         <div className="mt-10">
-          <CardGrid items={associationBenefits} />
+          <CardGrid items={associationBenefits} light />
         </div>
       </Section>
 

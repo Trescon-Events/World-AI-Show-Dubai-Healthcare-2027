@@ -27,7 +27,9 @@ export const metadata: Metadata = {
   description:
     "The two-day Dubai executive summit where healthcare AI gets approved, reimbursed and bought. 300+ hospital, lab, payer and regulator decision-makers. 2–3 June 2027. Event by Trescon.",
   icons: {
-    icon: "/dubai/healthcare/favicon.png",
+    icon: [{ url: "/dubai/healthcare/favicon.png", type: "image/png" }],
+    shortcut: "/dubai/healthcare/favicon.png",
+    apple: "/dubai/healthcare/favicon.png",
   },
   openGraph: {
     title: "World AI Show – Healthcare & Diagnostics · Dubai · 2–3 June 2027",

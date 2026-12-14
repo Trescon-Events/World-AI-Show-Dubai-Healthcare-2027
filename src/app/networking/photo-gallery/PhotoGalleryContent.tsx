@@ -32,8 +32,8 @@ export function PhotoGalleryContent() {
         image="/dubai/healthcare/images/agenda/Agenda-bg.webp"
       />
 
-      <Section id="steps" title={<>Three <span className="text-[#33B1BD]">steps.</span></>}>
-        <CardGrid items={steps} />
+      <Section surface="light" id="steps" title={<>Three <span className="text-[#0069B8]">steps.</span></>}>
+        <CardGrid items={steps} light />
       </Section>
 
       <Section id="benefits" title={<>For attendees <span className="text-[#33B1BD]">and sponsors.</span></>}>
@@ -43,8 +43,8 @@ export function PhotoGalleryContent() {
         </div>
       </Section>
 
-      <Section id="before-the-event" title={<>From the World AI Show <span className="text-[#33B1BD]">series.</span></>}>
-        <p className="m-0 max-w-[760px] text-[#CCE1F1] text-[18px] leading-relaxed">
+      <Section surface="light" id="before-the-event" title={<>From the World AI Show <span className="text-[#0069B8]">series.</span></>}>
+        <p className="m-0 max-w-[760px] text-[#334A63] text-[18px] leading-relaxed">
           Until 2 June 2027, photos from past World AI Show editions are shown here, labelled &lsquo;From the World AI Show series&rsquo;.
         </p>
       </Section>

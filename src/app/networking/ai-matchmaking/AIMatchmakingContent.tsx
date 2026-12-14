@@ -32,8 +32,8 @@ export function AIMatchmakingContent() {
         image="/dubai/healthcare/images/networking/ai-matchmaking-bg.webp"
       />
 
-      <Section id="how-it-works" title={<>How it <span className="text-[#33B1BD]">works.</span></>}>
-        <CardGrid items={steps} />
+      <Section surface="light" id="how-it-works" title={<>How it <span className="text-[#0069B8]">works.</span></>}>
+        <CardGrid items={steps} light />
       </Section>
 
       <Section id="benefits" title={<>Built for both <span className="text-[#33B1BD]">sides of the table.</span></>}>
@@ -43,8 +43,8 @@ export function AIMatchmakingContent() {
         </div>
       </Section>
 
-      <section className="py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35">
-        <p className="m-0 text-center font-sans text-[13px] font-semibold tracking-[0.12em] uppercase text-[#33B1BD]">
+      <section className="py-10 sm:py-12 lg:py-14 bg-[#E5F0F8] border-t border-[#CCE1F1]">
+        <p className="m-0 text-center font-sans text-[13px] font-bold tracking-[0.12em] uppercase text-[#0069B8]">
           Powered by · AI-powered platform · KonfHub
         </p>
       </section>

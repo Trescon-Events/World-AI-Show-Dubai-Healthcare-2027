@@ -31,12 +31,12 @@ export function AttendeeAppContent() {
         <HeroButtons />
       </PageHero>
 
-      <Section id="delegates" title={<>For delegates: make every <span className="text-[#33B1BD]">hour count</span></>}>
-        <CardGrid items={delegates} />
+      <Section surface="light" id="delegates" title={<>For delegates: make every <span className="text-[#0069B8]">hour count</span></>}>
+        <CardGrid items={delegates} light />
       </Section>
 
-      <Section id="sponsors" title={<>For sponsors &amp; exhibitors: turn visibility <span className="text-[#33B1BD]">into pipeline</span></>}>
-        <CardGrid items={sponsors} cols={2} />
+      <Section surface="white" id="sponsors" title={<>For sponsors &amp; exhibitors: turn visibility <span className="text-[#0069B8]">into pipeline</span></>}>
+        <CardGrid items={sponsors} cols={2} light />
       </Section>
     </>
   );
