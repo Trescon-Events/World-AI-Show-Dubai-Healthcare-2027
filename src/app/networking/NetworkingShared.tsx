@@ -15,19 +15,19 @@ export function PageHero({
 }) {
   return (
     <section
-      className="relative page-hero-subnav-top pb-[88px] overflow-hidden bg-cover bg-[position:center_top] flex items-center min-h-[540px] max-sm:pb-[64px] max-sm:min-h-[460px]"
+      className="relative page-hero-subnav-top pb-[64px] overflow-hidden bg-cover bg-[position:center_top] flex items-center min-h-[460px] max-sm:pb-[48px] max-sm:min-h-[380px]"
       style={{
         backgroundImage: `linear-gradient(90deg, rgba(8, 18, 30, 0.96) 0%, rgba(8, 18, 30, 0.80) 45%, rgba(8, 18, 30, 0.25) 100%), url('${image}')`,
       }}
     >
-      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10  mx-auto relative z-10">
-        <span className="inline-flex items-center mb-5 px-3.5 py-1.5 border border-[#009EAD]/40 rounded-[4px] text-[#33B1BD] font-sans text-[12px] uppercase tracking-[0.14em] bg-[#002A4A]/50">
+      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto relative z-10">
+        <span className="inline-flex items-center mb-4 px-3 py-1 border border-[#009EAD]/40 rounded-[4px] text-[#33B1BD] font-sans text-[11.5px] font-bold uppercase tracking-[0.14em] bg-[#002A4A]/50">
           {eyebrow}
         </span>
-        <h1 className="m-0 text-white font-bold leading-[1.06] tracking-[-0.01em] text-[clamp(40px,5.2vw,66px)] max-w-[860px]">
+        <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] max-w-[960px] text-balance">
           {title}
         </h1>
-        <p className="max-w-[760px] mt-6 mb-0 text-[#CCE1F1] text-[19px] leading-relaxed max-sm:text-base">
+        <p className="max-w-[740px] mt-4 mb-0 text-[#CCE1F1] text-[16px] sm:text-[17.5px] leading-[1.6]">
           {standfirst}
         </p>
         {children}

@@ -719,7 +719,7 @@ export function AgendaPage() {
       >
         <div className="relative z-10 w-full max-w-[880px]">
           <span className={eyebrowDark}>Agenda · 2–3 June 2027</span>
-          <h1 className="m-0 text-white font-bold leading-[1.06] tracking-[-0.02em] text-[clamp(36px,5vw,60px)]">
+          <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] max-w-[980px] text-balance">
             Two days. Two rooms. Three decisions.
           </h1>
           <p className="mt-5 mb-0 text-[#CCE1F1] text-[18px] leading-[1.65] max-sm:text-[15.5px]">
@@ -945,7 +945,7 @@ export function AgendaVision() {
       >
         <div className="relative z-10 w-full max-w-[900px]">
           <span className={eyebrowDark}>Why Dubai, Why June 2027</span>
-          <h1 className="m-0 text-white font-bold leading-[1.06] tracking-[-0.02em] text-[clamp(36px,5vw,60px)]">
+          <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] max-w-[980px] text-balance">
             The UAE has moved past pilots. June is when budgets move.
           </h1>
           <p className="mt-5 mb-0 text-[#CCE1F1] text-[18px] leading-[1.65] max-sm:text-[15.5px]">
@@ -1117,7 +1117,7 @@ export function AgendaLiveTimeline() {
       >
         <div className="relative z-10 w-full max-w-[880px]">
           <span className={eyebrowDark}>Agenda</span>
-          <h1 className="m-0 text-white font-bold leading-[1.06] tracking-[-0.02em] text-[clamp(36px,5vw,60px)]">
+          <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] max-w-[980px] text-balance">
             Two days of decisions.
           </h1>
           <p className="mt-4 mb-2 text-white font-mono text-[15px] font-bold tracking-[0.8px]">
@@ -1310,7 +1310,7 @@ export function AgendaThemes() {
       >
         <div className="relative z-10 w-full max-w-[860px]">
           <span className={eyebrowDark}>The programme</span>
-          <h1 className="m-0 text-white font-bold leading-[1.06] tracking-[-0.02em] text-[clamp(36px,5vw,60px)]">
+          <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] max-w-[980px] text-balance">
             Five pillars across two days.
           </h1>
           <p className="mt-5 mb-0 text-[#CCE1F1] text-[18px] leading-[1.65] max-sm:text-[15.5px]">
@@ -1414,7 +1414,7 @@ export function AgendaCallForSpeakers() {
       >
         <div className="relative z-10 w-full max-w-[880px]">
           <span className={eyebrowDark}>Call for speakers</span>
-          <h1 className="m-0 text-white font-bold leading-[1.06] tracking-[-0.02em] text-[clamp(36px,5vw,60px)]">
+          <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] max-w-[980px] text-balance">
             Speak where healthcare AI gets approved, reimbursed and bought.
           </h1>
           <p className="mt-5 mb-0 text-[#CCE1F1] text-[18px] leading-[1.65] max-sm:text-[15.5px]">

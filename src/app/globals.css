@@ -354,32 +354,20 @@
   }
 
   /* Hero clearance: fixed header 60/64/68/72px */
-  .page-hero-top {
-    padding-top: 150px;
-  }
-  @media (max-width: 1200px) {
-    .page-hero-top {
-      padding-top: 136px;
-    }
-  }
-  @media (max-width: 640px) {
-    .page-hero-top {
-      padding-top: 112px;
-    }
-  }
-
-  /* Hero clearance for fixed header WITH persistent sub-nav (Attend, Agenda, Networking) */
+  .page-hero-top,
   .page-hero-subnav-top {
-    padding-top: 160px;
+    padding-top: 132px;
   }
   @media (max-width: 1200px) {
+    .page-hero-top,
     .page-hero-subnav-top {
-      padding-top: 136px;
+      padding-top: 116px;
     }
   }
   @media (max-width: 640px) {
+    .page-hero-top,
     .page-hero-subnav-top {
-      padding-top: 112px;
+      padding-top: 96px;
     }
   }
 }

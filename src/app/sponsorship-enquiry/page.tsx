@@ -28,7 +28,7 @@ export default function SponsorshipEnquiryPage() {
               <span className="text-[#F15928] font-sans text-[11px] font-bold uppercase tracking-[0.25em] mb-3">
                 Sponsorship · Dubai 2027
               </span>
-              <h1 className="m-0 text-white font-bold text-[clamp(28px,4vw,42px)] leading-tight tracking-[-0.01em] mb-4">
+              <h1 className="m-0 text-white font-bold text-[26px] sm:text-[32px] lg:text-[38px] leading-[1.14] tracking-[-0.025em] text-balance mb-4">
                 Meet the buyers who approve, reimburse and buy healthcare AI.
               </h1>
               <p className="m-0 text-[#CCE1F1] text-[16px] leading-relaxed mb-9">

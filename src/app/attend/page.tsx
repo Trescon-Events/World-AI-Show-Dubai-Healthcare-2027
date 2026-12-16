@@ -70,16 +70,16 @@ function Hero({
   return (
     <section
       id={id}
-      className="relative min-h-[560px] flex items-end px-[max(16px,calc((100vw-1320px)/2+40px))] page-hero-subnav-top pb-[76px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[460px] max-sm:px-[16px] max-sm:pb-[56px]"
+      className="relative min-h-[480px] flex items-center page-hero-subnav-top pb-[64px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[400px] max-sm:pb-[48px]"
       style={{
-        backgroundImage: `linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.6) 55%, rgba(8, 18, 30, 0.2) 100%), url("/dubai/healthcare/images/Attend/${image}")`,
+        backgroundImage: `linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 55%, rgba(8, 18, 30, 0.22) 100%), url("/dubai/healthcare/images/Attend/${image}")`,
       }}
     >
-      <div className="relative z-10 w-full">
-        <p className="m-0 mb-[18px] text-[#33B1BD] text-[13px] font-bold tracking-[0.14em] uppercase select-none font-sans">{eyebrow}</p>
-        <h1 className="m-0 max-w-[980px] text-white font-bold leading-[1.06] tracking-[-0.01em] text-[clamp(38px,5.2vw,64px)] max-sm:text-[34px]">{title}</h1>
-        {text && <p className="max-w-[900px] mt-[24px] mb-0 text-[#CCE1F1] text-[19px] leading-normal">{text}</p>}
-        {children && <div className="flex flex-wrap gap-3.5 mt-9 max-sm:flex-col max-sm:items-start max-sm:gap-4">{children}</div>}
+      <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
+        <p className="m-0 mb-3 text-[#33B1BD] text-[12px] font-bold tracking-[0.14em] uppercase select-none font-sans">{eyebrow}</p>
+        <h1 className="m-0 max-w-[980px] text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] text-balance">{title}</h1>
+        {text && <p className="max-w-[760px] mt-4 mb-0 text-[#CCE1F1] text-[16px] sm:text-[17.5px] leading-[1.6]">{text}</p>}
+        {children && <div className="flex flex-wrap gap-3.5 mt-7 max-sm:flex-col max-sm:items-start max-sm:gap-4">{children}</div>}
       </div>
     </section>
   );
