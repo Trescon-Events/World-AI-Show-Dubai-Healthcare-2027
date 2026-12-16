@@ -62,7 +62,7 @@ export function FloorPlanTab() {
             <button
               key={tab.key}
               onClick={() => setActiveSubTab(tab.key)}
-              className={`flex-1 py-3.5 max-sm:py-3 rounded-[4px] text-[14px] max-sm:text-[12px] font-extrabold transition-all duration-300 ${
+              className={`flex-1 py-3.5 max-sm:py-3 rounded-[4px] text-[14px] max-sm:text-[12px] font-bold transition-all duration-300 ${
                 activeSubTab === tab.key
                   ? "bg-[#0069B8] text-white shadow-[0_4px_16px_rgba(0,105,184,0.3)]"
                   : "text-white/70 hover:text-white"

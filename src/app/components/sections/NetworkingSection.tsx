@@ -98,7 +98,7 @@ export function NetworkingSection() {
                   idx < 3 ? "col-span-2" : "col-span-3"
                 } max-lg:col-span-1`}
               >
-                <h4 className="m-0 mb-2.5 text-[#08121E] font-extrabold text-[19px] leading-snug">
+                <h4 className="m-0 mb-2.5 text-[#08121E] font-bold text-[19px] leading-snug">
                   {fmt.title}
                 </h4>
                 <p className="m-0 text-[#334A63] text-[15px] leading-[1.6]">
@@ -128,7 +128,7 @@ export function NetworkingSection() {
                 <span className="inline-block px-3 py-1 rounded-[4px] bg-[#F15928]/10 border border-[#F15928]/35 text-[#F15928] font-sans text-[11px] font-bold uppercase tracking-[0.12em] mb-4">
                   Complimentary · By invitation
                 </span>
-                <h4 className="m-0 mb-3 text-[#08121E] font-extrabold text-[24px] leading-[1.2]">
+                <h4 className="m-0 mb-3 text-[#08121E] font-bold text-[24px] leading-[1.2]">
                   Delegate Pass
                 </h4>
                 <p className="m-0 text-[#334A63] text-[15.5px] leading-[1.65] mb-7">
@@ -152,7 +152,7 @@ export function NetworkingSection() {
                 <span className="inline-block px-3 py-1 rounded-[4px] bg-[#009EAD]/12 border border-[#009EAD]/35 text-[#0069B8] font-sans text-[11px] font-bold uppercase tracking-[0.12em] mb-4">
                   Paid · Strictly capped quota
                 </span>
-                <h4 className="m-0 mb-3 text-[#08121E] font-extrabold text-[24px] leading-[1.2]">
+                <h4 className="m-0 mb-3 text-[#08121E] font-bold text-[24px] leading-[1.2]">
                   Business Pass
                 </h4>
                 <p className="m-0 text-[#334A63] text-[15.5px] leading-[1.65] mb-7">

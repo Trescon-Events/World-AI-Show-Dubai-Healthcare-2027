@@ -140,7 +140,7 @@ export function BenefitList({ heading, items, light = false }: { heading: string
         {items.map((b) => (
           <li key={b} className={`flex items-start gap-3 text-[15px] leading-relaxed ${light ? "text-[#334A63]" : "text-[#CCE1F1]"}`}>
             <span
-              className={`mt-[3px] grid place-items-center w-[18px] h-[18px] flex-none rounded-full text-[10px] font-extrabold ${
+              className={`mt-[3px] grid place-items-center w-[18px] h-[18px] flex-none rounded-full text-[10px] font-bold ${
                 light ? "bg-[#E5F0F8] text-[#0069B8]" : "bg-[#F15928]/20 text-[#F15928]"
               }`}
             >

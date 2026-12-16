@@ -191,7 +191,7 @@ export function AgendaSection({
                     )}
                   </div>
 
-                  <h3 className="m-0 mb-3 font-extrabold text-[20px] leading-[1.3] text-[#08121E] group-hover:text-[#0069B8] transition-colors">
+                  <h3 className="m-0 mb-3 font-bold text-[20px] leading-[1.3] text-[#08121E] group-hover:text-[#0069B8] transition-colors">
                     {theme.question}
                   </h3>
 
@@ -280,7 +280,7 @@ export function AgendaSection({
                   <strong className="block text-[#F15928] font-bold text-[32px] leading-none tabular-nums mb-2">
                     {tile.num}
                   </strong>
-                  <h4 className="m-0 mb-1 text-[#08121E] font-extrabold text-[16.5px] leading-snug">
+                  <h4 className="m-0 mb-1 text-[#08121E] font-bold text-[16.5px] leading-snug">
                     {tile.title}
                   </h4>
                   <p className="m-0 text-[#475D75] text-[13.5px] leading-[1.5]">

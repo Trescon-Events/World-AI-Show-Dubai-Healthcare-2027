@@ -293,7 +293,7 @@ function RoomComposition() {
             <span className="h-3 rounded-full bg-[#08121E] overflow-hidden max-sm:col-span-2 max-sm:order-3">
               <span className="block h-full rounded-full bg-[#009EAD]" style={{ width: `${(s.share / 13) * 100}%` }} />
             </span>
-            <span className="text-right text-[#33B1BD] font-extrabold text-[15px] font-mono">{s.share}%</span>
+            <span className="text-right text-[#33B1BD] font-bold text-[15px] font-mono">{s.share}%</span>
           </summary>
           <p className="m-0 pb-4 text-[#CCE1F1] text-[14px] leading-relaxed">{s.titles}</p>
         </details>
@@ -324,7 +324,7 @@ function DayComparison() {
         <tbody>
           {dayRows.map((r) => (
             <tr key={r.label} className="border-b border-[#0069B8]/20 last:border-b-0 align-top">
-              <th scope="row" className="px-5 py-4 text-white font-extrabold text-[15px]">{r.label}</th>
+              <th scope="row" className="px-5 py-4 text-white font-bold text-[15px]">{r.label}</th>
               <td className="px-5 py-4 text-[#CCE1F1] text-[15px] leading-relaxed">{r.d1}</td>
               <td className="px-5 py-4 text-[#CCE1F1] text-[15px] leading-relaxed">{r.d2}</td>
             </tr>
@@ -616,7 +616,7 @@ export function AttendSponsorSection() {
             <tbody>
               {packages.map((p) => (
                 <tr key={p[0]} className="border-b border-[#0069B8]/20 last:border-b-0 align-top">
-                  <th scope="row" className="px-5 py-4 text-white font-extrabold text-[16px]">{p[0]}</th>
+                  <th scope="row" className="px-5 py-4 text-white font-bold text-[16px]">{p[0]}</th>
                   {p.slice(1).map((cell, i) => (
                     <td key={i} className="px-5 py-4 text-[#CCE1F1] text-[15px]">{cell}</td>
                   ))}

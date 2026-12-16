@@ -345,7 +345,15 @@
     z-index: 2;
   }
 
-  /* Hero clearance: strip 26px + fixed header 60/64/68/72px */
+  /* Unified Dark Section Backdrop (BRAND_GUIDELINES.md §6) */
+  .bb-dark-backdrop {
+    background-color: #08121E;
+    background-image:
+      radial-gradient(65% 70% at 88% 18%, rgba(0, 105, 184, 0.24), transparent 68%),
+      radial-gradient(45% 55% at 12% 85%, rgba(0, 158, 173, 0.14), transparent 64%);
+  }
+
+  /* Hero clearance: fixed header 60/64/68/72px */
   .page-hero-top {
     padding-top: 150px;
   }

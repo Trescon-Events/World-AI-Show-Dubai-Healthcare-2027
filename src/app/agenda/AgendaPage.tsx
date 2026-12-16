@@ -828,7 +828,7 @@ export function AgendaPage() {
                 <strong className="block text-[#F15928] font-bold text-[36px] leading-none tabular-nums mb-2">
                   {card.num}
                 </strong>
-                <h3 className="m-0 mb-2.5 text-[#08121E] font-extrabold text-[19px] leading-snug">
+                <h3 className="m-0 mb-2.5 text-[#08121E] font-bold text-[19px] leading-snug">
                   {card.title}
                 </h3>
                 <p className="m-0 text-[#334A63] text-[14.5px] leading-[1.6]">{card.desc}</p>
@@ -900,7 +900,7 @@ export function AgendaPage() {
                 key={card.title}
                 className="p-7 rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50"
               >
-                <h3 className="m-0 mb-2.5 text-white font-extrabold text-[18.5px] leading-snug">
+                <h3 className="m-0 mb-2.5 text-white font-bold text-[18.5px] leading-snug">
                   {card.title}
                 </h3>
                 <p className="m-0 text-[#CCE1F1] text-[14.5px] leading-[1.6]">{card.desc}</p>
@@ -994,7 +994,7 @@ export function AgendaVision() {
                   idx < 3 ? "col-span-2" : "col-span-3"
                 } max-md:col-span-1`}
               >
-                <h3 className="m-0 mb-3 text-[#08121E] font-extrabold text-[20px] leading-snug">{item.title}</h3>
+                <h3 className="m-0 mb-3 text-[#08121E] font-bold text-[20px] leading-snug">{item.title}</h3>
                 <p className="m-0 text-[#334A63] text-[15.5px] leading-[1.65]">{item.desc}</p>
               </article>
             ))}
@@ -1144,7 +1144,7 @@ export function AgendaLiveTimeline() {
                   aria-selected={active}
                   aria-controls="agenda-day-panel"
                   onClick={() => selectDay(tab.id)}
-                  className={`scroll-mt-[150px] p-5 rounded-[8px] border text-left font-extrabold text-[16px] leading-snug transition-all cursor-pointer ${
+                  className={`scroll-mt-[150px] p-5 rounded-[8px] border text-left font-bold text-[16px] leading-snug transition-all cursor-pointer ${
                     active
                       ? "bg-[#08121E] text-white border-[#F15928] shadow-[0_12px_32px_rgba(8,18,30,0.18)]"
                       : "bg-white text-[#334A63] border-[#CCE1F1] hover:border-[#0069B8] hover:text-[#0069B8]"
@@ -1242,7 +1242,7 @@ export function AgendaLiveTimeline() {
                     className="grid grid-cols-[165px_1fr] gap-6 p-6 rounded-[8px] border border-[#CCE1F1] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.05)] hover:border-[#0069B8] transition-colors max-md:grid-cols-1 max-md:gap-3"
                   >
                     <div>
-                      <span className="inline-block font-mono text-[14px] font-extrabold text-[#F15928] tabular-nums">
+                      <span className="inline-block font-mono text-[14px] font-bold text-[#F15928] tabular-nums">
                         {session.time}
                       </span>
                       <div className="mt-2 flex flex-wrap gap-1.5">
@@ -1253,7 +1253,7 @@ export function AgendaLiveTimeline() {
                     </div>
 
                     <div className="flex flex-wrap items-start justify-between gap-2">
-                      <h3 className="m-0 text-[#08121E] font-extrabold text-[19px] leading-snug">
+                      <h3 className="m-0 text-[#08121E] font-bold text-[19px] leading-snug">
                         {session.title}
                       </h3>
                       <span className="inline-block px-3 py-1 rounded-[4px] bg-[#F7F9FC] border border-[#CCE1F1] text-[#0069B8] font-mono text-[11px] font-bold shrink-0">
@@ -1280,7 +1280,7 @@ export function AgendaLiveTimeline() {
                     key={rt.title}
                     className="p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_12px_30px_rgba(8,18,30,0.06)]"
                   >
-                    <h3 className="m-0 mb-2.5 text-[#0069B8] font-extrabold text-[19px] leading-snug">
+                    <h3 className="m-0 mb-2.5 text-[#0069B8] font-bold text-[19px] leading-snug">
                       {rt.title}
                     </h3>
                     <p className="m-0 text-[#334A63] text-[15px] leading-[1.6]">{rt.desc}</p>
@@ -1338,7 +1338,7 @@ export function AgendaThemes() {
                   </span>
                 </div>
 
-                <h2 className="m-0 mb-3 font-extrabold text-[20px] leading-[1.3] text-[#08121E]">
+                <h2 className="m-0 mb-3 font-bold text-[20px] leading-[1.3] text-[#08121E]">
                   {p.question}
                 </h2>
 
@@ -1441,7 +1441,7 @@ export function AgendaCallForSpeakers() {
                   key={col.day}
                   className="p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_12px_30px_rgba(8,18,30,0.06)]"
                 >
-                  <h3 className="m-0 mb-4 text-[#0069B8] font-extrabold text-[20px] leading-snug">{col.day}</h3>
+                  <h3 className="m-0 mb-4 text-[#0069B8] font-bold text-[20px] leading-snug">{col.day}</h3>
                   <ul className="m-0 p-0 list-none space-y-2.5">
                     {col.roles.map((role) => (
                       <li key={role} className="text-[#08121E] font-bold text-[15px] leading-snug">
@@ -1467,7 +1467,7 @@ export function AgendaCallForSpeakers() {
                     idx < 3 ? "col-span-2" : "col-span-3"
                   } max-lg:col-span-1`}
                 >
-                  <h3 className="m-0 mb-2.5 text-[#08121E] font-extrabold text-[20px]">{item.title}</h3>
+                  <h3 className="m-0 mb-2.5 text-[#08121E] font-bold text-[20px]">{item.title}</h3>
                   <p className="m-0 text-[#334A63] text-[15px] leading-[1.6]">{item.desc}</p>
                 </article>
               ))}

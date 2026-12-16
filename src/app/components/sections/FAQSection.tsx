@@ -139,7 +139,7 @@ export function FAQSection() {
                   }}
                   className="grid grid-cols-[1fr_32px] items-center gap-5 min-h-[68px] px-6 cursor-pointer list-none select-none max-sm:gap-3 max-sm:px-2 [&::-webkit-details-marker]:hidden"
                 >
-                  <strong className="text-[#08121E] font-extrabold text-[18px] group-open:text-[#F15928] transition-colors max-sm:text-[16px] leading-snug">
+                  <strong className="text-[#08121E] font-bold text-[18px] group-open:text-[#F15928] transition-colors max-sm:text-[16px] leading-snug">
                     {faq.q}
                   </strong>
                   <i className="text-[#475D75] group-open:text-[#F15928] font-normal not-italic text-right text-xl transition-transform group-open:rotate-45 block">

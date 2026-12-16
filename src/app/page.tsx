@@ -29,7 +29,7 @@ export default function Home() {
       <StatsSection />
       <EcosystemSection />
       <TwoDaysSection />
-      <ThreeDecisionsSection surface="light" />
+      <ThreeDecisionsSection surface="dark" />
       <AgendaSection />
       <SpeakersSection />
       <NetworkingSection />

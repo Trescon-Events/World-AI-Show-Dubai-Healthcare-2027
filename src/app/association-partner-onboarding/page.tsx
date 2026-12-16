@@ -18,7 +18,7 @@ export default function AssociationPartnerOnboardingPage() {
             <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#0069B8] via-[#009EAD] to-[#F15928]" />
 
             <div className="relative z-10 flex flex-col">
-              <span className="text-[#F15928] font-sans text-[11px] font-extrabold uppercase tracking-[0.25em] mb-3">
+              <span className="text-[#F15928] font-sans text-[11px] font-bold uppercase tracking-[0.25em] mb-3">
                 Association Partner Onboarding · Dubai 2027
               </span>
               <h1 className="m-0 text-white font-bold text-[clamp(28px,4vw,42px)] leading-tight tracking-[-0.01em] mb-4">

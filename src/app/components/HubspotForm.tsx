@@ -173,7 +173,7 @@ export default function HubspotForm({ portalId, formId, region = "na1", classNam
     return (
       <div className="flex flex-col items-center justify-center text-center p-8 border border-[#009EAD]/35 rounded-[10px] bg-[#002A4A]/50 min-h-[350px] transition-all duration-300">
         <span className="text-[52px] mb-4">✅</span>
-        <h3 className="m-0 text-white font-extrabold text-[22px] mb-2 uppercase tracking-wide">
+        <h3 className="m-0 text-white font-bold text-[22px] mb-2 uppercase tracking-wide">
           Enquiry Received
         </h3>
         <p className="m-0 text-white/75 text-[15px] max-w-[420px] leading-relaxed">

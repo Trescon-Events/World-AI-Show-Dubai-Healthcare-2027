@@ -22,7 +22,7 @@ const pastSeriesPartnersRow2 = [
 
 export function SponsorsSection() {
   return (
-    <section className="relative py-14 sm:py-16 lg:py-20 bg-[#F7F9FC] overflow-hidden" id="partners">
+    <section className="relative py-10 sm:py-12 lg:py-14 bg-white border-t border-[#CCE1F1] overflow-hidden" id="partners">
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         {/* S10 · Sponsor value & commercial proposition */}
         <h2 className="text-center font-bold text-[#08121E] leading-[1.08] tracking-[-0.02em] text-[clamp(32px,4.2vw,50px)] max-w-[920px] mx-auto">

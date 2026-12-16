@@ -9,7 +9,7 @@ export function ModelViewerSection() {
     <section className="relative py-10 sm:py-12 lg:py-14 bg-[#08121E] overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-6 uppercase tracking-tight font-space-grotesk">
+          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 uppercase tracking-tight font-space-grotesk">
             Interactive <span className="text-[#33B1BD]">3D Floorplan</span>
           </h2>
           <p className="text-white/70 max-w-2xl mx-auto text-lg">

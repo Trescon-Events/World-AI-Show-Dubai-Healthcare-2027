@@ -74,7 +74,7 @@ export function TestimonialsSection() {
 
   return (
     <section
-      className="relative py-[112px] bg-[#08121E] overflow-visible max-sm:py-[72px]"
+      className="relative py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35 overflow-visible"
       id="testimonials"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
@@ -199,7 +199,7 @@ export function TestimonialsSection() {
                 <div className="font-sans text-[10.5px] uppercase tracking-[0.12em] text-[#F7F9FC]/55 mb-1">
                   Organisation
                 </div>
-                <strong className="block text-white font-extrabold text-[26px] tracking-[-0.01em] leading-tight">
+                <strong className="block text-white font-bold text-[26px] tracking-[-0.01em] leading-tight">
                   {active.name}
                 </strong>
                 <span
@@ -266,7 +266,7 @@ export function TestimonialsSection() {
                     }`}
                   />
                 </div>
-                <div className="text-white font-extrabold text-[17px] leading-snug mb-1">
+                <div className="text-white font-bold text-[17px] leading-snug mb-1">
                   {item.name}
                 </div>
                 <div className="text-[#F7F9FC]/60 text-[12px] leading-snug line-clamp-1">

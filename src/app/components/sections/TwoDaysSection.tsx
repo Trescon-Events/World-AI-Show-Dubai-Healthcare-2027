@@ -1,7 +1,5 @@
 "use client";
 
-import { GradientText } from "../Shared";
-
 const days = [
   {
     id: "day-1-card",
@@ -35,7 +33,7 @@ export function TwoDaysSection() {
             data-aos="fade-up"
             className="m-0 font-bold leading-[1.08] tracking-[-0.02em] text-[clamp(30px,4vw,48px)] mb-5 text-[#08121E]"
           >
-            Day 1 gets it approved and reimbursed. <GradientText>Day 2 gets it deployed.</GradientText>
+            Day 1 gets it approved and reimbursed. <span className="text-[#0069B8]">Day 2 gets it deployed.</span>
           </h2>
           <p data-aos="fade-up" data-aos-delay="80" className="m-0 text-[17px] leading-[1.65] max-sm:text-[15.5px] text-[#334A63]">
             Day 1 is the diagnostics day: regulatory approval, imaging AI validated on GCC data, digital pathology and lab economics, precision medicine, and the payer evidence that makes diagnostic AI bankable. Day 2 is care delivery and clinical operations: ambient documentation, population health, claims and revenue cycle, virtual care, mental health, workforce and enterprise procurement.
@@ -55,7 +53,7 @@ export function TwoDaysSection() {
                 <span className="inline-block px-3 py-1 rounded-[4px] border border-[#0069B8]/30 bg-[#0069B8]/10 text-[#0069B8] font-sans text-[11.5px] font-bold uppercase tracking-[0.12em] mb-4">
                   {day.kicker}
                 </span>
-                <h3 className="m-0 mb-4 font-extrabold text-[24px] leading-[1.25] text-[#08121E]">{day.title}</h3>
+                <h3 className="m-0 mb-4 font-bold text-[24px] leading-[1.25] text-[#08121E]">{day.title}</h3>
                 <p className="m-0 mb-7 text-[15.5px] leading-[1.65] text-[#334A63]">{day.body}</p>
               </div>
               <div>

@@ -51,7 +51,7 @@ export function WhatsAppNetworkingContent() {
                 {groups.map((group) => (
                   <div
                     key={group}
-                    className="flex items-center h-[36px] px-[14px] border border-[#0069B8]/40 rounded-[6px] bg-[#002A4A]/50 text-[#CCE1F1] text-[11.5px] font-extrabold uppercase tracking-[0.12em] select-none whitespace-nowrap hover:border-[#009EAD] hover:text-white transition-all duration-200"
+                    className="flex items-center h-[36px] px-[14px] border border-[#0069B8]/40 rounded-[6px] bg-[#002A4A]/50 text-[#CCE1F1] text-[11.5px] font-bold uppercase tracking-[0.12em] select-none whitespace-nowrap hover:border-[#009EAD] hover:text-white transition-all duration-200"
                   >
                     {group}
                   </div>
@@ -87,7 +87,7 @@ export function WhatsAppNetworkingContent() {
             <div 
               className="p-10 rounded-[12px] border border-[#0069B8]/40 bg-[#002A4A]/50 shadow-[0_22px_62px_rgba(0,0,0,0.45)] transition-all duration-300 relative group overflow-hidden max-sm:p-6 hover:border-[#F15928]"
             >
-              <span className="inline-flex items-center gap-2 px-[14px] py-[6px] rounded-[4px] text-[12.5px] font-extrabold bg-[#F15928] text-white mb-6">
+              <span className="inline-flex items-center gap-2 px-[14px] py-[6px] rounded-[4px] text-[12.5px] font-bold bg-[#F15928] text-white mb-6">
                 <img 
                   src="/dubai/healthcare/images/networking/Icon.webp" 
                   alt="Attendees" 
@@ -136,7 +136,7 @@ export function WhatsAppNetworkingContent() {
 
             {/* Card 2: For Sponsors & Exhibitors */}
             <div className="p-10 rounded-[12px] border border-[#0069B8]/40 bg-[#002A4A]/50 shadow-[0_22px_62px_rgba(8,18,30,0.45)] transition-all duration-300 relative group overflow-hidden max-sm:p-6">
-              <span className="inline-flex items-center gap-2 px-[14px] py-[6px] rounded-[4px] text-[12.5px] font-extrabold bg-[#0069B8] text-white mb-6">
+              <span className="inline-flex items-center gap-2 px-[14px] py-[6px] rounded-[4px] text-[12.5px] font-bold bg-[#0069B8] text-white mb-6">
                 <img
                   src="/dubai/healthcare/icons/attendee-app/exhibitor.webp"
                   alt="Sponsors & Exhibitors"

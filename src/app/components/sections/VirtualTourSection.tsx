@@ -30,7 +30,7 @@ export function VirtualTourSection() {
           <div className="inline-flex p-1.5 bg-[#002A4A]/50 border border-[#0069B8]/40 rounded-[6px] shadow-[0_8px_32px_rgba(8,18,30,0.45)] w-full max-w-[500px]">
             <button
               onClick={() => setActiveTab("exhibition")}
-              className={`flex-1 py-3.5 max-sm:py-3 rounded-[4px] text-[14px] max-sm:text-[13px] font-extrabold transition-all duration-300 ${
+              className={`flex-1 py-3.5 max-sm:py-3 rounded-[4px] text-[14px] max-sm:text-[13px] font-bold transition-all duration-300 ${
                 activeTab === "exhibition"
                   ? "bg-[#0069B8] text-white shadow-[0_4px_16px_rgba(0,105,184,0.3)]"
                   : "text-white/70 hover:text-white"
@@ -40,7 +40,7 @@ export function VirtualTourSection() {
             </button>
             <button
               onClick={() => setActiveTab("main-hall")}
-              className={`flex-1 py-3.5 max-sm:py-3 rounded-[4px] text-[14px] max-sm:text-[13px] font-extrabold transition-all duration-300 ${
+              className={`flex-1 py-3.5 max-sm:py-3 rounded-[4px] text-[14px] max-sm:text-[13px] font-bold transition-all duration-300 ${
                 activeTab === "main-hall"
                   ? "bg-[#0069B8] text-white shadow-[0_4px_16px_rgba(0,105,184,0.3)]"
                   : "text-white/70 hover:text-white"

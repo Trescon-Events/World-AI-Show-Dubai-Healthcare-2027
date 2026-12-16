@@ -2,7 +2,7 @@
 
 export function FooterSection() {
   return (
-    <footer className="relative py-12 sm:py-14 pb-8 bg-[#08121E] border-t border-[#009EAD]/35 overflow-visible" id="footer">
+    <footer className="bb-dark-backdrop relative py-12 sm:py-14 pb-8 border-t border-[#009EAD]/35 overflow-visible" id="footer">
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         {/* Footer Top Column Grid */}
         <div className="grid grid-cols-[1.6fr_0.85fr_1fr_0.85fr] gap-[36px] pb-[48px] border-b border-white/25 max-[1080px]:grid-cols-2 max-sm:grid-cols-1 max-sm:gap-[36px]">

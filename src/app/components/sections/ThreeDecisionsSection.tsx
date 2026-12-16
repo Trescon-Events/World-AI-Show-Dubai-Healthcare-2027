@@ -41,8 +41,8 @@ export function ThreeDecisionsSection({
 
   return (
     <section
-      className={`relative py-[96px] max-sm:py-[68px] ${
-        isDark ? "bg-[#08121E] border-t border-[#CCE1F1]" : "bg-white border-t border-[#CCE1F1]"
+      className={`relative py-10 sm:py-12 lg:py-14 ${
+        isDark ? "bg-[#08121E] border-t border-[#0069B8]/35" : "bg-white border-t border-[#CCE1F1]"
       }`}
       id="three-decisions"
     >
@@ -85,7 +85,7 @@ export function ThreeDecisionsSection({
                   {item.key}
                 </span>
                 <h3
-                  className={`m-0 mb-5 font-extrabold text-[20px] leading-[1.35] ${
+                  className={`m-0 mb-5 font-bold text-[20px] leading-[1.35] ${
                     isDark ? "text-white" : "text-[#08121E]"
                   }`}
                 >

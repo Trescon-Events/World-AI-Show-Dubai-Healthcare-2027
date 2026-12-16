@@ -11,7 +11,7 @@ const tresconStats = [
 
 export function OrganizerSection() {
   return (
-    <section className="relative py-10 sm:py-12 lg:py-14 bg-[#08121E] overflow-hidden" id="organizer">
+    <section className="bb-dark-backdrop relative py-10 sm:py-12 lg:py-14 border-t border-[#0069B8]/35 overflow-hidden" id="organizer">
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         {/* S12 · Event by Trescon */}
         <div

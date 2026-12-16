@@ -71,7 +71,7 @@ export function GlobalPopup() {
               <span className="inline-block px-2.5 py-1 rounded-[4px] bg-[#009EAD]/15 border border-[#009EAD]/40 text-[#33B1BD] font-sans text-[10.5px] font-bold uppercase tracking-[0.12em] mb-3">
                 Complimentary · By invitation
               </span>
-              <h3 className="m-0 mb-2.5 text-white font-extrabold text-[20px] leading-snug">
+              <h3 className="m-0 mb-2.5 text-white font-bold text-[20px] leading-snug">
                 Delegate Pass · Complimentary
               </h3>
               <p className="m-0 text-[#CCE1F1] text-[14.5px] leading-[1.6] mb-6">
@@ -93,7 +93,7 @@ export function GlobalPopup() {
               <span className="inline-block px-2.5 py-1 rounded-[4px] bg-[#0069B8]/20 border border-[#0069B8]/40 text-[#CCE1F1] font-sans text-[10.5px] font-bold uppercase tracking-[0.12em] mb-3">
                 Paid · Capped quota
               </span>
-              <h3 className="m-0 mb-2.5 text-white font-extrabold text-[20px] leading-snug">
+              <h3 className="m-0 mb-2.5 text-white font-bold text-[20px] leading-snug">
                 Business Pass · Limited
               </h3>
               <p className="m-0 text-[#CCE1F1] text-[14.5px] leading-[1.6] mb-6">

@@ -2,7 +2,7 @@
 
 export function StandardClosingBand() {
   return (
-    <section className="relative py-9 sm:py-11 lg:py-12 bg-[#08121E] border-t border-[#0069B8]/35 overflow-visible" id="cta">
+    <section className="bb-dark-backdrop relative py-9 sm:py-11 lg:py-12 border-t border-[#0069B8]/35 overflow-visible" id="cta">
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         <div className="bb-tri-bar relative p-12 px-14 max-sm:p-8 rounded-[12px] border border-[#0069B8]/40 bg-[#002A4A]/50 shadow-[0_24px_64px_rgba(0,0,0,0.45)] text-center overflow-hidden">
           <h2 className="m-0 font-bold text-white leading-[1.08] tracking-[-0.02em] text-[clamp(28px,4vw,46px)] max-w-[880px] mx-auto">
