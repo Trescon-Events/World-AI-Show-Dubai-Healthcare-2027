@@ -23,6 +23,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://worldaishow.com"),
   title: "World AI Show – Healthcare & Diagnostics | Dubai · 2–3 June 2027",
   description:
     "The two-day Dubai executive summit where healthcare AI gets approved, reimbursed and bought. 300+ hospital, lab, payer and regulator decision-makers. 2–3 June 2027. Event by Trescon.",
@@ -35,6 +36,20 @@ export const metadata: Metadata = {
     title: "World AI Show – Healthcare & Diagnostics · Dubai · 2–3 June 2027",
     description: "Where healthcare AI gets approved, reimbursed and bought.",
     type: "website",
+    images: [
+      {
+        url: "https://worldaishow.com/assets/img/wais.jpg?v=4",
+        width: 1200,
+        height: 630,
+        alt: "World AI Show – Healthcare & Diagnostics · Dubai · 2–3 June 2027",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "World AI Show – Healthcare & Diagnostics · Dubai · 2–3 June 2027",
+    description: "Where healthcare AI gets approved, reimbursed and bought.",
+    images: ["https://worldaishow.com/assets/img/wais.jpg?v=4"],
   },
 };
 
