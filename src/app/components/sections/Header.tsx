@@ -186,7 +186,7 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
           <Logo />
 
           {/* Desktop Navigation Links */}
-          <div className="flex justify-end gap-[16px] xl:gap-[22px] text-[13.5px] xl:text-[14.5px] font-medium text-[#CCE1F1] max-[1200px]:hidden h-full items-center pr-1">
+          <div className="flex justify-center gap-[18px] xl:gap-[26px] text-[13.5px] xl:text-[14.5px] font-medium text-[#CCE1F1] max-[1200px]:hidden h-full items-center">
             {navItems.map((item) => {
               const isActive = item === currentActiveItem;
               const hasDropdown = Boolean(subMenus[item]);
@@ -217,16 +217,16 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
             })}
           </div>
 
-          {/* Action Buttons — Both Primary Same Design */}
-          <div className="flex items-center gap-[8px] whitespace-nowrap text-[13px] font-semibold max-[1200px]:justify-end max-[1200px]:mr-2 ml-1">
+          {/* Action Buttons — Primary Orange + Secondary Dark Outline */}
+          <div className="flex items-center gap-[10px] whitespace-nowrap text-[13px] font-semibold max-[1200px]:justify-end max-[1200px]:mr-2 ml-1">
             <a
-              className="bb-btn-primary !px-[13px] !py-0 !min-h-0 !h-9 sm:!h-10 !text-[12.5px] max-sm:!px-2.5 max-sm:!text-[11px]"
+              className="bb-btn-primary !px-[15px] !py-0 !min-h-0 !h-9 sm:!h-10 !text-[12.5px] max-sm:!px-2.5 max-sm:!text-[11px]"
               href="/dubai/healthcare/attend/delegate/"
             >
               Apply for Delegate Pass
             </a>
             <a
-              className="bb-btn-primary !px-[13px] !py-0 !min-h-0 !h-9 sm:!h-10 !text-[12.5px] max-sm:!px-2.5 max-sm:!text-[11px] max-[520px]:hidden"
+              className="bb-btn-outline-dark !px-[15px] !py-0 !min-h-0 !h-9 sm:!h-10 !text-[12.5px] max-sm:!px-2.5 max-sm:!text-[11px] max-[520px]:hidden"
               href="/dubai/healthcare/sponsorship-enquiry/"
             >
               Enquire for Sponsorship
