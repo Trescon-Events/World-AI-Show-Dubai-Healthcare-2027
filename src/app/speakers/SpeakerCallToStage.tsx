@@ -11,7 +11,7 @@ export function SpeakerCallToStage() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#08121E]/40 via-transparent to-transparent pointer-events-none z-1" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/dubai/healthcare/images/agenda/accelerating-malaysia-audience.webp"
+              src="/dubai/healthcare/images/wais-dubai/speakers-audience.jpg"
               alt="Speaker presenting on stage at World AI Show Dubai"
               className="w-full h-[340px] md:h-[420px] filter saturate-[0.96] brightness-[0.96]"
               style={{ objectFit: "cover", objectPosition: "top" }}

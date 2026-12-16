@@ -65,7 +65,7 @@ export default function NetworkingPage() {
           </>
         }
         standfirst="Every day is built for meetings: hosted introductions at the stands, closed-door roundtables, a VIP breakfast each morning and live demos in every networking block."
-        image="/dubai/healthcare/images/networking/networking-hero-bg.webp"
+        image="/dubai/healthcare/images/wais-dubai/networking-overview-hero.jpg"
       >
         <HeroButtons />
       </PageHero>

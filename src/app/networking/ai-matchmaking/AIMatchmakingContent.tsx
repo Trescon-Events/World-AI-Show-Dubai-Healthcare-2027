@@ -27,7 +27,7 @@ export function AIMatchmakingContent() {
           </>
         }
         standfirst="Tell us your role, your day and your pillars. Matchmaking suggests the connections most likely to matter, and our team turns the best into in-person introductions."
-        image="/dubai/healthcare/images/networking/ai-matchmaking-bg.webp"
+        image="/dubai/healthcare/images/wais-dubai/networking-matchmaking-hero.jpg"
       />
 
       <Section surface="light" id="how-it-works" title={<>How it <span className="text-[#0069B8]">works.</span></>}>

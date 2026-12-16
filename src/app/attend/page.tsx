@@ -72,7 +72,7 @@ function Hero({
       id={id}
       className="relative min-h-[480px] flex items-center page-hero-subnav-top pb-[64px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[400px] max-sm:pb-[48px]"
       style={{
-        backgroundImage: `linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 55%, rgba(8, 18, 30, 0.22) 100%), url("/dubai/healthcare/images/Attend/${image}")`,
+        backgroundImage: `linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 55%, rgba(8, 18, 30, 0.22) 100%), url("${image.startsWith("/") ? image : `/dubai/healthcare/images/Attend/${image}`}")`,
       }}
     >
       <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
@@ -351,7 +351,7 @@ export function AttendOverviewSection() {
     <>
       <Hero
         id="overview"
-        image="Overview-banner.webp"
+        image="/dubai/healthcare/images/wais-dubai/attend-overview-hero.jpg"
         eyebrow="Attend · 2–3 June 2027 · Dubai"
         title={<>One venue. Two days. <span className="text-[#33B1BD]">Three decisions.</span></>}
         text="Healthcare AI is live in the UAE, but federal product registration is only the starting line. Algorithms validated abroad still stall against local clinical validation, emirate AI governance, payer evidence and enterprise procurement."
@@ -458,7 +458,7 @@ export function AttendDelegateSection() {
         className="bb-dark-backdrop relative page-hero-subnav-top pb-14 overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat"
         style={{
           backgroundImage:
-            'linear-gradient(96deg, rgba(8, 18, 30, 0.95) 0%, rgba(8, 18, 30, 0.88) 55%, rgba(8, 18, 30, 0.78) 100%), url("/dubai/healthcare/images/Attend/Delegates-banner.webp")',
+            'linear-gradient(96deg, rgba(8, 18, 30, 0.95) 0%, rgba(8, 18, 30, 0.88) 55%, rgba(8, 18, 30, 0.78) 100%), url("/dubai/healthcare/images/wais-dubai/attend-delegate-hero.jpg")',
         }}
       >
         <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
@@ -714,7 +714,7 @@ export function AttendSponsorSection() {
   return (
     <>
       <Hero
-        image="Sponsor-banner.webp"
+        image="/dubai/healthcare/images/wais-dubai/attend-sponsor-hero.jpg"
         eyebrow="Sponsor & Exhibit"
         title={<>Meetings with named buyers, <span className="text-[#33B1BD]">not just a stand.</span></>}
         text="Middle East hospital groups, reference labs and payers are deciding now which healthcare AI they will approve, reimburse and buy for 2027–28. World AI Show – Healthcare & Diagnostics puts your team directly in front of those named buyers."
@@ -866,7 +866,7 @@ export function AttendMediaPartnerSection() {
           <div className="relative overflow-hidden rounded-[12px] border border-[#0069B8]/40 bg-[#002A4A]/50 max-h-[380px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/dubai/healthcare/images/Attend/Media-banner.webp"
+              src="/dubai/healthcare/images/wais-dubai/attend-media-hero.jpg"
               alt="Press interview on the World AI Show summit floor"
               className="w-full h-[320px] sm:h-[360px] object-cover object-center"
             />
@@ -1042,7 +1042,7 @@ export function AttendAssociationPartnerSection() {
   return (
     <>
       <Hero
-        image="Association-banner.webp"
+        image="/dubai/healthcare/images/wais-dubai/attend-association-hero.jpg"
         eyebrow="Association & Ecosystem Partners"
         title={<>Bring your members and your mandate <span className="text-[#33B1BD]">into the room.</span></>}
         text="We work with associations, health authorities and public institutions across the GCC to put their members in front of the regulators, payers and hospital groups shaping healthcare AI."

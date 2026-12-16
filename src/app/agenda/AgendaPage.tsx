@@ -714,7 +714,7 @@ export function AgendaPage() {
         className="relative min-h-[480px] flex items-center page-hero-subnav-top pb-[64px] overflow-hidden bg-cover bg-[position:center_center] bg-no-repeat max-sm:min-h-[400px] max-sm:pb-[48px]"
         style={{
           backgroundImage:
-            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.68) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/agenda/agenda-hero-dubai-2027.jpg")',
+            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.68) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/wais-dubai/agenda-overview-hero.jpg")',
         }}
       >
         <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
@@ -924,7 +924,7 @@ export function AgendaVision() {
         className="relative min-h-[540px] flex items-end px-[max(16px,calc((100vw-1320px)/2+40px))] page-hero-subnav-top pb-[76px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[440px] max-sm:px-[16px] max-sm:pb-[56px]"
         style={{
           backgroundImage:
-            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/agenda/the-2030-vision-hero.webp")',
+            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/wais-dubai/partners-hero.jpg")',
         }}
       >
         <div className="relative z-10 w-full max-w-[900px]">
@@ -1096,7 +1096,7 @@ export function AgendaLiveTimeline() {
         className="relative min-h-[500px] flex items-end px-[max(16px,calc((100vw-1320px)/2+40px))] page-hero-subnav-top pb-[72px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[420px] max-sm:px-[16px] max-sm:pb-[52px]"
         style={{
           backgroundImage:
-            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/agenda/Agenda-hero.webp")',
+            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/wais-dubai/agenda-days-hero.jpg")',
         }}
       >
         <div className="relative z-10 w-full max-w-[880px]">
@@ -1289,7 +1289,7 @@ export function AgendaThemes() {
         className="relative min-h-[500px] flex items-end px-[max(16px,calc((100vw-1320px)/2+40px))] page-hero-subnav-top pb-[72px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[420px] max-sm:px-[16px] max-sm:pb-[52px]"
         style={{
           backgroundImage:
-            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.62) 52%, rgba(8, 18, 30, 0.22) 100%), url("/dubai/healthcare/images/agenda/Themes-hero.webp")',
+            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.62) 52%, rgba(8, 18, 30, 0.22) 100%), url("/dubai/healthcare/images/wais-dubai/agenda-pillars-hero.jpg")',
         }}
       >
         <div className="relative z-10 w-full max-w-[860px]">
@@ -1393,7 +1393,7 @@ export function AgendaCallForSpeakers() {
         className="relative min-h-[520px] flex items-end px-[max(16px,calc((100vw-1320px)/2+40px))] page-hero-subnav-top pb-[72px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[440px] max-sm:px-[16px] max-sm:pb-[52px]"
         style={{
           backgroundImage:
-            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/agenda/Call-for-speakers-hero.webp")',
+            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/wais-dubai/agenda-call-speakers-hero.jpg")',
         }}
       >
         <div className="relative z-10 w-full max-w-[880px]">

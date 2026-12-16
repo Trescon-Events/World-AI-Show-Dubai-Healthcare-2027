@@ -60,7 +60,7 @@ export function WhyDubaiSection() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/dubai/healthcare/images/agenda/agenda-hero-dubai-2027.jpg"
+              src="/dubai/healthcare/images/wais-dubai/agenda-overview-hero.jpg"
               alt="Dubai Healthcare AI Summit"
               className="absolute inset-0 w-full h-full object-cover opacity-65"
               loading="lazy"

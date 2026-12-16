@@ -26,7 +26,7 @@ export function AttendeeAppContent() {
           </>
         }
         standfirst="Your guide in Dubai on 2–3 June: your agenda, your roundtable, the people you want to meet and your contacts in one place."
-        image="/dubai/healthcare/images/networking/attendee-app-hero-bg.webp"
+        image="/dubai/healthcare/images/wais-dubai/networking-app-hero.jpg"
       >
         <HeroButtons />
       </PageHero>
