@@ -2,12 +2,6 @@
 
 import { Button } from "../Shared";
 
-const metaChips = [
-  "Wed 2 – Thu 3 June 2027",
-  "08:30 – 17:15",
-  "Dubai, UAE · Venue TBC",
-];
-
 export function HeroSection() {
   return (
     <section
@@ -51,15 +45,6 @@ export function HeroSection() {
           />
         </div>
 
-        {/* Kicker Badge */}
-        <span
-          data-aos="fade-down"
-          data-aos-delay="50"
-          className="inline-flex items-center px-3 py-1 rounded-[4px] border border-[#009EAD]/45 bg-[#002A4A]/65 text-[#33B1BD] font-sans text-[10.5px] uppercase tracking-[0.14em] font-bold mb-4"
-        >
-          World AI Show Industry Series · Healthcare &amp; Diagnostics
-        </span>
-
         {/* Hero Title */}
         <h1
           data-aos="fade-up"
@@ -79,35 +64,80 @@ export function HeroSection() {
           One venue, two days, three decisions.
         </p>
 
-        {/* Meta Chips */}
+        {/* Date & Location Strip (BRAND_GUIDELINES.md §3B) */}
         <div
           data-aos="fade-up"
-          data-aos-delay="210"
-          className="flex flex-wrap items-center gap-2.5 mb-6"
+          data-aos-delay="180"
+          className="flex flex-wrap items-center gap-4 text-[#E5F0F8] font-sans text-[15px] sm:text-[16px] lg:text-[17px] leading-relaxed tabular-nums mb-7"
         >
-          {metaChips.map((chip) => (
-            <span
-              key={chip}
-              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-[4px] border border-[#0069B8]/40 bg-[#002A4A]/70 text-[#F7F9FC] font-sans text-[12.5px] font-semibold tracking-[0.2px] tabular-nums"
+          <span className="inline-flex items-center gap-2">
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#33B1BD"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-[#33B1BD] shrink-0" aria-hidden="true" />
-              {chip}
-            </span>
-          ))}
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>2–3 June 2027</span>
+          </span>
+
+          <span className="w-px h-4 bg-white/25" aria-hidden="true" />
+
+          <span className="inline-flex items-center gap-2">
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#33B1BD"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Dubai, UAE</span>
+          </span>
         </div>
 
-        {/* Hero CTA Actions */}
+        {/* Hero CTA Actions (BRAND_GUIDELINES.md §5A: Primary Orange + Text Link CTA) */}
         <div
           data-aos="fade-up"
-          data-aos-delay="250"
-          className="flex flex-wrap gap-3.5 max-sm:flex-col max-sm:w-full max-sm:max-w-[340px]"
+          data-aos-delay="230"
+          className="flex flex-wrap items-center gap-7 max-sm:flex-col max-sm:items-start max-sm:gap-5"
         >
-          <Button href="/dubai/healthcare/attend/delegate/" showArrow={false}>
+          <Button href="/dubai/healthcare/attend/delegate/" showArrow={true}>
             Apply for Delegate Pass
           </Button>
-          <Button href="/dubai/healthcare/sponsorship-enquiry/" variant="outline" showArrow={false}>
-            Enquire for Sponsorship
-          </Button>
+          <a
+            href="/dubai/healthcare/sponsorship-enquiry/"
+            className="group inline-flex items-center gap-2 pb-1.5 text-white text-[15px] sm:text-[16px] font-semibold leading-none border-b-[1.5px] border-white/80 hover:text-[#66C5CE] hover:border-[#66C5CE] transition-colors duration-200 whitespace-nowrap"
+          >
+            <span>Enquire for Sponsorship</span>
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-4 h-4 bb-btn-arrow"
+              aria-hidden="true"
+            >
+              <path d="M3.33334 8H12.6667" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M8.66666 4L12.6667 8L8.66666 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </a>
         </div>
       </div>
 
