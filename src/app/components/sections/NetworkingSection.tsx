@@ -109,47 +109,21 @@ export function NetworkingSection() {
           </div>
         </div>
 
-        {/* Part 3 · Two Ways Into the Room */}
+        {/* Part 3 · Business Pass (Paid option only per Home Page feedback) */}
         <div id="two-ways">
           <div className="text-center mb-10">
             <h3 className="m-0 text-[#08121E] font-bold text-[clamp(28px,3.8vw,44px)] leading-[1.08] tracking-[-0.02em]">
-              Two ways into <GradientText>the room.</GradientText>
+              Reserve your <span className="text-[#0069B8]">Business Pass.</span>
             </h3>
           </div>
 
-          <div className="grid grid-cols-2 gap-6 overflow-visible max-[980px]:grid-cols-1">
-            {/* Door 1: Delegate Pass (Complimentary) */}
+          <div className="max-w-[760px] mx-auto">
             <div
-              data-aos="fade-right"
-              className="group relative flex flex-col justify-between p-8 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_14px_38px_rgba(8,18,30,0.06)] overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#F15928]"
+              data-aos="fade-up"
+              className="bb-accent-bar group relative flex flex-col justify-between p-8 sm:p-10 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_14px_38px_rgba(8,18,30,0.06)] overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#0069B8]"
             >
-              <div className="pointer-events-none absolute inset-x-0 top-0 h-[4px] bg-[#F15928]" />
               <div>
-                <span className="inline-block px-3 py-1 rounded-[4px] bg-[#F15928]/10 border border-[#F15928]/35 text-[#F15928] font-sans text-[11px] font-bold uppercase tracking-[0.12em] mb-4">
-                  Complimentary · By invitation
-                </span>
-                <h4 className="m-0 mb-3 text-[#08121E] font-bold text-[24px] leading-[1.2]">
-                  Delegate Pass
-                </h4>
-                <p className="m-0 text-[#334A63] text-[15.5px] leading-[1.65] mb-7">
-                  For hospital, lab, payer and regulator leaders with an active clinical, diagnostic, regulatory, reimbursement or procurement mandate. Complimentary, by invitation, and vetted.
-                </p>
-              </div>
-              <div>
-                <a href="/dubai/healthcare/attend/delegate/" className="bb-btn-primary">
-                  Apply for Delegate Pass <span className="bb-btn-arrow">→</span>
-                </a>
-              </div>
-            </div>
-
-            {/* Door 2: Business Pass (Paid) */}
-            <div
-              data-aos="fade-left"
-              className="group relative flex flex-col justify-between p-8 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_14px_38px_rgba(8,18,30,0.06)] overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#009EAD]"
-            >
-              <div className="pointer-events-none absolute inset-x-0 top-0 h-[4px] bg-[#009EAD]" />
-              <div>
-                <span className="inline-block px-3 py-1 rounded-[4px] bg-[#009EAD]/12 border border-[#009EAD]/35 text-[#0069B8] font-sans text-[11px] font-bold uppercase tracking-[0.12em] mb-4">
+                <span className="inline-block px-3 py-1 rounded-[4px] bg-[#E5F0F8] border border-[#CCE1F1] text-[#0069B8] font-sans text-[11px] font-bold uppercase tracking-[0.12em] mb-4">
                   Paid · Strictly capped quota
                 </span>
                 <h4 className="m-0 mb-3 text-[#08121E] font-bold text-[24px] leading-[1.2]">
@@ -159,9 +133,12 @@ export function NetworkingSection() {
                   For healthcare AI vendors, imaging and IVD providers, integrators and consultancies. Paid, with a capped quota to protect the buyer ratio.
                 </p>
               </div>
-              <div className="flex flex-wrap items-center gap-3">
-                <a href="/dubai/healthcare/attend/#two-ways" className="bb-btn-outline-light">
+              <div className="flex flex-wrap items-center gap-4">
+                <a href="/dubai/healthcare/attend/#two-ways" className="bb-btn-primary">
                   Book a Business Pass <span className="bb-btn-arrow">→</span>
+                </a>
+                <a href="/dubai/healthcare/sponsorship-enquiry/" className="bb-btn-outline-light">
+                  Enquire for Sponsorship <span className="bb-btn-arrow">→</span>
                 </a>
               </div>
             </div>

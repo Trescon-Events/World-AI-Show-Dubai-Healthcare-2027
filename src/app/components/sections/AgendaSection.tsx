@@ -248,46 +248,59 @@ export function AgendaSection({
           })}
         </div>
 
-        {/* Button under Five Pillars */}
-        {!showDetailedPillarMeta && (
-          <div className="mt-10 flex justify-center">
-            <a href="/dubai/healthcare/agenda/themes/" className="bb-btn-primary">
-              Explore the pillars <span className="bb-btn-arrow">→</span>
-            </a>
-          </div>
-        )}
-
-        {/* S6 · Programme at a glance (6 Tiles — replaces old 6-part block methodology) */}
+        {/* S6 · Programme at a glance (Dark 6-Card Isometric Grid per Home Page feedback) */}
         {showSixBlocks && (
-          <div className="mt-20 pt-16 border-t border-[#0069B8]/20">
+          <div className="mt-16 -mx-4 sm:-mx-8 lg:-mx-10 px-4 sm:px-8 lg:px-10 py-14 sm:py-16 rounded-[12px] bb-dark-backdrop border border-[#0069B8]/35">
             <div className="text-center mb-10">
-              <span className="inline-block font-sans text-[12px] uppercase tracking-[0.14em] text-[#0069B8] font-bold mb-2">
+              <span className="inline-block font-sans text-[12px] uppercase tracking-[0.14em] text-[#33B1BD] font-bold mb-2">
                 Programme at a glance
               </span>
-              <h3 className="m-0 text-center font-bold text-[#08121E] leading-[1.08] tracking-[-0.02em] text-[clamp(28px,3.8vw,44px)]">
-                Built to turn conversation into <GradientText>pipeline.</GradientText>
+              <h3 className="m-0 text-center font-bold text-white leading-[1.08] tracking-[-0.02em] text-[clamp(28px,3.8vw,44px)]">
+                Built to turn conversation into <span className="text-[#33B1BD]">pipeline.</span>
               </h3>
             </div>
 
-            <div className="grid grid-cols-3 gap-4 max-lg:grid-cols-2 max-sm:grid-cols-1">
-              {programmeAtAGlanceTiles.map((tile, idx) => (
-                <div
-                  key={tile.title}
-                  data-aos="fade-up"
-                  data-aos-delay={String((idx % 4) * 70)}
-                  className="p-6 rounded-[8px] border border-[#CCE1F1] bg-white shadow-[0_10px_28px_rgba(8,18,30,0.05)] hover:-translate-y-0.5 hover:border-[#009EAD] transition-all duration-300"
-                >
-                  <strong className="block text-[#F15928] font-bold text-[32px] leading-none tabular-nums mb-2">
-                    {tile.num}
-                  </strong>
-                  <h4 className="m-0 mb-1 text-[#08121E] font-bold text-[16.5px] leading-snug">
-                    {tile.title}
-                  </h4>
-                  <p className="m-0 text-[#475D75] text-[13.5px] leading-[1.5]">
-                    {tile.desc}
-                  </p>
-                </div>
-              ))}
+            <div className="grid grid-cols-3 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
+              {programmeAtAGlanceTiles.map((tile, idx) => {
+                const icons = [
+                  "/dubai/healthcare/images/programme/prog-01-panels.png",
+                  "/dubai/healthcare/images/programme/prog-02-keynotes.png",
+                  "/dubai/healthcare/images/programme/prog-03-cases.png",
+                  "/dubai/healthcare/images/programme/prog-04-roundtables.png",
+                  "/dubai/healthcare/images/programme/prog-05-breakfasts.png",
+                  "/dubai/healthcare/images/programme/prog-06-pitches.png",
+                ];
+                return (
+                  <div
+                    key={tile.title}
+                    data-aos="fade-up"
+                    data-aos-delay={String((idx % 3) * 70)}
+                    className="group relative flex items-center justify-between gap-4 p-6 rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 shadow-[0_18px_40px_rgba(0,0,0,0.35)] hover:-translate-y-0.5 hover:border-[#009EAD] transition-all duration-300 overflow-hidden"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <strong className="block text-[#F15928] font-bold text-[34px] leading-none tabular-nums mb-2.5">
+                        {tile.num}
+                      </strong>
+                      <h4 className="m-0 mb-1.5 text-white font-bold text-[16.5px] leading-snug">
+                        {tile.title}
+                      </h4>
+                      <p className="m-0 text-[#CCE1F1] text-[13.5px] leading-[1.5]">
+                        {tile.desc}
+                      </p>
+                    </div>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={icons[idx] ?? icons[0]}
+                      alt=""
+                      width={96}
+                      height={96}
+                      className="w-[88px] h-[88px] sm:w-[96px] sm:h-[96px] shrink-0 rounded-[8px] object-cover group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy"
+                      aria-hidden="true"
+                    />
+                  </div>
+                );
+              })}
             </div>
           </div>
         )}

@@ -3,6 +3,7 @@ import { Header } from "./components/sections/Header";
 import { HeroSection } from "./components/sections/HeroSection";
 import { StatsSection } from "./components/sections/StatsSection";
 import { EcosystemSectionDemo as EcosystemSection } from "./components/sections/EcosystemSectionDemo";
+import { WhyDubaiSection } from "./components/sections/WhyDubaiSection";
 import { TwoDaysSection } from "./components/sections/TwoDaysSection";
 import { ThreeDecisionsSection } from "./components/sections/ThreeDecisionsSection";
 import { AgendaSection } from "./components/sections/AgendaSection";
@@ -29,7 +30,8 @@ export default function Home() {
       <StatsSection />
       <EcosystemSection />
       <TwoDaysSection />
-      <ThreeDecisionsSection surface="dark" />
+      <ThreeDecisionsSection surface="light" />
+      <WhyDubaiSection />
       <AgendaSection />
       <SpeakersSection />
       <NetworkingSection />

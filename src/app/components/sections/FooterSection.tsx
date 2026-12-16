@@ -40,9 +40,6 @@ export function FooterSection() {
             <a href="/dubai/healthcare/speakers/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
               Speakers
             </a>
-            <a href="/dubai/healthcare/agenda/the-2030-vision/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Why Dubai, Why June
-            </a>
           </div>
 
           {/* Column 2: Attend */}

@@ -24,7 +24,7 @@ const verifiedBenchmarks: BenchmarkCardData[] = [
     headline: "USD 135B",
     desc: "GCC healthcare spending projected by 2027, with the MENA healthcare AI market growing at a 43% CAGR.",
     source: "Frost & Sullivan / MENA Healthcare AI Market Analysis",
-    image: "/dubai/healthcare/images/benchmarks/benchmark-01-healthcare.jpg",
+    image: "/dubai/healthcare/images/benchmarks/benchmark-01-healthcare-v2.png",
     bars: [
       {
         name: "MENA healthcare AI annual growth (CAGR)",
@@ -40,7 +40,7 @@ const verifiedBenchmarks: BenchmarkCardData[] = [
     headline: "2×",
     desc: "AI stroke imaging triage across 107 hospitals doubled access to time-critical thrombectomy.",
     source: "The Lancet Digital Health",
-    image: "/dubai/healthcare/images/benchmarks/benchmark-02-healthcare.jpg",
+    image: "/dubai/healthcare/images/benchmarks/benchmark-02-healthcare-v2.png",
     bars: [
       {
         name: "Patient access to thrombectomy (107 hospitals)",
@@ -56,7 +56,7 @@ const verifiedBenchmarks: BenchmarkCardData[] = [
     headline: "50%+",
     desc: "Of physicians’ working week goes on indirect tasks, EHR documentation and paperwork, driving ambient AI adoption.",
     source: "American Medical Association Organizational Biopsy",
-    image: "/dubai/healthcare/images/benchmarks/benchmark-03-healthcare.jpg",
+    image: "/dubai/healthcare/images/benchmarks/benchmark-03-healthcare-v2.png",
     bars: [
       {
         name: "Share of physician working week on indirect tasks",
@@ -97,11 +97,11 @@ function BenchmarkCard({ card, index }: { card: BenchmarkCardData; index: number
           {card.headline}
         </strong>
 
-        <div className="relative w-full h-[168px] mb-4 overflow-hidden rounded-[8px] bg-[#08121E]/60 flex items-center justify-center">
+        <div className="relative w-full h-[176px] mb-4 overflow-hidden rounded-[8px] bg-[#08121E] flex items-center justify-center">
           <img
             src={card.image}
             alt={card.headline}
-            className="w-full h-full object-contain object-center group-hover:scale-[1.03] transition-transform duration-500"
+            className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
             loading="lazy"
           />
         </div>
@@ -160,7 +160,7 @@ export function EcosystemSectionDemo() {
           <p
             data-aos="fade-up"
             data-aos-delay="80"
-            className="m-0 text-[#CCE1F1] text-[17.5px] leading-[1.65] max-sm:text-[15.5px]"
+            className="m-0 border-l-[3px] border-[#009EAD] pl-5 text-white font-semibold text-[19px] sm:text-[22px] leading-[1.48] tracking-[-0.015em]"
           >
             Healthcare AI is live in the UAE, but federal product registration is only the starting line. Algorithms validated abroad still stall against local clinical validation, emirate AI governance, payer evidence and enterprise procurement.
           </p>

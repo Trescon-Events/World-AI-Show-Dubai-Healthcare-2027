@@ -7,7 +7,7 @@ import { Logo } from "../Shared";
 const navItems = ["Home", "Agenda", "Speakers", "Attend", "Partner", "Networking"];
 
 const subMenus: Record<string, string[]> = {
-  Agenda: ["Overview", "Day 1 · Diagnostics", "Day 2 · Care Delivery", "Five Pillars", "Why Dubai, Why June", "Call for Speakers"],
+  Agenda: ["Overview", "Day 1 · Diagnostics", "Day 2 · Care Delivery", "Five Pillars", "Call for Speakers"],
   Attend: ["Overview", "Delegate Pass", "Sponsor & Exhibit", "Media Partner", "Association & Ecosystem Partner"],
   Networking: ["Overview", "Attendee App", "AI Matchmaking", "Photo Gallery"],
 };

@@ -439,90 +439,230 @@ export function AttendOverviewSection() {
   );
 }
 
-/* ---------- Delegate Pass ---------- */
+/* ---------- Delegate Pass (Paid Super Early Bird layout per attend page.docx) ---------- */
 
-const eligibleRoles = [
-  "Hospital group C-suite and CNOs",
-  "Radiology and pathology chiefs",
-  "Lab and genomics heads",
-  "CIOs and CMIOs",
-  "Payer CMOs and heads of claims",
-  "Procurement and biomedical heads",
-  "Clinical service heads",
-  "Government health regulators",
-];
-
-const passInclusions = [
-  "Full stage programme for your day",
-  "Closed-door roundtable seat, subject to availability",
-  "Hosted introductions to the providers you choose",
-  "Live demos and Innovation Showcase",
-  "Lunch, coffee and the attendee app",
+const delegatePassIncludes = [
+  { stat: "2 days", title: "The full programme", desc: "Every keynote, panel and case study on Day 1 and Day 2." },
+  { stat: "60+", title: "Speakers and hosted VIPs", desc: "Including 10 keynotes and fireside chats across the two days." },
+  { stat: "6 + 8", title: "Buyer panels and case studies", desc: "Real deployments, each with its regulatory status and measured result." },
+  { stat: "10", title: "Innovation Showcase pitches", desc: "Short, structured pitches of new healthcare AI, five each day." },
+  { stat: "Live", title: "Exhibition and demos", desc: "Stands and start-up pods with live demos, open on both days." },
+  { stat: "300+", title: "Networking with decision-makers", desc: "Networking lunch and coffee breaks with hospital, lab, payer and regulatory leaders." },
 ];
 
 export function AttendDelegateSection() {
   return (
     <>
-      <Hero
-        image="Delegates-banner.webp"
-        eyebrow="Delegate Pass · Complimentary"
-        title={<>Your seat where <span className="text-[#33B1BD]">healthcare AI gets decided.</span></>}
-        text="The Delegate Pass is complimentary and by invitation for senior hospital, laboratory, genomics, nursing, operations, payer and regulatory leaders with an active mandate to approve, fund or deploy healthcare AI."
+      {/* 1. Hero & Featured Ticket Pricing Section */}
+      <section
+        className="bb-dark-backdrop relative page-hero-subnav-top pb-14 overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat"
+        style={{
+          backgroundImage:
+            'linear-gradient(96deg, rgba(8, 18, 30, 0.95) 0%, rgba(8, 18, 30, 0.88) 55%, rgba(8, 18, 30, 0.78) 100%), url("/dubai/healthcare/images/Attend/Delegates-banner.webp")',
+        }}
       >
-        <ArrowButton href="#delegate-application">Apply for your Delegate Pass</ArrowButton>
-      </Hero>
+        <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
+          <div className="grid grid-cols-[1.08fr_0.92fr] gap-10 items-start max-lg:grid-cols-1">
+            {/* Left: Hero Copy + Info Pills + Pricing Timeline */}
+            <div className="pt-2">
+              <p className="m-0 mb-3 text-[#33B1BD] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">
+                Delegate Pass · World AI Show – Healthcare &amp; Diagnostics
+              </p>
+              <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] text-balance mb-5">
+                Two days where healthcare AI gets{" "}
+                <span className="text-[#33B1BD]">approved, reimbursed and bought.</span>
+              </h1>
+              <p className="m-0 mb-7 text-[#CCE1F1] text-[16.5px] leading-[1.65] max-w-[600px]">
+                One pass gets you into every session, the exhibition and the networking on both days, alongside 300+ decision-makers from hospital groups, labs, payers and regulators.
+              </p>
 
-      <Section surface="light" title={<>Choose your <span className="text-[#0069B8]">day</span></>}>
-        <CardGrid
-          cols={2}
-          light
-          items={[
-            { title: "Day 1 · Wed 2 June", text: "Diagnostics. For radiology, pathology, genomics, regulators and payers." },
-            { title: "Day 2 · Thu 3 June", text: "Care delivery. For operations, nursing, finance, digital health and procurement." },
-          ]}
-        />
-        <p className="mt-6 mb-0 text-[#334A63] text-[16px] leading-[1.6]">
-          Many hospital groups send different leaders on each day. Apply for the day that matches your role, or both.
-        </p>
-      </Section>
+              {/* 2 Info Pill Boxes */}
+              <div className="grid grid-cols-2 gap-3.5 max-w-[540px] mb-7 max-sm:grid-cols-1">
+                <div className="p-4 rounded-[8px] border border-[#0069B8]/45 bg-[#002A4A]/65">
+                  <strong className="block text-white font-bold text-[15px] leading-snug">
+                    Wed 2 – Thu 3 June 2027
+                  </strong>
+                  <span className="block mt-0.5 text-[#CCE1F1] text-[13px]">08:30–17:15 each day</span>
+                </div>
+                <div className="p-4 rounded-[8px] border border-[#0069B8]/45 bg-[#002A4A]/65">
+                  <strong className="block text-white font-bold text-[15px] leading-snug">
+                    Dubai, UAE
+                  </strong>
+                  <span className="block mt-0.5 text-[#CCE1F1] text-[13px]">Venue to be announced</span>
+                </div>
+              </div>
 
-      <Section surface="white" title={<>Who it <span className="text-[#0069B8]">is for</span></>}>
-        <TagList items={eligibleRoles} light />
-      </Section>
+              {/* 2-Segment Pricing Timeline Bar */}
+              <div className="grid grid-cols-2 rounded-[8px] overflow-hidden border border-[#0069B8]/50 max-w-[540px] max-sm:grid-cols-1">
+                <div className="p-4 bg-[#0069B8] text-white">
+                  <span className="block text-[#CCECEF] text-[11px] font-bold uppercase tracking-[0.12em]">
+                    Now · until [date TBC]
+                  </span>
+                  <strong className="block mt-1 text-white font-bold text-[15px]">
+                    Super Early Bird · US$299
+                  </strong>
+                </div>
+                <div className="p-4 bg-[#002A4A]/80 text-[#CCE1F1]">
+                  <span className="block text-[#99C3E3] text-[11px] font-bold uppercase tracking-[0.12em]">
+                    After Super Early Bird
+                  </span>
+                  <strong className="block mt-1 text-white/90 font-bold text-[15px]">
+                    Standard · US$499
+                  </strong>
+                </div>
+              </div>
+            </div>
 
-      <Section title={<>What your pass <span className="text-[#33B1BD]">includes</span></>}>
-        <CheckList items={passInclusions} />
-      </Section>
+            {/* Right: Featured White Ticket Card (Ticket-Stub Styling) */}
+            <div className="rounded-[12px] overflow-hidden bg-white text-[#08121E] shadow-[0_24px_64px_rgba(0,0,0,0.45)] border border-[#CCE1F1]">
+              {/* Blue Header Bar */}
+              <div className="flex items-center justify-between gap-3 px-6 py-4 bg-[#0069B8] text-white">
+                <span className="font-display font-bold text-[18px]">Delegate Pass</span>
+                <span className="px-3 py-1 rounded-[4px] bg-[#F15928] text-white font-sans text-[11px] font-bold uppercase tracking-[0.12em]">
+                  Super Early Bird
+                </span>
+              </div>
 
-      <Section surface="light" title={<>How it <span className="text-[#0069B8]">works</span></>}>
-        <div className="grid grid-cols-3 gap-4 max-[980px]:grid-cols-1">
-          {[
-            { t: "1 · Apply", d: "Tell us your role and the AI decisions you own." },
-            { t: "2 · Review", d: "We check for an active mandate." },
-            { t: "3 · Confirm", d: "Receive your pass and app access." },
-          ].map((s) => (
-            <Card key={s.t} light item={{ title: s.t, text: s.d }} />
+              {/* Price Block */}
+              <div className="px-6 pt-6 pb-5">
+                <span className="block text-[#475D75] text-[12px] font-bold uppercase tracking-[0.12em] mb-2">
+                  Full access · both days
+                </span>
+                <div className="flex items-baseline gap-3 mb-3">
+                  <strong className="font-display font-bold text-[44px] leading-none text-[#08121E] tabular-nums">
+                    US$299
+                  </strong>
+                  <span className="text-[#475D75] text-[20px] font-semibold line-through tabular-nums">
+                    US$499
+                  </span>
+                </div>
+                <span className="inline-block px-3 py-1 rounded-[4px] bg-[#FEEEE9] text-[#C14720] text-[12.5px] font-bold">
+                  You save US$200 · ends [date TBC]
+                </span>
+              </div>
+
+              {/* Ticket-Stub Dashed Divider with Semicircular Cutouts */}
+              <div className="relative flex items-center my-1">
+                <span className="w-4 h-8 rounded-r-full bg-[#08121E] -ml-[1px] shrink-0" aria-hidden="true" />
+                <div className="flex-1 border-t-2 border-dashed border-[#CCE1F1] mx-2" />
+                <span className="w-4 h-8 rounded-l-full bg-[#08121E] -mr-[1px] shrink-0" aria-hidden="true" />
+              </div>
+
+              {/* Inclusions & CTA */}
+              <div className="px-6 pt-5 pb-6">
+                <ul className="m-0 mb-6 p-0 list-none space-y-3">
+                  {[
+                    "Every keynote, panel and case study, Day 1 and Day 2",
+                    "Exhibition, live demos and the Innovation Showcase",
+                    "Networking lunch and coffee breaks, both days",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-2.5 text-[#334A63] text-[14.5px] leading-[1.5]">
+                      <span className="text-[#0069B8] font-bold mt-0.5" aria-hidden="true">✓</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <a
+                  href="#delegate-booking"
+                  className="bb-btn-primary w-full justify-center text-[15.5px]"
+                >
+                  Book your pass · US$299 <span className="bb-btn-arrow">→</span>
+                </a>
+                <p className="mt-3 mb-0 text-center text-[#475D75] text-[12.5px] leading-snug">
+                  Per person, covers both days. Price rises to US$499 after Super Early Bird.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. What your pass includes (Light 3×2 Grid) */}
+      <Section
+        surface="light"
+        title={<>What your pass <span className="text-[#0069B8]">includes</span></>}
+        intro="Everything below is open to every Delegate Pass holder on both days."
+      >
+        <div className="grid grid-cols-3 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
+          {delegatePassIncludes.map((item) => (
+            <article
+              key={item.title}
+              className="bb-accent-bar overflow-hidden p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.04)] hover:border-[#0069B8] transition-colors"
+            >
+              <strong className="block font-display font-bold text-[34px] leading-none text-[#0069B8] tabular-nums mb-3">
+                {item.stat}
+              </strong>
+              <h3 className="m-0 mb-2 text-[#08121E] font-bold text-[18px] leading-snug">{item.title}</h3>
+              <p className="m-0 text-[#334A63] text-[14.5px] leading-[1.6]">{item.desc}</p>
+            </article>
           ))}
         </div>
       </Section>
 
-      <Section id="delegate-application" title={<>Apply for your <span className="text-[#33B1BD]">Delegate Pass</span></>}>
-        <DelegateApplicationForm />
-      </Section>
+      {/* 3. Your access, day by day (Dark 2-Column Day Cards) */}
+      <Section title={<>Your access, <span className="text-[#33B1BD]">day by day</span></>}>
+        <div className="grid grid-cols-2 gap-6 max-lg:grid-cols-1">
+          <article className="p-8 rounded-[10px] border border-[#0069B8]/45 bg-[#002A4A]/50">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span className="text-[#33B1BD] font-sans text-[12px] font-bold uppercase tracking-[0.12em]">
+                Day 1 · Wed 2 June · 08:30–17:15
+              </span>
+              <span className="px-2.5 py-0.5 rounded-[4px] bg-[#009EAD]/20 border border-[#009EAD]/45 text-[#33B1BD] text-[11px] font-bold uppercase tracking-[0.1em]">
+                Included
+              </span>
+            </div>
+            <h3 className="m-0 mb-3 text-white font-bold text-[22px] leading-snug">
+              Diagnostics: approval, imaging, pathology and precision medicine
+            </h3>
+            <p className="m-0 text-[#CCE1F1] text-[15px] leading-[1.65]">
+              Regulatory approval, imaging AI validated on GCC data, digital pathology and lab economics, and the payer evidence that makes diagnostic AI bankable.
+            </p>
+          </article>
 
-      <Section surface="light" title={<>Not a <span className="text-[#0069B8]">buyer?</span></>}>
-        <div className="p-8 border border-[#F15928]/50 rounded-[10px] bg-white shadow-[0_10px_28px_rgba(8,18,30,0.05)]">
-          <p className="m-0 mb-7 max-w-[860px] text-[#334A63] text-[17px] leading-[1.65]">
-            Solution providers are not eligible. Book a Business Pass or enquire about sponsorship.
-          </p>
-          <div className="flex flex-wrap gap-3.5">
-            <ArrowButton href={BUSINESS_PASS_HREF}>Book a Business Pass</ArrowButton>
-            <ArrowButton href={SPONSOR_ENQUIRY_HREF} variant="outline-light">Enquire for Sponsorship</ArrowButton>
-          </div>
+          <article className="p-8 rounded-[10px] border border-[#0069B8]/45 bg-[#002A4A]/50">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span className="text-[#33B1BD] font-sans text-[12px] font-bold uppercase tracking-[0.12em]">
+                Day 2 · Thu 3 June · 08:30–17:15
+              </span>
+              <span className="px-2.5 py-0.5 rounded-[4px] bg-[#009EAD]/20 border border-[#009EAD]/45 text-[#33B1BD] text-[11px] font-bold uppercase tracking-[0.1em]">
+                Included
+              </span>
+            </div>
+            <h3 className="m-0 mb-3 text-white font-bold text-[22px] leading-snug">
+              Care delivery and clinical operations
+            </h3>
+            <p className="m-0 text-[#CCE1F1] text-[15px] leading-[1.65]">
+              Ambient documentation and clinical copilots, population health, claims and revenue cycle, virtual care, workforce and enterprise procurement.
+            </p>
+          </article>
+        </div>
+        <div className="mt-7">
+          <a
+            href="/dubai/healthcare/agenda/agenda/#day-1"
+            className="inline-flex items-center gap-2 text-[#33B1BD] font-semibold text-[15.5px] underline underline-offset-4 hover:text-white transition-colors"
+          >
+            See the two-day agenda <span aria-hidden="true">→</span>
+          </a>
         </div>
       </Section>
 
-      <StandardClosingBand />
+      {/* 4. Bottom Conversion Band (Sovereign Blue) */}
+      <section id="delegate-booking" className="py-12 sm:py-14 bg-[#0069B8] border-t border-white/15">
+        <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto flex flex-wrap items-center justify-between gap-6">
+          <div>
+            <h2 className="m-0 text-white font-bold text-[clamp(26px,3.2vw,38px)] leading-[1.14] tracking-[-0.02em]">
+              Book at US$299 before the price rises.
+            </h2>
+            <p className="mt-2 mb-0 text-[#E5F0F8] text-[16px] leading-relaxed">
+              Super Early Bird ends [date TBC]. After that, the Delegate Pass is US$499.
+            </p>
+          </div>
+          <a href="/dubai/healthcare/sponsorship-enquiry/" className="bb-btn-primary shrink-0">
+            Book your pass <span className="bb-btn-arrow">→</span>
+          </a>
+        </div>
+      </section>
     </>
   );
 }
@@ -671,70 +811,202 @@ export function AttendSponsorSection() {
   );
 }
 
-/* ---------- Media Partner ---------- */
+/* ---------- Media Partner (New layout per Media Partner Page.docx) ---------- */
 
-const mediaWhy: CardItem[] = [
-  { title: "Both days", text: "Accreditation for Day 1 and Day 2." },
-  { title: "Interviews", text: "With speakers, subject to availability." },
-  { title: "Report launch", text: "GCC Diagnostic AI Buyer Readiness Report 2027, on stage Day 1." },
-  { title: "Visibility", text: "Your logo as an official media partner." },
-  { title: "Stories with numbers", text: "Every session states the status, the supplier’s role and the measurable result." },
-  { title: "Media kit", text: "Press background, speaker announcements and approved descriptions." },
+const mediaGetCards = [
+  { title: "Press access, both days", desc: "Media passes for your team to cover every keynote, panel and case study." },
+  { title: "Interviews with speakers", desc: "Request one-to-one time with speakers and senior attendees, subject to availability." },
+  { title: "Your brand in front of buyers", desc: "Your logo as Official Media Partner on the event website, in event emails and on site." },
+  { title: "News first", desc: "Speaker and agenda announcements ahead of release, plus the GCC Diagnostic AI Buyer Readiness Report 2027, launched on stage on Day 1." },
+  { title: "Stories with real numbers", desc: "Every case study names the buyer, the supplier’s role, the deployment status and the measured result." },
+  { title: "A ready-to-use media kit", desc: "Approved event descriptions, press background, logos and images, plus social cross-promotion of your coverage." },
 ];
 
-const storyThemes = [
+const mediaTopicPills = [
   "Imaging AI",
   "Digital pathology",
   "Genomics",
-  "SaMD approval",
-  "Payer coverage and HTA",
+  "AI approval (SaMD)",
+  "Payer coverage",
   "Ambient AI",
   "Claims AI",
   "Virtual care",
   "Workforce AI",
-  "Enterprise procurement",
+  "Hospital procurement",
 ];
 
-const MEDIA_DESCRIPTOR = "Dubai’s buyer-led executive forum bridging diagnostic AI validation, payer reimbursement and care-delivery deployment.";
-const MEDIA_SHORT =
-  "World AI Show – Healthcare & Diagnostics is the two-day Dubai executive summit where healthcare AI gets approved, reimbursed and bought. Convening 300+ decision-makers from hospital groups, laboratories, payers and regulators on 2–3 June 2027 in Dubai. Event by Trescon.";
-const MEDIA_PRESS = [
-  "Healthcare artificial intelligence across the Middle East has reached a commercial turning point. While algorithms continue to demonstrate diagnostic promise, hospital networks, reference laboratories and health insurers face decisive hurdles before scaling: software as a medical device authorisation on local GCC data, health technology assessment and payer reimbursement, and multi-site integration across imaging, laboratory and electronic health record infrastructures. Beyond diagnostics, the larger operational budgets — documentation, population health, claims, virtual care and workforce — face the same evidence problem with none of the regulatory clarity.",
-  "World AI Show – Healthcare & Diagnostics is the two-day executive summit engineered to resolve those bottlenecks. Taking place on 2–3 June 2027 in Dubai, it convenes 300+ decision-makers including hospital group CEOs and chief medical, operating, financial and nursing officers, chiefs of radiology and pathology, genomics directors, health insurers and regulatory leaders.",
-  "The two days address two different rooms. Day 1 covers the diagnostic pathway end to end, from federal authorisation through imaging and pathology AI to precision medicine and payer coverage. Day 2 covers care delivery and clinical operations, where AI meets the workflow: ambient documentation, predictive and population health, claims and revenue cycle, virtual care and the digital front door, mental health, workforce, and the enterprise procurement decisions that consolidate point solutions.",
-  "Organised by Trescon, the team behind 48 editions of World AI Show across Asia-Pacific and the Middle East and North Africa, the summit departs from high-volume medical equipment expos in favour of buyer-led panels, co-presented clinical case studies and eight closed-door roundtables. Regulator stage time is never sold, no panel carries a sponsor majority, and every case study names the buyer, the supplier’s role, the deployment status and the measurable result.",
-].join("\n\n");
+const mediaSteps = [
+  { num: "1", title: "Apply.", desc: "Tell us about your publication and audience." },
+  { num: "2", title: "Agree the partnership.", desc: "We confirm your benefits and how you’ll share the event with your readers." },
+  { num: "3", title: "Get your kit.", desc: "Media passes, logos and story leads, well before the event." },
+];
 
 export function AttendMediaPartnerSection() {
   return (
     <>
-      <Hero
-        image="Media-banner.webp"
-        eyebrow="Media Partner"
-        title={<>Cover where healthcare AI gets <span className="text-[#33B1BD]">approved, reimbursed and bought.</span></>}
-        text="Dubai’s buyer-led executive forum bridging diagnostic AI validation, payer reimbursement and care-delivery deployment."
+      {/* 1. Hero Section */}
+      <section className="bb-dark-backdrop relative page-hero-subnav-top pb-14 overflow-hidden">
+        <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
+          <p className="m-0 mb-3 text-[#33B1BD] text-[12px] font-bold tracking-[0.14em] uppercase font-sans">
+            Media Partner · World AI Show – Healthcare &amp; Diagnostics
+          </p>
+          <h1 className="m-0 max-w-[980px] text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] text-balance mb-4">
+            Cover the room where healthcare AI gets{" "}
+            <span className="text-[#33B1BD]">approved, reimbursed and bought.</span>
+          </h1>
+          <p className="m-0 mb-7 max-w-[760px] text-[#CCE1F1] text-[16.5px] sm:text-[18px] leading-[1.6]">
+            Become an official media partner and give your readers a front-row view of two days in Dubai with 300+ healthcare decision-makers and 60+ speakers.
+          </p>
+          <div className="flex flex-wrap items-center gap-5 mb-10">
+            <ArrowButton href="/dubai/healthcare/media-enquiry/">Apply for Media Partnership</ArrowButton>
+            <span className="text-[#CCE1F1] text-[14.5px] font-medium">
+              2–3 June 2027 · Dubai, UAE · venue to be announced
+            </span>
+          </div>
+          <div className="relative overflow-hidden rounded-[12px] border border-[#0069B8]/40 bg-[#002A4A]/50 max-h-[380px]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/dubai/healthcare/images/Attend/Media-banner.webp"
+              alt="Press interview on the World AI Show summit floor"
+              className="w-full h-[320px] sm:h-[360px] object-cover object-center"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* 2. The event in brief (Light) */}
+      <Section
+        surface="light"
+        title={<>The event <span className="text-[#0069B8]">in brief</span></>}
+        intro="A two-day executive summit on what it takes for healthcare AI to move from pilot to purchase in the UAE and GCC: approval, reimbursement and the buying decision."
       >
-        <ArrowButton href="/dubai/healthcare/media-enquiry/">Apply for Media Partnership</ArrowButton>
-      </Hero>
+        <div className="grid grid-cols-2 gap-6 mb-10 max-lg:grid-cols-1">
+          <article className="bb-accent-bar overflow-hidden p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.04)]">
+            <span className="block text-[#0069B8] text-[12px] font-bold uppercase tracking-[0.12em] mb-2">
+              Day 1 · Wed 2 June
+            </span>
+            <h3 className="m-0 mb-2 text-[#08121E] font-bold text-[22px]">Diagnostics</h3>
+            <p className="m-0 text-[#334A63] text-[15px] leading-[1.6]">
+              Regulatory approval, imaging AI, digital pathology, precision medicine and payer evidence.
+            </p>
+          </article>
+          <article className="bb-accent-bar overflow-hidden p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.04)]">
+            <span className="block text-[#0069B8] text-[12px] font-bold uppercase tracking-[0.12em] mb-2">
+              Day 2 · Thu 3 June
+            </span>
+            <h3 className="m-0 mb-2 text-[#08121E] font-bold text-[22px]">Care delivery &amp; clinical operations</h3>
+            <p className="m-0 text-[#334A63] text-[15px] leading-[1.6]">
+              Ambient documentation, population health, claims, virtual care, workforce and procurement.
+            </p>
+          </article>
+        </div>
 
-      <Section surface="light" title={<>Why <span className="text-[#0069B8]">partner</span></>}>
-        <CardGrid items={mediaWhy} light />
-      </Section>
-
-      <Section title={<>Story <span className="text-[#33B1BD]">themes</span></>}>
-        <TagList items={storyThemes} />
-      </Section>
-
-      <Section surface="light" title={<>Media <span className="text-[#0069B8]">kit</span></>}>
-        <div className="grid gap-4">
-          <CopyBlock label="Media descriptor" text={MEDIA_DESCRIPTOR} theme="light" />
-          <CopyBlock label="Short description" text={MEDIA_SHORT} theme="light" />
-          <CopyBlock label="Press background" text={MEDIA_PRESS} theme="light" expandable />
+        <div className="pt-8 border-t border-[#CCE1F1]">
+          <div className="grid grid-cols-5 gap-4 mb-6 max-lg:grid-cols-3 max-sm:grid-cols-2">
+            {[
+              ["300+", "decision-makers"],
+              ["60+", "speakers"],
+              ["6", "buyer panels"],
+              ["8", "clinical case studies"],
+              ["10", "keynotes and firesides"],
+            ].map(([n, l]) => (
+              <div key={l} className="p-5 rounded-[8px] border border-[#CCE1F1] bg-white">
+                <strong className="block text-[#0069B8] font-display font-bold text-[30px] leading-none tabular-nums mb-1.5">
+                  {n}
+                </strong>
+                <span className="text-[#334A63] text-[14px] font-medium">{l}</span>
+              </div>
+            ))}
+          </div>
+          <p className="m-0 text-[#334A63] text-[15.5px] leading-relaxed">
+            <strong className="text-[#08121E]">Who&rsquo;s in the room:</strong> hospital group leaders, lab and diagnostics directors, payers, regulators and investors.
+          </p>
         </div>
       </Section>
 
-      <EnquiryBand heading="Become a media partner." button="Apply for Media Partnership" href="/dubai/healthcare/media-enquiry/" />
-      <StandardClosingBand />
+      {/* 3. What media partners get (Dark 2×3 Grid) */}
+      <Section
+        title={<>What media partners <span className="text-[#33B1BD]">get</span></>}
+        intro="Access, stories and visibility with the people shaping healthcare AI in the region."
+      >
+        <div className="grid grid-cols-3 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
+          {mediaGetCards.map((c) => (
+            <article
+              key={c.title}
+              className="bb-accent-bar overflow-hidden p-7 rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 hover:border-[#009EAD] transition-colors"
+            >
+              <h3 className="m-0 mb-2.5 text-white font-bold text-[19px] leading-snug">{c.title}</h3>
+              <p className="m-0 text-[#CCE1F1] text-[15px] leading-[1.6]">{c.desc}</p>
+            </article>
+          ))}
+        </div>
+      </Section>
+
+      {/* 4. Stories you can cover & How it works (Light) */}
+      <Section surface="light" title={<>Stories you can <span className="text-[#0069B8]">cover</span></>}>
+        <TagList items={mediaTopicPills} light />
+
+        <div className="mt-14 pt-12 border-t border-[#CCE1F1]">
+          <h2 className="m-0 mb-8 text-[#08121E] font-bold leading-[1.08] tracking-[-0.02em] text-[clamp(28px,3.8vw,42px)]">
+            How it <span className="text-[#0069B8]">works</span>
+          </h2>
+          <div className="grid grid-cols-3 gap-6 max-lg:grid-cols-1">
+            {mediaSteps.map((s) => (
+              <article
+                key={s.num}
+                className="p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_8px_24px_rgba(8,18,30,0.04)]"
+              >
+                <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#0069B8] text-white font-display font-bold text-[15px] mb-4">
+                  {s.num}
+                </span>
+                <h3 className="m-0 mb-2 text-[#08121E] font-bold text-[20px]">{s.title}</h3>
+                <p className="m-0 text-[#334A63] text-[15px] leading-[1.6]">{s.desc}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-7 mb-0 text-[#334A63] text-[15.5px] leading-relaxed">
+            Open to healthcare, medtech, technology and business media: print, online, newsletters, podcasts and broadcast.
+          </p>
+        </div>
+      </Section>
+
+      {/* 5. Organiser Proof Band (Dark) */}
+      <section className="bb-dark-backdrop py-10 sm:py-12 border-t border-[#0069B8]/35">
+        <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto flex flex-wrap items-center justify-between gap-8">
+          <p className="m-0 text-white font-display font-bold text-[20px] sm:text-[22px] max-w-[360px] leading-snug">
+            Organised by Trescon, the team behind World AI Show.
+          </p>
+          <div className="flex flex-wrap gap-8 sm:gap-12">
+            {[
+              ["48", "World AI Show editions"],
+              ["500+", "association and media partners"],
+              ["120+", "countries"],
+            ].map(([n, l]) => (
+              <div key={l}>
+                <strong className="block text-[#33B1BD] font-display font-bold text-[32px] leading-none tabular-nums">
+                  {n}
+                </strong>
+                <span className="block mt-1.5 text-[#CCE1F1] text-[13.5px]">{l}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Bottom Conversion Band (Sovereign Blue) */}
+      <section className="py-12 sm:py-14 bg-[#0069B8] border-t border-white/15">
+        <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto flex flex-wrap items-center justify-between gap-6">
+          <div>
+            <h2 className="m-0 text-white font-bold text-[clamp(26px,3.2vw,38px)] leading-[1.14] tracking-[-0.02em]">
+              Bring your readers into the room.
+            </h2>
+            <p className="mt-2 mb-0 text-[#E5F0F8] text-[16px] leading-relaxed">
+              Apply in two minutes. Our media team will come back to you with the partnership details.
+            </p>
+          </div>
+          <ArrowButton href="/dubai/healthcare/media-enquiry/">Apply for Media Partnership</ArrowButton>
+        </div>
+      </section>
     </>
   );
 }

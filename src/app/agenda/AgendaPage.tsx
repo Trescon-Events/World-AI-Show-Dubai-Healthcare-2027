@@ -711,27 +711,29 @@ export function AgendaPage() {
 
       {/* Hero */}
       <section
-        className="relative min-h-[560px] flex items-end px-[max(16px,calc((100vw-1320px)/2+40px))] page-hero-subnav-top pb-[76px] overflow-hidden bg-cover bg-[position:center_top] bg-no-repeat max-sm:min-h-[460px] max-sm:px-[16px] max-sm:pb-[56px]"
+        className="relative min-h-[480px] flex items-center page-hero-subnav-top pb-[64px] overflow-hidden bg-cover bg-[position:center_center] bg-no-repeat max-sm:min-h-[400px] max-sm:pb-[48px]"
         style={{
           backgroundImage:
-            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.65) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/agenda/Agenda-hero.webp")',
+            'linear-gradient(90deg, rgba(8, 18, 30, 0.92) 0%, rgba(8, 18, 30, 0.68) 52%, rgba(8, 18, 30, 0.25) 100%), url("/dubai/healthcare/images/agenda/agenda-hero-dubai-2027.jpg")',
         }}
       >
-        <div className="relative z-10 w-full max-w-[880px]">
+        <div className="relative z-10 w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
+          <div className="max-w-[920px]">
           <span className={eyebrowDark}>Agenda · 2–3 June 2027</span>
           <h1 className="m-0 text-white font-bold leading-[1.12] tracking-[-0.028em] text-[28px] sm:text-[38px] lg:text-[48px] max-w-[980px] text-balance">
             Two days. Two rooms. Three decisions.
           </h1>
-          <p className="mt-5 mb-0 text-[#CCE1F1] text-[18px] leading-[1.65] max-sm:text-[15.5px]">
+          <p className="mt-4 mb-0 text-[#CCE1F1] text-[16px] sm:text-[17.5px] leading-[1.6] max-w-[780px]">
             The two days are built for two different rooms. Day 1 is the diagnostics day: regulatory approval, imaging AI validated on GCC data, digital pathology and lab economics, precision medicine, and the payer evidence that makes diagnostic AI bankable. Day 2 is care delivery and clinical operations: ambient documentation, population health, claims and revenue cycle, virtual care, mental health, workforce and enterprise procurement.
           </p>
-          <div className="flex flex-wrap gap-3.5 mt-8">
+          <div className="flex flex-wrap gap-3.5 mt-7">
             <a href="/dubai/healthcare/agenda/agenda/#day-1" className="bb-btn-primary">
               Day 1 Agenda <span className="bb-btn-arrow">→</span>
             </a>
             <a href="/dubai/healthcare/agenda/agenda/#day-2" className="bb-btn-outline-dark">
               Day 2 Agenda <span className="bb-btn-arrow">→</span>
             </a>
+          </div>
           </div>
         </div>
       </section>
@@ -780,41 +782,14 @@ export function AgendaPage() {
         </div>
       </section>
 
-      {/* The daily rhythm */}
+      {/* Formats (merged 6-card dark band) */}
       <section className="py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35">
         <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
-          <div className="max-w-[820px] mb-10">
+          <div className="max-w-[780px] mb-10">
             <span className="inline-block font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#33B1BD] mb-2">
-              The daily rhythm
-            </span>
-            <h2 className="m-0 text-white font-bold leading-[1.08] tracking-[-0.02em] text-[clamp(28px,3.8vw,46px)]">
-              The same grid, both days.
-            </h2>
-          </div>
-          <div className="grid grid-cols-4 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
-            {dailyRhythm.map((slot) => (
-              <article
-                key={slot.time}
-                className="p-6 rounded-[8px] border border-[#0069B8]/40 bg-[#002A4A]/50"
-              >
-                <strong className="block text-[#F15928] font-mono font-bold text-[22px] leading-none tabular-nums mb-3">
-                  {slot.time}
-                </strong>
-                <p className="m-0 text-[#CCE1F1] text-[15px] leading-[1.55]">{slot.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Formats (merged 6-card section) */}
-      <section className="py-10 sm:py-12 lg:py-14 bg-[#F7F9FC] text-[#08121E]">
-        <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
-          <div className="max-w-[780px] mb-12">
-            <span className="inline-block font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#0069B8] mb-2">
               Formats
             </span>
-            <h2 className="m-0 text-[#08121E] font-bold text-[clamp(30px,4vw,46px)] leading-[1.08] tracking-[-0.02em]">
+            <h2 className="m-0 text-white font-bold text-[clamp(30px,4vw,46px)] leading-[1.08] tracking-[-0.02em]">
               Formats built for buyers, not pitches.
             </h2>
           </div>
@@ -823,15 +798,15 @@ export function AgendaPage() {
             {formatCards.map((card) => (
               <article
                 key={card.title}
-                className="p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)]"
+                className="p-7 rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 hover:border-[#009EAD] transition-colors"
               >
                 <strong className="block text-[#F15928] font-bold text-[36px] leading-none tabular-nums mb-2">
                   {card.num}
                 </strong>
-                <h3 className="m-0 mb-2.5 text-[#08121E] font-bold text-[19px] leading-snug">
+                <h3 className="m-0 mb-2.5 text-white font-bold text-[19px] leading-snug">
                   {card.title}
                 </h3>
-                <p className="m-0 text-[#334A63] text-[14.5px] leading-[1.6]">{card.desc}</p>
+                <p className="m-0 text-[#CCE1F1] text-[14.5px] leading-[1.6]">{card.desc}</p>
               </article>
             ))}
           </div>
@@ -839,43 +814,52 @@ export function AgendaPage() {
       </section>
 
       {/* The editorial rule */}
-      <section className="py-10 sm:py-12 lg:py-14 bg-[#08121E] border-t border-[#0069B8]/35">
+      <section className="py-10 sm:py-12 lg:py-14 bg-[#F7F9FC] border-t border-[#CCE1F1]">
         <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
-          <div className="p-9 sm:p-11 rounded-[10px] border border-[#009EAD]/45 bg-[#002A4A]/50 shadow-[0_20px_50px_rgba(0,0,0,0.25)] relative overflow-hidden">
+          <div className="p-9 sm:p-11 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)] relative overflow-hidden">
             <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-[#F15928]" />
             <div className="pl-3 sm:pl-4">
-              <span className="inline-block font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#33B1BD] mb-2">
+              <span className="inline-block font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#0069B8] mb-2">
                 The editorial rule
               </span>
-              <h2 className="m-0 mb-3 text-white font-bold text-[clamp(26px,3.4vw,38px)] leading-[1.12]">
+              <h2 className="m-0 mb-3 text-[#08121E] font-bold text-[clamp(26px,3.4vw,38px)] leading-[1.12]">
                 Evidence, not hype.
               </h2>
-              <p className="m-0 text-[#CCE1F1] text-[17px] leading-[1.65]">{editorialRuleText}</p>
+              <p className="m-0 text-[#334A63] text-[17px] leading-[1.65]">{editorialRuleText}</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* The three decisions */}
-      <section className="py-10 sm:py-12 lg:py-14 bg-[#F7F9FC] text-[#08121E]">
+      {/* The three decisions (aligned equal-height cards with top accent bar) */}
+      <section className="bb-dark-backdrop py-10 sm:py-12 lg:py-14 border-t border-[#0069B8]/35">
         <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 mx-auto">
           <div className="max-w-[780px] mb-10">
-            <span className="inline-block font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#0069B8] mb-2">
+            <span className="inline-block font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#33B1BD] mb-2">
               The three decisions
             </span>
+            <h2 className="m-0 text-white font-bold text-[clamp(28px,3.8vw,44px)] leading-[1.1] tracking-[-0.02em]">
+              Approved. Reimbursed. <span className="text-[#33B1BD]">Bought and deployed.</span>
+            </h2>
           </div>
-          <div className="grid grid-cols-3 gap-6 max-lg:grid-cols-1">
+          <div className="grid grid-cols-3 gap-6 items-stretch max-lg:grid-cols-1">
             {threeDecisions.map((d) => (
               <article
                 key={d.title}
-                className="p-7 rounded-[10px] border border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.06)]"
+                className="bb-accent-bar flex flex-col justify-between p-7 rounded-[10px] border border-[#0069B8]/40 bg-[#002A4A]/50 shadow-[0_18px_46px_rgba(0,0,0,0.35)] hover:border-[#009EAD] transition-colors overflow-hidden"
               >
-                <h3 className="m-0 mb-3 text-[#08121E] font-bold text-[26px] leading-snug">{d.title}</h3>
-                <p className="m-0 mb-5 text-[#334A63] text-[16px] leading-[1.6]">{d.question}</p>
-                <span className="block font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-[#0069B8] mb-1.5">
-                  In the room
-                </span>
-                <p className="m-0 text-[#334A63] text-[14.5px] leading-[1.6]">{d.room}</p>
+                <div>
+                  <span className="inline-block px-3 py-1 rounded-[4px] border border-[#009EAD]/40 bg-[#08121E]/60 text-[#33B1BD] font-sans text-[11px] font-bold uppercase tracking-[0.12em] mb-4">
+                    {d.title}
+                  </span>
+                  <p className="m-0 mb-6 text-white font-semibold text-[17px] leading-[1.55]">{d.question}</p>
+                </div>
+                <div className="mt-auto pt-5 border-t border-[#0069B8]/30">
+                  <span className="block font-sans text-[11px] font-bold uppercase tracking-[0.12em] text-[#33B1BD] mb-1.5">
+                    In the room
+                  </span>
+                  <p className="m-0 text-[#CCE1F1] text-[14.5px] leading-[1.6]">{d.room}</p>
+                </div>
               </article>
             ))}
           </div>
