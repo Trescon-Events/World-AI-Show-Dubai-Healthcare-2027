@@ -59,7 +59,7 @@ export function GlobalPopup() {
             id="wais-popup-heading"
             className="m-0 font-display text-white font-bold text-[clamp(26px,3.6vw,38px)] leading-[1.12] tracking-[-0.02em]"
           >
-            Two days. Two ways into the room.
+            Two days. Two ways in.
           </h2>
         </div>
 
@@ -75,7 +75,7 @@ export function GlobalPopup() {
                 Delegate Pass · Complimentary
               </h3>
               <p className="m-0 text-[#CCE1F1] text-[14.5px] leading-[1.6] mb-6">
-                For hospital, lab, payer and regulator leaders with an active mandate. Free, by invitation, and every application is vetted. Apply for Day 1, Day 2 or both.
+                For hospital, lab, payer and regulator leaders with an active mandate. Free, by invitation and vetted. Apply for Day 1, Day 2 or both.
               </p>
             </div>
             <a
@@ -97,7 +97,7 @@ export function GlobalPopup() {
                 Business Pass · Limited
               </h3>
               <p className="m-0 text-[#CCE1F1] text-[14.5px] leading-[1.6] mb-6">
-                For solution providers and consultancies. Places are capped to protect the buyer ratio.
+                For solution providers. Capped to protect the buyer ratio.
               </p>
             </div>
             <a
@@ -112,7 +112,7 @@ export function GlobalPopup() {
 
         {/* Small Link */}
         <p className="m-0 mt-6 text-center text-[#CCE1F1] text-[14px]">
-          Looking for a stand and hosted introductions?{" "}
+          Want a stand and hosted introductions?{" "}
           <a
             href="/dubai/healthcare/sponsorship-enquiry/"
             onClick={() => setIsOpen(false)}

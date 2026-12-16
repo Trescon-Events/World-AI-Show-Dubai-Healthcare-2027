@@ -1,12 +1,11 @@
 "use client";
 
 const benefits = [
-  { title: "Hosted introductions", desc: "Six to ten introductions to named buyers, made in person at your stand, from a pre-qualified registration list you see in advance." },
-  { title: "Stage roles", desc: "A keynote, case study, fireside chat or 1:2 session, a panel seat or panel moderation, or a dedicated roundtable, depending on the package." },
-  { title: "Turnkey stands", desc: "From pods to 18 sqm stands, running both days with live demos during networking." },
-  { title: "Brand visibility", desc: "Logo in digital marketing, onsite branding and the web app, depending on the package." },
-  { title: "Content that lasts", desc: "Onsite podcasts for the top packages, the post-event report and the attendee list with contact data, shared with attendee consent." },
-  { title: "Add-ons", desc: "Roundtable Sponsor, lanyard, badge, delegate bag, coffee break and lunch branding, innovation elevator pitches and LinkedIn podcast streams." },
+  { title: "Hosted introductions", desc: "Six to ten named buyers, met in person at your stand, from a list you see in advance." },
+  { title: "Stage roles", desc: "A keynote, case study, fireside, 1:2 session, panel role or roundtable, by package." },
+  { title: "Turnkey stands", desc: "Pods to 18 sqm stands, both days, with live demos." },
+  { title: "Brand visibility", desc: "Digital, onsite and in-app, by package." },
+  { title: "Content that lasts", desc: "Podcasts, the post-event report and the consented attendee list." },
 ];
 
 export function SponsorBenefitsList() {
@@ -37,9 +36,6 @@ export function PartnersEnquiryBand() {
           <h2 className="m-0 font-bold text-[#08121E] leading-[1.08] tracking-[-0.02em] text-[clamp(28px,4vw,46px)]">
             Interested in a package?
           </h2>
-          <p className="max-w-[720px] mx-auto mt-4 mb-0 text-[#334A63] text-[17px] leading-relaxed">
-            Contact the partnerships team for the Sponsorship Prospectus and stand availability.
-          </p>
           <div className="mt-8 flex justify-center">
             <a href="/dubai/healthcare/sponsorship-enquiry/" className="bb-btn-primary max-sm:w-full">
               Enquire for Sponsorship

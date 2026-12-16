@@ -6,31 +6,31 @@ const topBuyerSegments = [
   { name: "Imaging and radiology", share: 13 },
   { name: "Pathology and laboratories", share: 12 },
   { name: "Hospital executives", share: 11 },
-  { name: "Digital, data and IT leaders", share: 10 },
-  { name: "Procurement and biomedical engineering", share: 9 },
+  { name: "Digital, data and IT", share: 10 },
+  { name: "Procurement and biomedical", share: 9 },
   { name: "Independent chains and polyclinics", share: 9 },
 ];
 
 const meetingFormats = [
   {
     title: "Hosted introductions",
-    desc: "Our team introduces named buyers to sponsors in person at their stands during networking and lunch.",
+    desc: "named buyers introduced at sponsor stands",
   },
   {
     title: "Eight closed-door roundtables",
-    desc: "Four each afternoon, 15–25 buyers each.",
+    desc: "15–25 buyers each",
   },
   {
     title: "Two closed-door VIP breakfasts",
-    desc: "One each morning, for regulators and hospital, operations and payer leaders, by invitation.",
+    desc: "one each morning",
   },
   {
-    title: "Live demos at the stands",
-    desc: "During every networking block.",
+    title: "Live demos",
+    desc: "in every networking block",
   },
   {
     title: "Innovation Showcase",
-    desc: "Five 5-minute pitches each afternoon.",
+    desc: "five pitches each afternoon",
   },
 ];
 export function NetworkingSection() {
@@ -48,14 +48,14 @@ export function NetworkingSection() {
                 300+ decision-makers. <GradientText>75–80% buyers.</GradientText>
               </h2>
               <p className="mt-4 mb-0 text-[#334A63] text-[16.5px] leading-[1.6]">
-                Projected buyer mix across 12 segments over the two days. Shares are estimates until registration data replaces them; vendors, speakers and hosts are not counted.
+                Projected buyer mix across 12 segments.
               </p>
             </div>
             <a
               href="/dubai/healthcare/attend/"
               className="bb-btn-outline-light shrink-0"
             >
-              See all 12 segments <span className="bb-btn-arrow">→</span>
+              See all segments <span className="bb-btn-arrow">→</span>
             </a>
           </div>
 
@@ -132,7 +132,7 @@ export function NetworkingSection() {
                   Delegate Pass
                 </h4>
                 <p className="m-0 text-[#334A63] text-[15.5px] leading-[1.65] mb-7">
-                  Hospital group CEOs, COOs, CMOs, CFOs and CNOs, chiefs of radiology and pathology, lab directors, genomics heads, CIOs and CMIOs, payer CMOs, heads of claims, procurement and biomedical heads, clinical service heads, and government health regulators. Complimentary and by invitation. Every application is vetted against an active clinical, diagnostic, regulatory, reimbursement or procurement mandate.
+                  For hospital, lab, payer and regulator leaders with an active clinical, diagnostic, regulatory, reimbursement or procurement mandate. Complimentary, by invitation, and vetted.
                 </p>
               </div>
               <div>
@@ -156,11 +156,7 @@ export function NetworkingSection() {
                   Business Pass
                 </h4>
                 <p className="m-0 text-[#334A63] text-[15.5px] leading-[1.65] mb-7">
-                  Healthcare AI vendors, medical imaging and IVD providers, cloud hyperscalers, system integrators, consultancies and other commercial suppliers. Paid commercial access with a strictly capped quota, to protect the buyer ratio. For a stand, stage role and hosted introductions, see{" "}
-                  <a href="/dubai/healthcare/attend/sponsor/" className="text-[#0069B8] font-bold underline">
-                    sponsorship
-                  </a>
-                  .
+                  For healthcare AI vendors, imaging and IVD providers, integrators and consultancies. Paid, with a capped quota to protect the buyer ratio.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-3">

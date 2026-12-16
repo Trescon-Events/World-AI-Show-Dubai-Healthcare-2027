@@ -6,7 +6,7 @@ import { AttendDelegateSection } from "../page";
 export const metadata: Metadata = {
   title: "Delegate Pass (Complimentary) | World AI Show – Healthcare & Diagnostics | Dubai 2027",
   description:
-    "Complimentary Delegate Pass for hospital, lab, genomics, nursing, operations, payer and regulatory leaders. By invitation and vetted against an active mandate. Dubai, 2–3 June 2027.",
+    "Complimentary Delegate Pass for hospital, lab, payer and regulatory leaders. By invitation and vetted against an active mandate. Dubai, 2–3 June 2027.",
 };
 
 const subNav = ["Overview", "Delegate Pass", "Sponsor & Exhibit", "Media Partner", "Association & Ecosystem Partner"];

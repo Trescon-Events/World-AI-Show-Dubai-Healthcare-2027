@@ -7,9 +7,8 @@ import { Logo } from "../Shared";
 const navItems = ["Home", "Agenda", "Speakers", "Attend", "Partner", "Networking"];
 
 const subMenus: Record<string, string[]> = {
-  Agenda: ["Overview", "Day 1 Agenda · Diagnostics", "Day 2 Agenda · Care Delivery", "Five Pillars", "Why Dubai, Why June", "Call for Speakers"],
+  Agenda: ["Overview", "Day 1 · Diagnostics", "Day 2 · Care Delivery", "Five Pillars", "Why Dubai, Why June", "Call for Speakers"],
   Attend: ["Overview", "Delegate Pass", "Sponsor & Exhibit", "Media Partner", "Association & Ecosystem Partner"],
-  Partner: ["Overview", "Sponsors", "Exhibitors", "Ecosystem", "Media", "Associations"],
   Networking: ["Overview", "Attendee App", "AI Matchmaking", "Photo Gallery"],
 };
 
@@ -65,10 +64,10 @@ function getSubNavItemFromPath(pathname: string, hash = ""): string {
     return "Why Dubai, Why June";
   if (cleanPath.startsWith("/agenda/themes")) return "Five Pillars";
   if (cleanPath.startsWith("/agenda/call-for-speakers")) return "Call for Speakers";
-  if (cleanPath.startsWith("/agenda/agenda")) return hash === "#day-2" ? "Day 2 Agenda · Care Delivery" : "Day 1 Agenda · Diagnostics";
+  if (cleanPath.startsWith("/agenda/agenda")) return hash === "#day-2" ? "Day 2 · Care Delivery" : "Day 1 · Diagnostics";
   if (cleanPath.startsWith("/agenda")) return "Overview";
-  // Partner sub-page
-  if (cleanPath.startsWith("/partners")) return "Overview";
+  // Partner top-level page (no dropdown)
+  if (cleanPath.startsWith("/partners")) return "";
   // Networking sub-pages
   if (cleanPath.startsWith("/networking/attendee-app")) return "Attendee App";
   if (cleanPath.startsWith("/networking/ai-matchmaking")) return "AI Matchmaking";
@@ -81,8 +80,8 @@ function getSubNavHref(parentItem: string, subItem: string) {
   if (parentItem === "Agenda") {
     if (subItem === "Overview") return "/dubai/healthcare/agenda/";
     if (subItem === "Why Dubai, Why June") return "/dubai/healthcare/agenda/the-2030-vision/";
-    if (subItem === "Agenda" || subItem === "Day 1 Agenda · Diagnostics") return "/dubai/healthcare/agenda/agenda/#day-1";
-    if (subItem === "Day 2 Agenda · Care Delivery") return "/dubai/healthcare/agenda/agenda/#day-2";
+    if (subItem === "Agenda" || subItem === "Day 1 · Diagnostics" || subItem === "Day 1 Agenda · Diagnostics") return "/dubai/healthcare/agenda/agenda/#day-1";
+    if (subItem === "Day 2 · Care Delivery" || subItem === "Day 2 Agenda · Care Delivery") return "/dubai/healthcare/agenda/agenda/#day-2";
     if (subItem === "Five Pillars") return "/dubai/healthcare/agenda/themes/";
     if (subItem === "Call for Speakers") return "/dubai/healthcare/agenda/call-for-speakers/";
   }
@@ -172,12 +171,8 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
         onClick={() => setIsOpen(false)}
       />
 
-      <div className="fixed top-0 left-0 right-0 z-40 flex h-[26px] items-center justify-center bg-[#08121E] border-b border-white/10 px-3 text-center text-[10.5px] font-semibold tracking-[0.4px] text-[#F7F9FC] max-sm:h-6 max-sm:text-[9px]">
-        <span>Co-located with <a href="https://worldaishow.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-[#33B1BD]">World AI Show – Sovereign AI &amp; Cloud</a> · same venue, separate hall, 2–3 June 2027</span>
-      </div>
-
       <header
-        className={`group fixed top-[26px] left-0 right-0 z-30 w-full bg-[#08121E] border-b transition-[height,box-shadow,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] max-sm:top-6 ${
+        className={`group fixed top-0 left-0 right-0 z-30 w-full bg-[#08121E] border-b transition-[height,box-shadow,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           scrolled
             ? "h-[52px] sm:h-[56px] xl:h-[60px] 2xl:h-[64px] border-[#0069B8]/35 shadow-[0_12px_36px_rgba(0,0,0,0.45)]"
             : "h-[60px] sm:h-[64px] xl:h-[68px] 2xl:h-[72px] border-white/10"

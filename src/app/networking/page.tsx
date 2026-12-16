@@ -8,48 +8,48 @@ import { PageHero, HeroButtons, Section, CardGrid } from "./NetworkingShared";
 export const metadata: Metadata = {
   title: "Networking | World AI Show – Healthcare & Diagnostics | Dubai 2027",
   description:
-    "Hosted introductions at the stands, eight closed-door roundtables, VIP breakfasts and live demos. Meet named hospital, lab and payer buyers in Dubai on 2–3 June 2027.",
+    "Hosted introductions at the stands, eight closed-door roundtables, VIP breakfasts and live demos. Meet hospital, lab and payer buyers in Dubai, 2–3 June 2027.",
 };
 
 const subNav = ["Overview", "Attendee App", "AI Matchmaking", "Photo Gallery"];
 
 const stats = [
-  ["300+", "Decision-makers across two days"],
-  ["75–80%", "Targeted buyers"],
-  ["8", "Closed-door roundtables, 15–25 buyers each"],
-  ["6–10", "Hosted introductions per eligible sponsor"],
+  ["300+", "Decision-makers"],
+  ["75–80%", "Buyers"],
+  ["8", "Roundtables"],
+  ["6–10", "Introductions per sponsor"],
 ];
 
 const formats = [
-  { title: "Hosted introductions", desc: "There are no pre-scheduled meeting slots. Sponsors see the pre-qualified registration list in advance and choose who they want to meet; our team then introduces those named buyers in person at the sponsor's stand during the networking blocks and over lunch." },
-  { title: "Closed-door roundtables", desc: "Four parallel roundtables each afternoon, 16:15 – 17:15, with 15–25 buyers each. Eight across the two days." },
-  { title: "Closed-door VIP breakfasts", desc: "Day 1: a VIP breakfast for regulators and diagnostics leaders. Day 2: an operations breakfast for hospital, nursing and payer leaders. Both by invitation." },
-  { title: "Live demos at the stands", desc: "Coffee, live demos and hosted introductions run together in the 11:05 – 11:45 networking block each day." },
-  { title: "Networking lunch", desc: "Open seating for everyone, 13:30 – 14:30, with hosted introductions continuing." },
+  { title: "Hosted introductions", desc: "No pre-booked slots. Sponsors choose from the pre-qualified list, and our team introduces those buyers in person at the stand during networking and lunch." },
+  { title: "Closed-door roundtables", desc: "Four each afternoon, 16:15 – 17:15, 15–25 buyers each. Eight across two days." },
+  { title: "VIP breakfasts", desc: "Day 1 for regulators and diagnostics leaders; Day 2 for hospital, nursing and payer leaders." },
+  { title: "Live demos", desc: "At the stands in the 11:05 networking block each day." },
+  { title: "Networking lunch", desc: "Open seating, 13:30 – 14:30, with introductions continuing." },
 ];
 
 const days = [
-  { title: "Day 1 · Diagnostics", desc: "Diagnostics: approval, imaging, pathology and precision medicine. Meet chiefs of radiology and pathology, lab directors, genomics heads, regulators and payers." },
-  { title: "Day 2 · Care delivery", desc: "Care delivery and clinical operations. Meet COOs, CMOs, CFOs, CNOs, CMIOs, digital health leads, payers and procurement." },
+  { title: "Day 1 · Diagnostics", desc: "Meet radiology and pathology chiefs, lab directors, genomics heads, regulators and payers." },
+  { title: "Day 2 · Care delivery", desc: "Meet COOs, CMOs, CFOs, CNOs, CMIOs, digital health leads, payers and procurement." },
 ];
 
 const roles = [
-  "Hospital group CEO, COO and CFO",
-  "Chief Medical Officer",
-  "Chief Nursing Officer",
-  "Chief of Radiology",
-  "Chief of Pathology and Lab Director",
-  "Head of Genomics and Precision Medicine",
-  "CIO, CMIO and Chief AI or Data Officer",
-  "Head of Procurement and Biomedical Engineering",
-  "Payer CMO and Head of Claims",
-  "Regulator and Medical Device & IVD Registration Lead",
-  "Investor and Corporate Development Head",
+  "Hospital CEO, COO, CFO",
+  "CMO",
+  "CNO",
+  "Radiology chief",
+  "Pathology chief and lab director",
+  "Genomics head",
+  "CIO and CMIO",
+  "Procurement head",
+  "Payer CMO",
+  "Regulator",
+  "Investor",
 ];
 const tools = [
-  { title: "Attendee App", desc: "Your agenda, connections and introductions in one app.", href: "/dubai/healthcare/networking/attendee-app/" },
-  { title: "AI Matchmaking", desc: "Suggested connections based on your role, day and pillar.", href: "/dubai/healthcare/networking/ai-matchmaking/" },
-  { title: "Photo Gallery", desc: "Find your photos with AI face recognition.", href: "/dubai/healthcare/networking/photo-gallery/" },
+  { title: "Attendee App", desc: "Agenda and contacts in one place", href: "/dubai/healthcare/networking/attendee-app/" },
+  { title: "AI Matchmaking", desc: "Suggested connections", href: "/dubai/healthcare/networking/ai-matchmaking/" },
+  { title: "Photo Gallery", desc: "Find your photos", href: "/dubai/healthcare/networking/photo-gallery/" },
 ];
 
 export default function NetworkingPage() {
@@ -89,7 +89,7 @@ export default function NetworkingPage() {
         <CardGrid items={days} cols={2} light />
       </Section>
 
-      <Section id="buying-unit" title={<>The buying <span className="text-[#33B1BD]">unit.</span></>}>
+      <Section id="buying-unit" title={<>Who you will <span className="text-[#33B1BD]">meet.</span></>}>
         <div className="flex flex-wrap gap-3">
           {roles.map((r) => (
             <span key={r} className="px-5 py-2.5 rounded-[4px] border border-[#0069B8]/40 bg-[#002A4A]/50 text-[#F7F9FC] text-[15px] font-semibold">
@@ -113,12 +113,6 @@ export default function NetworkingPage() {
             </a>
           ))}
         </div>
-      </Section>
-
-      <Section surface="light" id="before-the-day" title={<>Your network starts <span className="text-[#0069B8]">before 2 June.</span></>}>
-        <p className="m-0 max-w-[760px] text-[#334A63] text-[18px] leading-relaxed">
-          Approved delegates and sponsors get early access to the attendee app to plan their day, see who is attending and flag the people they want to be introduced to.
-        </p>
       </Section>
 
       <StandardClosingBand />

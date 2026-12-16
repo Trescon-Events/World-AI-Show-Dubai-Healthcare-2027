@@ -4,9 +4,8 @@ import { Button, GradientText } from "../Shared";
 
 const metaChips = [
   "Wed 2 – Thu 3 June 2027",
-  "08:30 – 17:15 each day",
+  "08:30 – 17:15",
   "Dubai, UAE · Venue TBC",
-  "2-Day Executive Summit",
 ];
 
 export function HeroSection() {

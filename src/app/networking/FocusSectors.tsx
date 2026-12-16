@@ -1,18 +1,18 @@
 "use client";
 
 const segments = [
-  "Imaging and radiology",
-  "Pathology and laboratories",
+  "Imaging",
+  "Pathology and labs",
   "Hospital executives",
-  "Digital, data and IT leaders",
-  "Procurement and biomedical engineering",
-  "Independent chains and polyclinics",
+  "Digital and IT",
+  "Procurement",
+  "Chains and polyclinics",
   "Clinical service heads",
   "Payers and regulators",
-  "Genomics and precision medicine",
-  "Nursing, workforce and clinical operations",
+  "Genomics",
+  "Nursing and operations",
   "Government health bodies",
-  "Investors and corporate development",
+  "Investors",
 ];
 export function FocusSectors({ light = false }: { light?: boolean }) {
   return (

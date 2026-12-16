@@ -15,7 +15,7 @@ export function PartnersHero() {
           Partner with <span className="text-[#33B1BD]">World AI Show – Healthcare &amp; Diagnostics.</span>
         </h1>
         <p className="max-w-[780px] mt-6 mb-0 text-[#CCE1F1] text-[19px] leading-relaxed max-sm:text-base">
-          Seven packages, from Start-up and Exhibitor Pods to Headline, built around hosted introductions with named buyers, stage roles and turnkey stands from 4 sqm to 18 sqm that run both days.
+          Seven packages, from Start-up Pods to Headline, built around hosted introductions with named buyers, stage roles and stands from 4 sqm to 18 sqm that run both days.
         </p>
         <div className="mt-8">
           <a href="/dubai/healthcare/sponsorship-enquiry/" className="bb-btn-primary">

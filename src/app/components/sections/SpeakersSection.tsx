@@ -8,7 +8,7 @@ import { speakers as fallbackSpeakers } from "../../speakers/data";
 export function SpeakersSection({
   heading = (
     <>
-      Past faculty at <GradientText>World AI Show</GradientText>
+      Past speakers at <GradientText>World AI Show</GradientText>
     </>
   ),
 }: {
@@ -36,15 +36,19 @@ export function SpeakersSection({
         {/* Speakers Grid Container */}
         <div className="speaker-grid grid grid-cols-4 gap-[22px] max-[1080px]:grid-cols-3 max-[768px]:grid-cols-2 max-sm:grid-cols-1">
           {displaySpeakers.map((speaker, index) => (
-            <SpeakerCard
-              key={speaker.id}
-              name={speaker.name}
-              role={speaker.designation}
-              company={speaker.company}
-              image={speaker.image}
-              bio={speaker.bio}
-              index={index}
-            />
+            <div key={speaker.id} className="relative">
+              <span className="pointer-events-none absolute top-3 left-3 z-10 inline-flex items-center px-2.5 py-1 rounded-[4px] bg-[#08121E]/85 border border-[#009EAD]/50 text-[#33B1BD] font-sans text-[10px] font-bold uppercase tracking-[0.12em]">
+                Past speaker
+              </span>
+              <SpeakerCard
+                name={speaker.name}
+                role={speaker.designation}
+                company={speaker.company}
+                image={speaker.image}
+                bio={speaker.bio}
+                index={index}
+              />
+            </div>
           ))}
         </div>
 
@@ -68,7 +72,7 @@ export function SpeakersSection({
               Running AI on live patients, slides, claims or rosters? We want you on stage.
             </h3>
             <p className="m-0 text-[#CCE1F1] text-[16px] leading-[1.6]">
-              We are building a faculty of 60+ speakers and hosted VIPs across the two days: hospital group executives, chiefs of radiology and pathology, lab directors, genomics leads, nursing and operations leaders, payers and regulators with real deployment results.
+              We are building a faculty of 60+ speakers and hosted VIPs: hospital executives, radiology and pathology chiefs, lab and genomics leads, nursing and operations leaders, payers and regulators with real deployment results.
             </p>
           </div>
           <div className="shrink-0">

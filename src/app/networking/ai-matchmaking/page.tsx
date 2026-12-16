@@ -6,7 +6,7 @@ import { AIMatchmakingContent } from "./AIMatchmakingContent";
 
 export const metadata: Metadata = {
   title: "AI Matchmaking | World AI Show – Healthcare & Diagnostics | Dubai 2027",
-  description: "Meet the right people, every time. AI-assisted matchmaking and hosted introductions at World AI Show – Healthcare & Diagnostics, Dubai, 2–3 June 2027.",
+  description: "Meet the right people, every time. AI-assisted matchmaking and hosted introductions in Dubai, 2–3 June 2027.",
 };
 
 const subNav = ["Overview", "Attendee App", "AI Matchmaking", "Photo Gallery"];

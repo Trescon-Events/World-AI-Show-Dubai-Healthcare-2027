@@ -30,7 +30,7 @@ export function StandardClosingBand() {
           <div className="w-full h-[1px] bg-[#0069B8]/30 my-8" />
 
           <p className="m-0 font-sans text-[13px] font-semibold tracking-[0.12em] text-[#CCE1F1] uppercase">
-            2–3 June 2027 · Dubai, UAE · 2-Day Executive Summit · Co-located with World AI Show – Sovereign AI &amp; Cloud · Event by Trescon
+            2–3 June 2027 · Dubai, UAE · Co-located with World AI Show – Sovereign AI &amp; Cloud · Event by Trescon
           </p>
         </div>
       </div>

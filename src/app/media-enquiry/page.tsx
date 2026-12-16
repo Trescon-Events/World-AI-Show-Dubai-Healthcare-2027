@@ -26,19 +26,19 @@ export default function MediaEnquiryPage() {
 
             <div className="relative z-10 flex flex-col">
               <span className="text-[#F15928] font-sans text-[11px] font-extrabold uppercase tracking-[0.25em] mb-3">
-                Media partnerships · Dubai 2027
+                Media · Dubai 2027
               </span>
               <h1 className="m-0 text-white font-bold text-[clamp(28px,4vw,42px)] leading-tight tracking-[-0.01em] mb-4">
                 Become a media partner.
               </h1>
               <p className="m-0 text-[#CCE1F1] text-[16px] leading-relaxed mb-9">
-                Request media partnership or press accreditation for World AI Show – Healthcare &amp; Diagnostics, Dubai, 2–3 June 2027.
+                Request a partnership or press accreditation.
               </p>
 
               <HubspotForm portalId="2953901" formId="bd0b71bb-4579-4c2c-ab08-382892cf1909" region="na1" />
 
               <p className="m-0 mt-6 text-[#F7F9FC]/65 text-[13px] leading-relaxed">
-                We process your data under the UAE Personal Data Protection Law (PDPL). You can withdraw consent at any time.
+                We process your data under UAE PDPL. You can withdraw consent at any time.
               </p>
             </div>
           </div>

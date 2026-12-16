@@ -10,6 +10,7 @@ export const themeItems = [
     label: "01 Detect",
     day: "Day 1",
     question: "Which imaging AI is validated on GCC data and worth buying?",
+    shortScope: "Imaging IT, triage, radiology and screening AI.",
     scope:
       "Enterprise imaging IT, acute and neuro triage AI, radiology AI and teleradiology, AI orchestration and marketplaces, breast and lung screening AI, cardiac and quantitative imaging AI, MSK imaging AI, and point-of-care ultrasound.",
     onTheAgenda: [
@@ -27,6 +28,7 @@ export const themeItems = [
     label: "02 Diagnose",
     day: "Day 1",
     question: "How do labs move to digital pathology and AI-assisted diagnostics at scale?",
+    shortScope: "Pathology AI, IVD and lab economics.",
     scope:
       "Whole-slide digital pathology and pathology AI, histopathology and cytopathology AI, automated IVD lab economics, core lab, haematology, microbiology, AMR tracking, and point-of-care diagnostics.",
     onTheAgenda: [
@@ -43,6 +45,7 @@ export const themeItems = [
     label: "03 Personalise",
     day: "Day 1",
     question: "How does genomic data become routine clinical decisions?",
+    shortScope: "Genome programmes, pharmacogenomics, precision oncology.",
     scope:
       "National genome programmes, clinical pharmacogenomics, precision oncology, liquid biopsy, companion diagnostics, and biobank data integration.",
     onTheAgenda: [
@@ -56,8 +59,9 @@ export const themeItems = [
     index: "04",
     name: "Reimburse",
     label: "04 Reimburse",
-    day: "Day 1 and Day 2",
+    day: "Day 1 and 2",
     question: "What does it take to get healthcare AI approved and paid for?",
+    shortScope: "SaMD pathways, payer coverage, HTA, claims AI.",
     scope:
       "Federal EDE SaMD and IVD pathways, DoH and DHA clinical AI risk governance, payer coverage, HTA, outcome-based payment and tariff codes, and claims and revenue-cycle AI.",
     onTheAgenda: [
@@ -77,6 +81,7 @@ export const themeItems = [
     label: "05 Deliver and Buy",
     day: "Day 2",
     question: "How do hospitals run AI across the care pathway, and who funds it?",
+    shortScope: "Ambient AI, population health, virtual care, workforce, procurement.",
     scope:
       "Ambient documentation and clinical copilots, population health and predictive care, virtual care and the digital front door, mental health and digital therapeutics, workforce and rostering AI, enterprise procurement and integration, and sovereign cloud and healthcare cybersecurity.",
     onTheAgenda: [
@@ -93,10 +98,10 @@ export const themeItems = [
 
 export const programmeAtAGlanceTiles = [
   { num: "6", title: "buyer-led panels", desc: "three a day, 40 minutes each" },
-  { num: "10", title: "keynotes and fireside chats", desc: "including a government keynote each morning" },
-  { num: "8", title: "case studies and 1:2 buyer/seller sessions", desc: "each built around a named buyer" },
+  { num: "10", title: "keynotes and fireside chats", desc: "a government keynote each morning" },
+  { num: "8", title: "case studies and 1:2 sessions", desc: "each built around a named buyer" },
   { num: "8", title: "closed-door roundtables", desc: "four a day, 15–25 buyers each" },
-  { num: "2", title: "closed-door VIP breakfasts", desc: "one each morning, by invitation" },
+  { num: "2", title: "closed-door VIP breakfasts", desc: "one each morning" },
   { num: "10", title: "showcase pitches", desc: "five 5-minute pitches each afternoon" },
 ];
 export function AgendaSection({
@@ -105,8 +110,8 @@ export function AgendaSection({
       Five pillars <GradientText>across two days.</GradientText>
     </>
   ),
-  subtitle = "The programme",
-  description = "From imaging and pathology to genomics, payment and care delivery: each pillar answers one question buyers must settle before healthcare AI scales.",
+  subtitle = "Five pillars",
+  description = "Each pillar answers one question buyers must settle before healthcare AI scales.",
   showSixBlocks = true,
   showDetailedPillarMeta = false,
 }: {
@@ -190,6 +195,12 @@ export function AgendaSection({
                     {theme.question}
                   </h3>
 
+                  {!showDetailedPillarMeta && (
+                    <p className="m-0 text-[#475D75] text-[14.5px] leading-[1.55]">
+                      {theme.shortScope}
+                    </p>
+                  )}
+
                   <div
                     className={`grid transition-all duration-300 ease-out overflow-hidden ${
                       isExpanded
@@ -240,8 +251,8 @@ export function AgendaSection({
         {/* Button under Five Pillars */}
         {!showDetailedPillarMeta && (
           <div className="mt-10 flex justify-center">
-            <a href="/dubai/healthcare/agenda/agenda/" className="bb-btn-primary">
-              View the Agenda <span className="bb-btn-arrow">→</span>
+            <a href="/dubai/healthcare/agenda/themes/" className="bb-btn-primary">
+              Explore the pillars <span className="bb-btn-arrow">→</span>
             </a>
           </div>
         )}

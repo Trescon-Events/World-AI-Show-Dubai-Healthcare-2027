@@ -7,7 +7,7 @@ import { agendaSubNav } from "../subNav";
 export const metadata: Metadata = {
   title: "Call for Speakers | World AI Show – Healthcare & Diagnostics | Dubai 2027",
   description:
-    "Speak at World AI Show – Healthcare & Diagnostics, 2–3 June 2027. We are looking for hospital, lab, genomics, nursing, operations, payer and regulatory leaders with live deployment evidence.",
+    "Speak at World AI Show – Healthcare & Diagnostics, 2–3 June 2027. We want hospital, lab, payer and regulatory leaders with live deployment evidence.",
 };
 
 export default function CallForSpeakersPage() {

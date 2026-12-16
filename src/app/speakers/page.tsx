@@ -9,7 +9,7 @@ import { FooterSection } from "../components/sections/FooterSection";
 export const metadata: Metadata = {
   title: "Speakers | World AI Show – Healthcare & Diagnostics | Dubai 2027",
   description:
-    "Meet the hospital, lab, genomics, operations, payer and regulatory leaders speaking at World AI Show – Healthcare & Diagnostics, Dubai, 2–3 June 2027.",
+    "Meet the hospital, lab, payer and regulatory leaders speaking at World AI Show – Healthcare & Diagnostics, Dubai, 2–3 June 2027.",
 };
 
 export default function SpeakersPage() {

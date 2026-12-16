@@ -7,7 +7,7 @@ import { agendaSubNav } from "../subNav";
 export const metadata: Metadata = {
   title: "Why Dubai, Why June 2027 | World AI Show – Healthcare & Diagnostics",
   description:
-    "Why the UAE and why June 2027: national health data infrastructure, matured clinical AI regulation, value-based insurance, care-delivery pressure and H2 procurement decisions.",
+    "Why the UAE and why June 2027: matured clinical AI regulation, value-based insurance, national genomics and H2 procurement decisions.",
 };
 
 export default function VisionPage() {

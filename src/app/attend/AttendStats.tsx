@@ -50,18 +50,35 @@ function Counter({ end, prefix = "", suffix = "", duration = 1500 }: { end: numb
   );
 }
 
-const statsData: { number?: number; text?: string; prefix?: string; suffix?: string; label: string }[] = [
-  { number: 300, prefix: "", suffix: "+", label: "Decision-makers across two days" },
-  { text: "75–80%", label: "Targeted buyers" },
+type StatItem = { number?: number; text?: string; prefix?: string; suffix?: string; label: string };
+
+const overviewStatsData: StatItem[] = [
+  { number: 300, prefix: "", suffix: "+", label: "Decision-makers" },
+  { text: "75–80%", label: "Buyers" },
   { number: 60, prefix: "", suffix: "+", label: "Speakers & hosted VIPs" },
   { number: 8, prefix: "", suffix: "", label: "Closed-door roundtables" },
   { number: 48, prefix: "", suffix: "", label: "World AI Show editions" },
 ];
 
-export function AttendStats({ theme = "light" }: { theme?: "dark" | "light" }) {
+const sponsorStatsData: StatItem[] = [
+  { number: 300, prefix: "", suffix: "+", label: "Decision-makers" },
+  { text: "75–80%", label: "Buyers" },
+  { text: "6–10", label: "Hosted introductions" },
+  { text: "1 stand", label: "Both days" },
+];
+
+export function AttendStats({
+  theme = "light",
+  variant = "overview",
+}: {
+  theme?: "dark" | "light";
+  variant?: "overview" | "sponsor";
+}) {
   const isLight = theme === "light";
+  const statsData = variant === "sponsor" ? sponsorStatsData : overviewStatsData;
+  const gridCols = variant === "sponsor" ? "grid-cols-4" : "grid-cols-5";
   return (
-    <div className="grid grid-cols-5 gap-4 max-[980px]:grid-cols-2 max-sm:grid-cols-1">
+    <div className={`grid ${gridCols} gap-4 max-[980px]:grid-cols-2 max-sm:grid-cols-1`}>
       {statsData.map((stat) => (
         <article
           className={

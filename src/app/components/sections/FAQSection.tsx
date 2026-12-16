@@ -3,6 +3,41 @@
 import { useState } from "react";
 import { GradientText } from "../Shared";
 
+export const homeFaqs = [
+  {
+    q: "What is World AI Show – Healthcare & Diagnostics?",
+    a: "A two-day Dubai executive summit bringing 300+ hospital, lab, payer and regulator decision-makers into one curated room, with 75–80% targeted as buyers and every sponsor matched to them in advance.",
+  },
+  {
+    q: "When and where is it?",
+    a: "Wednesday 2 and Thursday 3 June 2027, 08:30 – 17:15 each day, in Dubai. The venue will be announced soon.",
+  },
+  {
+    q: "How are the two days different?",
+    a: "Day 1 is diagnostics: approval, imaging, pathology and precision medicine. Day 2 is care delivery and clinical operations. Many hospital groups send different leaders each day.",
+  },
+  {
+    q: "Who attends?",
+    a: "Hospital group executives, radiology and pathology chiefs, lab directors, genomics leads, nursing and operations leaders, CIOs, procurement heads, payers, regulators and investors.",
+  },
+  {
+    q: "How do I attend?",
+    a: "Qualified buyers apply for a complimentary Delegate Pass. Solution providers book a capped, paid Business Pass or take part through sponsorship.",
+  },
+  {
+    q: "How does meeting sponsors work?",
+    a: "No pre-booked slots. Our team introduces named buyers to sponsors in person at their stands during networking and lunch.",
+  },
+  {
+    q: "What is the Sovereign AI & Cloud event?",
+    a: "A separate event at the same venue on the same dates, with its own hall, agenda and buyer list.",
+  },
+  {
+    q: "Who organises the summit?",
+    a: "Trescon, the team behind 48 editions of World AI Show across Asia-Pacific and the Middle East and North Africa.",
+  },
+];
+
 export const healthcareFaqs = [
   {
     q: "What is World AI Show – Healthcare & Diagnostics?",
@@ -60,7 +95,7 @@ export const healthcareFaqs = [
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: healthcareFaqs.map((item) => ({
+  mainEntity: homeFaqs.map((item) => ({
     "@type": "Question",
     name: item.q,
     acceptedAnswer: {
@@ -89,7 +124,7 @@ export function FAQSection() {
           data-aos-delay="120"
           className="w-full mx-auto mt-12 p-[26px_16px] border border-[#CCE1F1] rounded-[10px] bg-white shadow-[0_14px_38px_rgba(8,18,30,0.06)] max-sm:p-3"
         >
-          {healthcareFaqs.map((faq, index) => {
+          {homeFaqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (
               <details

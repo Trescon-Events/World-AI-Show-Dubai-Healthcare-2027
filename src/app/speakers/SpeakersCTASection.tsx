@@ -26,16 +26,16 @@ export function SpeakersCTASection() {
         <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-7 items-stretch overflow-visible">
           <article className="relative p-10 max-sm:p-7 rounded-[12px] border border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.05)] hover:border-[#0069B8] hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
             <div>
-              <div className="grid grid-cols-3 gap-3 mb-8 p-4 rounded-[8px] border border-[#CCE1F1] bg-[#F7F9FC] max-sm:grid-cols-1">
+              <div className="grid grid-cols-3 gap-3 mb-7 p-4 rounded-[8px] border border-[#CCE1F1] bg-[#F7F9FC] max-sm:grid-cols-1">
                 <Stat value="300+" label="Decision-makers" color="#0069B8" />
                 <Stat value="60+" label="Speakers & hosted VIPs" color="#0069B8" />
                 <Stat value="2–3 Jun 2027" label="Dubai" color="#08121E" />
               </div>
-              <p className="m-0 text-[#334A63] text-[17px] leading-[1.65]">
-                Delegate Pass: complimentary, by invitation, for qualified hospital, lab, payer and regulator leaders.
+              <p className="m-0 text-[#08121E] font-semibold text-[18px] leading-[1.5]">
+                Delegate Pass · Complimentary, by invitation
               </p>
             </div>
-            <div className="mt-9 pt-6 border-t border-[#CCE1F1]">
+            <div className="mt-8 pt-6 border-t border-[#CCE1F1]">
               <a href="/dubai/healthcare/attend/delegate/" className="bb-btn-primary max-sm:w-full">
                 Apply for Delegate Pass <Arrow />
               </a>
@@ -44,15 +44,15 @@ export function SpeakersCTASection() {
 
           <article className="relative p-10 max-sm:p-7 rounded-[12px] border border-[#CCE1F1] bg-white shadow-[0_12px_32px_rgba(8,18,30,0.05)] hover:border-[#0069B8] hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between">
             <div>
-              <div className="grid grid-cols-2 gap-3 mb-8 p-4 rounded-[8px] border border-[#CCE1F1] bg-[#F7F9FC] max-sm:grid-cols-1">
+              <div className="grid grid-cols-2 gap-3 mb-7 p-4 rounded-[8px] border border-[#CCE1F1] bg-[#F7F9FC] max-sm:grid-cols-1">
                 <Stat value="4–18 sqm" label="Stands for both days" color="#0069B8" />
                 <Stat value="6–10" label="Hosted introductions" color="#0069B8" />
               </div>
-              <p className="m-0 text-[#334A63] text-[17px] leading-[1.65]">
-                Put your team in front of the named buyers who approve, reimburse and buy healthcare AI.
+              <p className="m-0 text-[#08121E] font-semibold text-[18px] leading-[1.5]">
+                6–10 hosted introductions · Stands from 4 to 18 sqm
               </p>
             </div>
-            <div className="mt-9 pt-6 border-t border-[#CCE1F1]">
+            <div className="mt-8 pt-6 border-t border-[#CCE1F1]">
               <a href="/dubai/healthcare/sponsorship-enquiry/" className="bb-btn-primary max-sm:w-full">
                 Enquire for Sponsorship <Arrow />
               </a>

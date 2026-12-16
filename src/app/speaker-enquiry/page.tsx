@@ -32,13 +32,13 @@ export default function SpeakerEnquiryPage() {
                 Apply to speak.
               </h1>
               <p className="m-0 text-[#CCE1F1] text-[16px] leading-relaxed mb-9">
-                Share the deployment you would present, the day it fits and the format that suits it. Every session must state the problem, the regulatory and deployment status, the supplier's role and the measurable result.
+                Share the deployment, the result and the day it fits.
               </p>
 
               <HubspotForm portalId="2953901" formId="93555166-fc6e-4d46-a81f-faf27cc15b2a" region="na1" />
 
               <p className="m-0 mt-6 text-[#F7F9FC]/65 text-[13px] leading-relaxed">
-                We process your data under the UAE Personal Data Protection Law (PDPL). You can withdraw consent at any time.
+                We process your data under UAE PDPL. You can withdraw consent at any time.
               </p>
             </div>
           </div>

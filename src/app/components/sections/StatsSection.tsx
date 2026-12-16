@@ -45,8 +45,8 @@ function Counter({ end, suffix = "", duration = 1400 }: CounterProps) {
 }
 
 const statsData = [
-  { icon: "/dubai/healthcare/icons/stats/1.svg", number: 300, suffix: "+", label: "Decision-makers across the two days" },
-  { icon: "/dubai/healthcare/icons/stats/3.svg", number: 75, suffix: "–80%", label: "Targeted buyers in the room" },
+  { icon: "/dubai/healthcare/icons/stats/1.svg", number: 300, suffix: "+", label: "Decision-makers across two days" },
+  { icon: "/dubai/healthcare/icons/stats/3.svg", number: 75, suffix: "–80%", label: "Targeted buyers" },
   { icon: "/dubai/healthcare/icons/stats/2.svg", number: 60, suffix: "+", label: "Speakers and hosted VIPs" },
   { icon: "/dubai/healthcare/icons/stats/4.svg", number: 8, suffix: "", label: "Closed-door roundtables" },
   { icon: "/dubai/healthcare/icons/stats/5.svg", number: 5, suffix: "", label: "Content pillars" },

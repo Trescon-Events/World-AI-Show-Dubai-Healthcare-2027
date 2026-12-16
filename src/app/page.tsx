@@ -1,4 +1,4 @@
-import { GlobalPopup } from "./components/GlobalPopup";
+import type { Metadata } from "next";
 import { Header } from "./components/sections/Header";
 import { HeroSection } from "./components/sections/HeroSection";
 import { StatsSection } from "./components/sections/StatsSection";
@@ -15,10 +15,15 @@ import { OrganizerSection } from "./components/sections/OrganizerSection";
 import { CTASection } from "./components/sections/CTASection";
 import { FooterSection } from "./components/sections/FooterSection";
 
+export const metadata: Metadata = {
+  title: "World AI Show – Healthcare & Diagnostics | Dubai · 2–3 June 2027",
+  description:
+    "The two-day Dubai executive summit where healthcare AI gets approved, reimbursed and bought. Day 1: diagnostics. Day 2: care delivery. 2–3 June 2027.",
+};
+
 export default function Home() {
   return (
     <main className="relative flex flex-col min-h-screen overflow-x-clip bg-[#08121E]">
-      <GlobalPopup />
       <Header />
       <HeroSection />
       <StatsSection />

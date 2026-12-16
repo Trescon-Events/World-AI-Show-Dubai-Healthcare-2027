@@ -15,8 +15,8 @@ const orgTypes = [
 ];
 const pillars = ["Detect", "Diagnose", "Personalise", "Reimburse", "Buy"];
 const roles = ["Approve", "Fund", "Evaluate", "Deploy", "Influence"];
-const days = ["Day 1 · Diagnostics", "Day 2 · Care delivery", "Both"];
-const horizons = ["Within 6 months", "6–12 months", "12+ months", "Not buying"];
+const days = ["Day 1", "Day 2", "Both"];
+const horizons = ["<6 months", "6–12", "12+", "Not buying"];
 
 const inputClass =
   "w-full min-h-[48px] px-4 py-3 rounded-[6px] border border-[#CCE1F1]/20 bg-[#002A4A]/45 text-white text-[14.5px] placeholder:text-slate-300/45 focus:outline-none focus:border-[#009EAD] focus:bg-[#003F6E]/55 focus:shadow-[0_0_0_1px_#009EAD] [&>option]:bg-[#08121E]";
@@ -59,7 +59,7 @@ export function DelegateApplicationForm() {
       <div className="p-8 border border-[#009EAD]/55 rounded-[10px] bg-[#002A4A]/50 text-center" role="status">
         <h3 className="m-0 mb-3 text-white font-bold text-[26px]">Application received.</h3>
         <p className="m-0 text-[#CCE1F1] text-[17px] leading-[1.6]">
-          Each application is checked against an active clinical, diagnostic, regulatory, reimbursement or procurement mandate. Approved delegates receive their pass and early access to the attendee app.
+          We check for an active mandate. Approved delegates receive their pass and app access.
         </p>
       </div>
     );
@@ -83,7 +83,7 @@ export function DelegateApplicationForm() {
         </Field>
       </div>
 
-      <Field label="Which day(s) will you attend?">
+      <Field label="Day">
         <select className={inputClass} name="days" required defaultValue="">
           <option value="" disabled>Select</option>
           {days.map((d) => <option key={d} value={d}>{d}</option>)}
@@ -91,7 +91,7 @@ export function DelegateApplicationForm() {
       </Field>
 
       <fieldset className="m-0 p-0 border-0">
-        <legend className="mb-2 text-[14px] font-semibold text-[#CCE1F1]">Programmes or areas you are responsible for</legend>
+        <legend className="mb-2 text-[14px] font-semibold text-[#CCE1F1]">Pillars you are responsible for</legend>
         <div className="flex flex-wrap gap-x-6 gap-y-2 text-[15px] text-[#CCE1F1]">
           {pillars.map((p) => (
             <label key={p} className="flex items-center gap-2">
@@ -109,7 +109,7 @@ export function DelegateApplicationForm() {
         </select>
       </Field>
 
-      <Field label="When do you expect to buy?">
+      <Field label="Buying horizon">
         <select className={inputClass} name="buyingHorizon" required defaultValue="">
           <option value="" disabled>Select</option>
           {horizons.map((h) => <option key={h} value={h}>{h}</option>)}
@@ -117,18 +117,18 @@ export function DelegateApplicationForm() {
       </Field>
 
       <div className="grid grid-cols-2 gap-5 max-sm:grid-cols-1">
-        <YesNo name="roundtable" legend="Interested in a closed-door roundtable?" />
-        <YesNo name="introductions" legend="Open to hosted introductions with solution providers?" />
+        <YesNo name="roundtable" legend="Roundtable interest" />
+        <YesNo name="introductions" legend="Hosted introductions" />
       </div>
 
       <div className="grid gap-3 text-[14px] text-[#CCE1F1] leading-snug">
         <label className="flex items-start gap-3">
           <input type="checkbox" name="consentSponsors" className="mt-1 accent-[#009EAD]" />
-          <span>Optional: share my contact details with sponsors I meet (UAE PDPL).</span>
+          <span>Optional: share my details with sponsors I meet (UAE PDPL).</span>
         </label>
         <label className="flex items-start gap-3">
           <input type="checkbox" name="consentUpdates" className="mt-1 accent-[#009EAD]" />
-          <span>Optional: receive updates about World AI Show events.</span>
+          <span>Optional: World AI Show updates.</span>
         </label>
       </div>
 

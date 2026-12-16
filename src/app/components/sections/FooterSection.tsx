@@ -5,7 +5,7 @@ export function FooterSection() {
     <footer className="relative py-12 sm:py-14 pb-8 bg-[#08121E] border-t border-[#009EAD]/35 overflow-visible" id="footer">
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         {/* Footer Top Column Grid */}
-        <div className="grid grid-cols-[1.5fr_0.75fr_0.95fr_0.95fr_0.75fr] gap-[36px] pb-[48px] border-b border-white/25 max-[1080px]:grid-cols-2 max-sm:grid-cols-1 max-sm:gap-[36px]">
+        <div className="grid grid-cols-[1.6fr_0.85fr_1fr_0.85fr] gap-[36px] pb-[48px] border-b border-white/25 max-[1080px]:grid-cols-2 max-sm:grid-cols-1 max-sm:gap-[36px]">
           {/* Brand block */}
           <div className="flex flex-col max-[1080px]:col-span-2 max-sm:col-span-1">
             <img
@@ -15,14 +15,11 @@ export function FooterSection() {
               height={94}
               className="w-[min(320px,100%)] h-auto object-contain mb-4 select-none"
             />
-            <p className="max-w-[400px] m-0 mt-1 text-[#CCE1F1] text-[14.5px] leading-[1.6]">
+            <p className="max-w-[420px] m-0 mt-1 text-[#CCE1F1] text-[14.5px] leading-[1.6]">
               World AI Show – Healthcare &amp; Diagnostics is the two-day Dubai executive summit where healthcare AI gets approved, reimbursed and bought. Convening 300+ decision-makers from hospital groups, laboratories, payers and regulators on 2–3 June 2027 in Dubai. Event by Trescon.
             </p>
             <p className="m-0 mt-4 text-[#33B1BD] font-mono text-[12px] font-semibold leading-relaxed">
-              Wednesday 2 and Thursday 3 June 2027 · 08:30 – 17:15 each day · Dubai, UAE (venue to be confirmed)
-            </p>
-            <p className="m-0 mt-2 text-[#CCE1F1] text-[13.5px] leading-relaxed">
-              Co-located with World AI Show – Sovereign AI &amp; Cloud
+              Wed 2 – Thu 3 June 2027 · 08:30 – 17:15 · Dubai, UAE (venue TBC)
             </p>
           </div>
 
@@ -54,7 +51,7 @@ export function FooterSection() {
               Attend
             </h3>
             <a href="/dubai/healthcare/attend/delegate/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Delegate Pass (Complimentary)
+              Delegate Pass
             </a>
             <a href="/dubai/healthcare/attend/#two-ways" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
               Business Pass
@@ -62,37 +59,15 @@ export function FooterSection() {
             <a href="/dubai/healthcare/attend/sponsor/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
               Sponsor &amp; Exhibit
             </a>
-            <a href="/dubai/healthcare/attend/association-partner/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Ecosystem &amp; Alliance Partner Table
-            </a>
             <a href="/dubai/healthcare/attend/media-partner/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
               Media Partner
             </a>
             <a href="/dubai/healthcare/attend/association-partner/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Association Partner
+              Association &amp; Ecosystem Partner
             </a>
           </div>
 
-          {/* Column 3: Get involved */}
-          <div className="flex flex-col gap-[14px]">
-            <h3 className="m-0 mb-1 text-white text-[12px] font-bold uppercase tracking-[0.12em] select-none">
-              Get involved
-            </h3>
-            <a href="/dubai/healthcare/attend/delegate/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Apply for Delegate Pass
-            </a>
-            <a href="/dubai/healthcare/sponsorship-enquiry/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Enquire for Sponsorship
-            </a>
-            <a href="/dubai/healthcare/speaker-enquiry/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Apply to Speak
-            </a>
-            <a href="/dubai/healthcare/media-enquiry/" className="text-[#99C3E3] text-[14.5px] hover:text-[#33B1BD] transition-colors duration-150 py-0.5">
-              Apply for Media Partnership
-            </a>
-          </div>
-
-          {/* Column 4: Organiser */}
+          {/* Column 3: Organiser */}
           <div className="flex flex-col gap-[14px]">
             <h3 className="m-0 mb-1 text-white text-[12px] font-bold uppercase tracking-[0.12em] select-none">
               Organiser
@@ -120,13 +95,10 @@ export function FooterSection() {
         <div className="flex items-center justify-between gap-6 pt-[30px] max-md:flex-col max-md:items-start">
           <div className="space-y-1.5">
             <p className="m-0 text-[#33B1BD] font-mono text-[12px] font-semibold leading-relaxed">
-              #WorldAIShow #WAISHealthcare #HealthcareAI #DiagnosticsAI #ClinicalAI
+              #WorldAIShow #WAISHealthcare #HealthcareAI
             </p>
             <p className="m-0 text-[#66A5D4] font-mono text-[12.5px] leading-relaxed">
-              © 2026–2027 World AI Show – Healthcare &amp; Diagnostics. All rights reserved. Event by Trescon.
-            </p>
-            <p className="m-0 text-[#66A5D4] text-[12px] leading-relaxed">
-              Attendee contact data is shared only with the attendee&apos;s consent under the UAE Personal Data Protection Law (PDPL).
+              © 2026–2027 World AI Show – Healthcare &amp; Diagnostics. Event by Trescon. Contact data is shared only with consent under UAE PDPL.
             </p>
           </div>
           <div className="flex gap-3 shrink-0">

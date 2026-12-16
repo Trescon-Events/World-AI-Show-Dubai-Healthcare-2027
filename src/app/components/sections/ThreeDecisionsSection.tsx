@@ -6,27 +6,27 @@ export const threeDecisionsData = [
   {
     key: "Approve",
     question:
-      "Which AI tools regulators clear for use, and what do international reliance and local GCC validation require from vendors and hospitals?",
+      "Which AI tools do regulators clear for use, and what do international reliance and local GCC validation require?",
     inTheRoom:
-      "Federal and emirate regulators, medical device and IVD registration leads, hospital chief quality and safety officers",
+      "Federal and emirate regulators, device and IVD registration leads, hospital quality and safety officers",
     accent: "border-t-[#0069B8]",
     badge: "text-[#0069B8] bg-[#0069B8]/10 border-[#0069B8]/30",
   },
   {
     key: "Reimburse",
     question:
-      "What will payers cover, and on what clinical, health technology assessment and economic evidence?",
+      "What will payers cover, and on what clinical, HTA and economic evidence?",
     inTheRoom:
-      "Payer CMOs, heads of claims and medical management, utilisation management, actuarial and health insurance policy leads",
+      "Payer CMOs, heads of claims and medical management, actuarial and policy leads",
     accent: "border-t-[#009EAD]",
     badge: "text-[#33B1BD] bg-[#009EAD]/10 border-[#009EAD]/30",
   },
   {
     key: "Buy and deploy",
     question:
-      "How do hospital groups and reference labs fund, standardise and run AI across the care pathway, beyond single-disease pilots?",
+      "How do hospital groups and labs fund, standardise and run AI across the care pathway, beyond single-disease pilots?",
     inTheRoom:
-      "Hospital group CEOs, COOs, CMOs, CFOs and CNOs, chiefs of radiology and pathology, lab directors, CIOs, procurement and biomedical heads",
+      "Hospital group C-suite, radiology and pathology chiefs, lab directors, CIOs, procurement and biomedical heads",
     accent: "border-t-[#F15928]",
     badge: "text-[#F15928] bg-[#F15928]/10 border-[#F15928]/30",
   },
@@ -53,7 +53,7 @@ export function ThreeDecisionsSection({
               isDark ? "text-[#33B1BD]" : "text-[#0069B8]"
             }`}
           >
-            The three decisions that matter
+            The three decisions
           </span>
           <h2
             data-aos="fade-up"

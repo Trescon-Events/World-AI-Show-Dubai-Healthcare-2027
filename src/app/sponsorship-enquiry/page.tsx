@@ -26,19 +26,19 @@ export default function SponsorshipEnquiryPage() {
 
             <div className="relative z-10 flex flex-col">
               <span className="text-[#F15928] font-sans text-[11px] font-extrabold uppercase tracking-[0.25em] mb-3">
-                Sponsorship &amp; exhibition · Dubai 2027
+                Sponsorship · Dubai 2027
               </span>
               <h1 className="m-0 text-white font-bold text-[clamp(28px,4vw,42px)] leading-tight tracking-[-0.01em] mb-4">
                 Meet the buyers who approve, reimburse and buy healthcare AI.
               </h1>
               <p className="m-0 text-[#CCE1F1] text-[16px] leading-relaxed mb-9">
-                Tell us about your company and who you want to meet on 2–3 June 2027. We will send the Sponsorship Prospectus and recommend the right package.
+                Tell us who you want to meet. We will send the prospectus.
               </p>
 
               <HubspotForm portalId="2953901" formId="df95eea7-9ada-4e00-b9b4-f5ff2f805a46" region="na1" />
 
               <p className="m-0 mt-6 text-[#F7F9FC]/65 text-[13px] leading-relaxed">
-                We process your data under the UAE Personal Data Protection Law (PDPL). You can withdraw consent at any time.
+                We process your data under UAE PDPL. You can withdraw consent at any time.
               </p>
             </div>
           </div>

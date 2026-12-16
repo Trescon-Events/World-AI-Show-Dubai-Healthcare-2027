@@ -5,18 +5,18 @@ import { GradientText } from "../Shared";
 const days = [
   {
     id: "day-1-card",
-    kicker: "Wednesday 2 June",
-    title: "Diagnostics: approval, imaging, pathology and precision medicine",
-    body: "For chiefs of radiology and pathology, lab directors, genomics heads, regulators and payers. The question every session answers: is it approved, is it validated here, will it be paid for?",
+    kicker: "Day 1",
+    title: "Wed 2 June · Diagnostics",
+    body: "For radiology and pathology chiefs, lab directors, genomics heads, regulators and payers. Every session asks: is it approved, validated here, and paid for?",
     button: "Day 1 Agenda",
     href: "/dubai/healthcare/agenda/agenda/#day-1",
     accent: "border-t-[#0069B8]",
   },
   {
     id: "day-2-card",
-    kicker: "Thursday 3 June",
-    title: "Care delivery and clinical operations",
-    body: "For COOs, CMOs, CFOs, CNOs, CMIOs, digital health leads, payers and procurement. The question every session answers: does it work in the workflow, what did it change, what does it cost to run?",
+    kicker: "Day 2",
+    title: "Thu 3 June · Care delivery",
+    body: "For COOs, CMOs, CFOs, CNOs, CMIOs, digital health leads, payers and procurement. Every session asks: does it work in the workflow, and what does it cost to run?",
     button: "Day 2 Agenda",
     href: "/dubai/healthcare/agenda/agenda/#day-2",
     accent: "border-t-[#F15928]",
@@ -29,7 +29,7 @@ export function TwoDaysSection() {
       <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
         <div className="max-w-[900px] mb-10">
           <span className="inline-block font-sans text-[12px] font-bold uppercase tracking-[0.14em] mb-3 text-[#0069B8]">
-            Two days, built for two different rooms
+            Two days, two rooms
           </span>
           <h2
             data-aos="fade-up"
@@ -38,7 +38,7 @@ export function TwoDaysSection() {
             Day 1 gets it approved and reimbursed. <GradientText>Day 2 gets it deployed.</GradientText>
           </h2>
           <p data-aos="fade-up" data-aos-delay="80" className="m-0 text-[17px] leading-[1.65] max-sm:text-[15.5px] text-[#334A63]">
-            The two days are deliberately built for two different rooms. Day 1 is the diagnostics day: it leads with regulatory approval and runs through imaging AI validated on GCC data, digital pathology and lab economics, precision medicine, and the payer evidence that makes diagnostic AI bankable. Day 2 is care delivery and clinical operations: ambient documentation and clinical copilots, population health and predictive care, claims and revenue cycle, virtual care and the digital front door, mental health, workforce, and enterprise procurement.
+            Day 1 is the diagnostics day: regulatory approval, imaging AI validated on GCC data, digital pathology and lab economics, precision medicine, and the payer evidence that makes diagnostic AI bankable. Day 2 is care delivery and clinical operations: ambient documentation, population health, claims and revenue cycle, virtual care, mental health, workforce and enterprise procurement.
           </p>
         </div>
 

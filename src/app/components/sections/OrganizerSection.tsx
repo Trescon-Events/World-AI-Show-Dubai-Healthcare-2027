@@ -3,11 +3,9 @@
 const tresconStats = [
   { value: "500+", label: "Events" },
   { value: "500,000+", label: "Attendees" },
-  { value: "1M+", label: "Connections" },
   { value: "5,000+", label: "Exhibitors" },
-  { value: "3,500+", label: "Investors" },
   { value: "3,000+", label: "Speakers" },
-  { value: "500+", label: "Association and media partners" },
+  { value: "3,500+", label: "Investors" },
   { value: "120+", label: "Countries" },
 ];
 
@@ -37,10 +35,10 @@ export function OrganizerSection() {
 
             <div className="flex flex-col">
               <h2 className="m-0 mb-3 text-white font-bold text-[clamp(26px,3.2vw,38px)] leading-[1.12] tracking-[-0.02em]">
-                48 editions of World AI Show. 500+ events worldwide.
+                Event by Trescon. 48 editions of World AI Show.
               </h2>
               <p className="m-0 text-[#CCE1F1] text-[16px] leading-[1.65]">
-                Trescon is a global business events and services company, active for over a decade. World AI Show is one of its signature series, with 48 completed editions across Asia-Pacific and the Middle East and North Africa.
+                Trescon is a global business events and services company, active for over a decade. World AI Show is one of its signature series.
               </p>
 
               <div className="mt-6">
@@ -56,8 +54,8 @@ export function OrganizerSection() {
             </div>
           </div>
 
-          {/* 8 Trescon Heritage Stats */}
-          <div className="grid grid-cols-4 gap-4 mt-10 pt-8 border-t border-[#0069B8]/25 max-lg:grid-cols-2 max-sm:grid-cols-2">
+          {/* 6 Trescon Heritage Stats */}
+          <div className="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-[#0069B8]/25 max-lg:grid-cols-2 max-sm:grid-cols-2">
             {tresconStats.map((st) => (
               <div
                 key={st.label}
