@@ -5,7 +5,7 @@ import { Button } from "../Shared";
 export function HeroSection() {
   return (
     <section
-      className="hero-bg relative min-h-[100svh] flex items-center overflow-hidden max-sm:min-h-[680px]"
+      className="hero-bg relative min-h-[calc(100svh-72px)] flex items-center overflow-hidden max-sm:min-h-[600px]"
       id="home"
     >
       {/* Background Video Layer */}
@@ -32,7 +32,7 @@ export function HeroSection() {
       />
 
       {/* Hero Content — Compact Above-the-Fold Executive Layout */}
-      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 relative z-10 mx-auto pt-[86px] pb-[76px] max-sm:pt-[84px] max-sm:pb-[64px] flex flex-col items-start text-left">
+      <div className="w-full max-w-[1320px] px-4 sm:px-8 lg:px-10 relative z-10 mx-auto pt-[86px] pb-[40px] max-sm:pt-[84px] max-sm:pb-[36px] flex flex-col items-start text-left">
         {/* Large Co-Located Hero Logo Lockup */}
         <div data-aos="fade-down" data-aos-delay="20" className="mb-5">
           {/* eslint-disable-next-line @next/next/no-img-element */}

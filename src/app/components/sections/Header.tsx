@@ -186,31 +186,80 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
           <Logo />
 
           {/* Desktop Navigation Links */}
-          <div className="flex justify-center gap-[18px] xl:gap-[26px] text-[13.5px] xl:text-[14.5px] font-medium text-[#CCE1F1] max-[1200px]:hidden h-full items-center">
+          <div className="flex justify-center gap-[20px] xl:gap-[28px] text-[13.5px] xl:text-[14.5px] font-medium text-[#CCE1F1] max-[1200px]:hidden h-full items-center">
             {navItems.map((item) => {
               const isActive = item === currentActiveItem;
               const hasDropdown = Boolean(subMenus[item]);
+              const isDropdownOpen = hasDropdown && hoveredItem === item;
               return (
                 <div
                   key={item}
                   onMouseEnter={() => setHoveredItem(hasDropdown ? item : null)}
-                  className="relative flex items-center cursor-pointer h-full"
+                  onMouseLeave={() => setHoveredItem(null)}
+                  className="relative flex items-center h-full"
                 >
                   <a
                     href={getNavHref(item)}
-                    className={`inline-flex items-center gap-1 transition-colors duration-200 hover:text-white ${
-                      isActive ? "text-white" : "text-[#CCE1F1]"
+                    className={`inline-flex items-center gap-1.5 py-1 transition-colors duration-200 hover:text-white ${
+                      isActive
+                        ? "text-white border-b-2 border-[#009EAD]"
+                        : isDropdownOpen
+                        ? "text-white"
+                        : "text-[#CCE1F1]"
                     }`}
                   >
-                    {item}
+                    <span>{item}</span>
                     {hasDropdown && (
-                      <span className="text-[10px] opacity-65" aria-hidden="true">
-                        ▾
-                      </span>
+                      <svg
+                        width="13"
+                        height="13"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2.2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className={`transition-transform duration-200 ${
+                          isDropdownOpen ? "rotate-180 text-[#33B1BD]" : "opacity-75"
+                        }`}
+                        aria-hidden="true"
+                      >
+                        <polyline points="6 9 12 15 18 9" />
+                      </svg>
                     )}
                   </a>
-                  {isActive && (
-                    <span className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#009EAD]" />
+
+                  {/* Vertical Dropdown Panel (BRAND_GUIDELINES.md §5B) */}
+                  {hasDropdown && (
+                    <div
+                      className={`absolute left-0 top-full pt-1 z-40 transition-all duration-200 ease-out ${
+                        isDropdownOpen
+                          ? "opacity-100 translate-y-0 pointer-events-auto visible"
+                          : "opacity-0 -translate-y-1.5 pointer-events-none invisible"
+                      }`}
+                    >
+                      <div className="min-w-[248px] py-2 rounded-[6px] bg-[#08121E]/98 border border-[#0069B8]/40 shadow-[0_18px_48px_rgba(0,0,0,0.65)] backdrop-blur-md">
+                        {subMenus[item].map((subItem) => {
+                          const isSubActive =
+                            item === currentActiveItem &&
+                            subItem.toLowerCase() === currentSubNavItem.toLowerCase();
+                          return (
+                            <a
+                              key={subItem}
+                              href={getSubNavHref(item, subItem)}
+                              onClick={() => setHoveredItem(null)}
+                              className={`block px-4 py-2.5 text-[14px] leading-snug transition-colors duration-150 ${
+                                isSubActive
+                                  ? "bg-[#0069B8]/25 text-[#33B1BD] font-semibold"
+                                  : "text-[#CCE1F1] hover:bg-[#002A4A] hover:text-[#33B1BD]"
+                              }`}
+                            >
+                              {subItem}
+                            </a>
+                          );
+                        })}
+                      </div>
+                    </div>
                   )}
                 </div>
               );
@@ -258,39 +307,6 @@ export function Header({ activeItem, subNavItems, activeSubNavItem }: HeaderProp
               />
             </div>
           </button>
-        </nav>
-
-        {/* Dropdown / Inner Page Sub-Nav Panel */}
-        <nav
-          className={`absolute left-1/2 top-full mt-[6px] -translate-x-1/2 flex justify-around w-[calc(100%-48px)] max-w-[1008px] h-[44px] px-[24px] items-center rounded-[6px] text-[#CCE1F1] bg-[#08121E]/98 border border-[#0069B8]/40 shadow-[0_18px_48px_rgba(0,0,0,0.65)] text-[12px] font-semibold tracking-[0.12em] uppercase transition-all duration-300 ease-out max-[1200px]:hidden ${
-            activeSubMenuOwner
-              ? "opacity-100 translate-y-0 pointer-events-auto visible"
-              : "opacity-0 -translate-y-2 pointer-events-none invisible"
-          }`}
-          aria-label="Section sub-navigation"
-        >
-          {activeSubMenuOwner &&
-            subMenus[activeSubMenuOwner]?.map((item) => {
-              const isSubActive =
-                activeSubMenuOwner === currentActiveItem &&
-                (item.toLowerCase() === currentSubNavItem.toLowerCase() ||
-                  (activeSubMenuOwner === "Partner" &&
-                    currentHash &&
-                    currentHash.slice(1).toLowerCase() === item.toLowerCase()));
-              return (
-                <a
-                  href={getSubNavHref(activeSubMenuOwner, item)}
-                  key={item}
-                  className={`transition-all duration-200 px-2 py-1.5 rounded-[4px] ${
-                    isSubActive
-                      ? "bg-[#0069B8]/25 text-[#33B1BD] font-bold"
-                      : "text-[#CCE1F1] hover:bg-[#002A4A] hover:text-[#33B1BD]"
-                  }`}
-                >
-                  {item}
-                </a>
-              );
-            })}
         </nav>
 
         {/* Mobile Slide-Down Menu Overlay */}

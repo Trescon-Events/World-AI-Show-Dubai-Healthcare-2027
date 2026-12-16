@@ -54,35 +54,24 @@ const statsData = [
 
 export function StatsSection() {
   return (
-    <section className="relative z-10 bg-[#F7F9FC] pb-[72px] pt-0 overflow-visible max-sm:pb-[52px]" id="attend">
-      <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10 -mt-12 max-sm:-mt-8">
-        <div className="grid grid-cols-5 gap-4 max-[980px]:grid-cols-2 max-[980px]:[&>*:last-child]:col-span-2">
-          {statsData.map((stat, idx) => (
-            <article
+    <section
+      className="relative z-10 w-full bg-[#0069B8] border-t border-white/15"
+      id="attend"
+    >
+      <div className="w-full max-w-[1320px] mx-auto px-4 sm:px-8 lg:px-10">
+        <div className="grid grid-cols-5 divide-x divide-white/20 max-[1024px]:grid-cols-2 max-[1024px]:divide-x-0 max-[1024px]:gap-y-3 max-[1024px]:py-4 max-[1024px]:[&>*:last-child]:col-span-2">
+          {statsData.map((stat) => (
+            <div
               key={stat.label}
-              data-aos="fade-up"
-              data-aos-delay={String(idx * 80)}
-              className="relative min-h-[172px] p-6 border border-[#CCE1F1] rounded-[8px] bg-white shadow-[0_16px_38px_rgba(8,18,30,0.10)] group hover:-translate-y-1 hover:border-[#0069B8] transition-all duration-300 flex flex-col items-center justify-center text-center"
+              className="flex items-center justify-center gap-3 py-4 px-3 lg:py-5 lg:px-4 max-[1024px]:justify-start max-[1024px]:py-1"
             >
-              <div className="grid place-items-center w-11 h-11 mx-auto rounded-[4px] bg-[#08121E] border border-[#0069B8]/40 text-white group-hover:scale-105 group-hover:border-[#009EAD] transition-all duration-200">
-                <img
-                  src={stat.icon}
-                  alt=""
-                  width={22}
-                  height={22}
-                  className="w-[22px] h-[22px] object-contain"
-                  aria-hidden="true"
-                />
-              </div>
-
-              <strong className="block mt-4 text-[#F15928] font-bold text-[36px] leading-none tracking-tight tabular-nums">
+              <strong className="shrink-0 text-white font-display font-bold text-[24px] xl:text-[28px] leading-none tracking-[-0.02em] tabular-nums">
                 <Counter end={stat.number} suffix={stat.suffix} />
               </strong>
-
-              <p className="mt-2.5 mb-0 text-[#334A63] font-sans text-[12.5px] uppercase tracking-[0.9px] leading-snug font-semibold">
+              <span className="text-[#E5F0F8] font-sans text-[12.5px] xl:text-[13.5px] font-medium leading-[1.3]">
                 {stat.label}
-              </p>
-            </article>
+              </span>
+            </div>
           ))}
         </div>
       </div>
